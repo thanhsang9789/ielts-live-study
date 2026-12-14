@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hai Quach IELTS — Luyện thi IELTS 4 kỹ năng</title>
+  <meta name="description" content="Hai Quach IELTS — Personal 4-skill IELTS practice studio for Speaking, Reading, Listening, Writing, Dictation & Vocabulary." />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/mascot.svg" />
+
+  <!-- Fonts: Plus Jakarta Sans (crisp Vietnamese diacritics) + Material Symbols Rounded -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..700,0..1,-50..200" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/practice.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <!-- Left Persistent Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation"></aside>
+
+    <!-- Main Right Column -->
+    <div class="main-column">
+      <!-- Top Skill Bar (shown in catalog/practice views) -->
+      <header id="topbar" class="topbar"></header>
+      <div id="skill-accent-line" class="skill-accent-line"></div>
+
+      <!-- Dynamic Page Viewport -->
+      <main id="main-content" class="main-content" tabindex="-1">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Đang tải dữ liệu luyện tập…</p>
+        </div>
+      </main>
+    </div>
+
+    <!-- Bottom Floating Vocabulary Bar -->
+    <div id="vocab-bar" class="vocab-bar-wrapper"></div>
+  </div>
+
+  <!-- Full-Screen Practice Runner Overlay (Reading/Listening/Writing/Speaking Exam Mode) -->
+  <div id="runner-overlay" class="runner-overlay" hidden></div>
+
+  <!-- Global Modal Container -->
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

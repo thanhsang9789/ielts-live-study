@@ -1,0 +1,70 @@
+{
+  "id": "sp-p1-watches",
+  "part": 1,
+  "topic": "Watches",
+  "cycle": "Q3-2026",
+  "category": "Daily Life",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Did you wear a watch when you were a child? Why or why not?",
+      "sampleAnswer": "Yes, I wore a simple digital watch throughout primary school because my parents wanted me to learn time management early and arrive at class punctually.",
+      "vocab": [
+        "time management",
+        "punctually",
+        "digital watch"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Have you ever received a watch as a gift?",
+      "sampleAnswer": "Actually, yes. My uncle gave me a minimalist leather-strap watch when I graduated from high school, and I still treasure it for formal occasions.",
+      "vocab": [
+        "leather-strap",
+        "treasure",
+        "formal occasions"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Do you usually wear a watch now? Why or why not?",
+      "sampleAnswer": "I wear a smartwatch almost every day now. Besides telling the time, it tracks my steps, heart rate, and study Pomodoro intervals without me having to pull out my phone.",
+      "vocab": [
+        "smartwatch",
+        "tracks my steps",
+        "distraction-free"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Why do you think some people enjoy wearing expensive watches?",
+      "sampleAnswer": "For many enthusiasts, a luxury timepiece is both a status symbol and a piece of mechanical craftsmanship that can even hold its value as an heirloom.",
+      "vocab": [
+        "luxury timepiece",
+        "status symbol",
+        "craftsmanship",
+        "heirloom"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Do you think a watch is still important when everyone has a smartphone?",
+      "sampleAnswer": "Definitely. Glancing at your wrist is far more discreet in meetings or exams, whereas checking a phone often pulls you into social media notifications.",
+      "vocab": [
+        "discreet",
+        "glancing at your wrist",
+        "notifications"
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "What kind of watch would you like to buy in the future?",
+      "sampleAnswer": "I'd love to own a classic automatic watch with a clean sapphire face—something understated that pairs well with both business attire and casual outfits.",
+      "vocab": [
+        "automatic watch",
+        "understated",
+        "business attire"
+      ]
+    }
+  ]
+}

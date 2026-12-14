@@ -1,0 +1,90 @@
+{
+  "id": "sp-paper-01",
+  "title": "Speaking Mock Paper 01 — Daily Life & Reading Habits",
+  "cycle": "Q3-2026",
+  "difficulty": "Band 6.5–8.0",
+  "part1": {
+    "topic": "Watches",
+    "questions": [
+      {
+        "id": "p1-q1",
+        "text": "Did you wear a watch when you were a child? Why or why not?",
+        "sampleAnswer": "Yes, I wore a simple digital watch throughout primary school because my parents wanted me to learn time management early and arrive at class punctually.",
+        "vocab": [
+          "time management",
+          "punctually",
+          "digital watch"
+        ]
+      },
+      {
+        "id": "p1-q2",
+        "text": "Have you ever received a watch as a gift?",
+        "sampleAnswer": "Actually, yes. My uncle gave me a minimalist leather-strap watch when I graduated from high school, and I still treasure it for formal occasions.",
+        "vocab": [
+          "leather-strap",
+          "treasure",
+          "formal occasions"
+        ]
+      },
+      {
+        "id": "p1-q3",
+        "text": "Do you usually wear a watch now? Why or why not?",
+        "sampleAnswer": "I wear a smartwatch almost every day now. Besides telling the time, it tracks my steps, heart rate, and study Pomodoro intervals without me having to pull out my phone.",
+        "vocab": [
+          "smartwatch",
+          "tracks my steps",
+          "distraction-free"
+        ]
+      },
+      {
+        "id": "p1-q4",
+        "text": "Why do you think some people enjoy wearing expensive watches?",
+        "sampleAnswer": "For many enthusiasts, a luxury timepiece is both a status symbol and a piece of mechanical craftsmanship that can even hold its value as an heirloom.",
+        "vocab": [
+          "luxury timepiece",
+          "status symbol",
+          "craftsmanship",
+          "heirloom"
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "topic": "Describe a book that had a major impact on you",
+    "bullets": [
+      "What the book is and who wrote it",
+      "When and why you read it",
+      "What the book is mainly about",
+      "And explain why it made such a lasting impression on you"
+    ],
+    "prepSeconds": 60,
+    "talkSeconds": 120,
+    "sampleAnswer": "One book that genuinely reshaped my daily habits is *Atomic Habits* by James Clear. I picked it up two years ago when I was struggling to stay consistent with English study. Rather than relying on dramatic bursts of willpower, the author argues that tiny 1% daily improvements compound into remarkable results over time. What resonated with me most was the idea of designing your environment—like placing a vocabulary notebook on my desk—so good habits happen almost automatically.",
+    "vocab": [
+      "lasting impression",
+      "compound over time",
+      "resonated with me",
+      "willpower"
+    ]
+  },
+  "part3": {
+    "topic": "A book that had a major impact on you",
+    "questions": [
+      {
+        "id": "p3-q1",
+        "text": "Why do you think self-help and psychology books have become so popular?",
+        "sampleAnswer": "Modern work and study carry high pressure, so readers look for actionable frameworks to manage focus, habits, and stress."
+      },
+      {
+        "id": "p3-q2",
+        "text": "Do young people today read differently compared to older generations?",
+        "sampleAnswer": "Yes—younger readers consume more bite-sized digital articles and audiobooks, whereas older generations often prefer print newspapers and novels."
+      },
+      {
+        "id": "p3-q3",
+        "text": "Should schools assign classic literature or let students choose modern books?",
+        "sampleAnswer": "A balance works best: classics build cultural literacy, while student-chosen books nurture a lifelong love of reading."
+      }
+    ]
+  }
+}

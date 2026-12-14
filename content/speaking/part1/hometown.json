@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-hometown",
+  "part": 1,
+  "topic": "Hometown",
+  "cycle": "Q3-2026",
+  "category": "Places",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Where is your hometown?",
+      "sampleAnswer": "I'm from a lively city in Vietnam that blends historic tree-lined streets with rapidly growing modern commercial districts.",
+      "vocab": [
+        "lively city",
+        "historic",
+        "commercial districts"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "What do you like most about your hometown?",
+      "sampleAnswer": "Definitely the street food culture and the warmth of the people—you can grab an incredible meal on almost any corner late at night.",
+      "vocab": [
+        "street food culture",
+        "warmth of the people",
+        "vibrant"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Has your hometown changed much over the past decade?",
+      "sampleAnswer": "Enormously. New metro lines, shopping complexes, and cafés have sprung up everywhere, though traffic congestion has also become more challenging.",
+      "vocab": [
+        "sprung up",
+        "infrastructure",
+        "traffic congestion"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Is your hometown a good place for young people to live?",
+      "sampleAnswer": "Yes, it offers abundant career opportunities, universities, and creative workspaces, even if the cost of living has crept up recently.",
+      "vocab": [
+        "abundant opportunities",
+        "cost of living",
+        "crept up"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Would you like to live there permanently in the future?",
+      "sampleAnswer": "I'd love to spend a few years studying or working abroad to broaden my horizons, but in the long run I see myself settling back near my family.",
+      "vocab": [
+        "broaden my horizons",
+        "in the long run",
+        "settling back"
+      ]
+    }
+  ]
+}

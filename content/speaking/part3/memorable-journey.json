@@ -1,0 +1,37 @@
+{
+  "id": "sp-p3-memorable-journey",
+  "part": 3,
+  "topic": "A memorable journey you took using public transport",
+  "linkedPart2Id": "sp-p2-memorable-journey",
+  "cycle": "Q3-2026",
+  "category": "Travel",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What are the main advantages of investing in high-speed rail over highways?",
+      "sampleAnswer": "High-speed rail moves large volumes of passengers with far lower carbon emissions per kilometer and reduces urban highway congestion.",
+      "vocab": [
+        "breathtaking views",
+        "hugs the edge of"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Why do some people still prefer driving private cars even when public transit exists?",
+      "sampleAnswer": "Door-to-door convenience, schedule flexibility, and perceived comfort still outweigh cost savings for many commuters.",
+      "vocab": [
+        "breathtaking views",
+        "hugs the edge of"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "How might public transport change in the next twenty years?",
+      "sampleAnswer": "Autonomous electric shuttles, integrated contactless ticketing, and AI-optimized bus routes will make transit far smoother.",
+      "vocab": [
+        "breathtaking views",
+        "hugs the edge of"
+      ]
+    }
+  ]
+}

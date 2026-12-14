@@ -1,0 +1,187 @@
+{
+  "id": "wr-two-task-01",
+  "title": "Full Writing Mock 01 — Renewable Energy & Remote Work",
+  "year": 2026,
+  "durationMinutes": 60,
+  "task1": {
+    "id": "wr-t1-bar-renewable",
+    "task": 1,
+    "title": "Renewable Electricity Share in Four Countries (2015 vs 2025)",
+    "year": 2026,
+    "essayType": "Bar Chart",
+    "topic": "Environment",
+    "durationMinutes": 20,
+    "minWords": 150,
+    "chartImage": "./assets/images/writing/t1-bar-renewable.svg",
+    "prompt": "The bar chart compares the proportion of national electricity generated from renewable sources in Denmark, Germany, Vietnam, and Japan in 2015 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "outline": [
+      {
+        "section": "Introduction",
+        "labelVi": "Mở bài",
+        "ideas": [
+          {
+            "en": "Paraphrase: The chart illustrates the percentage of electricity derived from renewable energy across four nations in 2015 and 2025.",
+            "vi": "Diễn đạt lại đề: Biểu đồ thể hiện tỷ lệ điện năng tái tạo tại 4 quốc gia năm 2015 và 2025."
+          }
+        ]
+      },
+      {
+        "section": "Overview",
+        "labelVi": "Tổng quan (Overview)",
+        "ideas": [
+          {
+            "en": "All four nations experienced substantial growth over the decade.",
+            "vi": "Cả 4 quốc gia đều tăng trưởng mạnh trong 10 năm."
+          },
+          {
+            "en": "Denmark consistently led by a wide margin, while Japan remained the lowest despite more than doubling.",
+            "vi": "Đan Mạch luôn dẫn đầu, còn Nhật Bản thấp nhất dù tăng hơn gấp đôi."
+          }
+        ]
+      },
+      {
+        "section": "Body 1",
+        "labelVi": "Thân bài 1 (Châu Âu)",
+        "ideas": [
+          {
+            "en": "Denmark climbed from 56% in 2015 to 84% in 2025, approaching full renewable transition.",
+            "vi": "Đan Mạch tăng từ 56% lên 84%."
+          },
+          {
+            "en": "Germany recorded the sharpest percentage-point jump, doubling from 31% to 62%.",
+            "vi": "Đức tăng gấp đôi từ 31% lên 62%."
+          }
+        ]
+      },
+      {
+        "section": "Body 2",
+        "labelVi": "Thân bài 2 (Châu Á)",
+        "ideas": [
+          {
+            "en": "Vietnam rose steadily from 36% to just over half (51%), overtaking Germany's 2015 baseline.",
+            "vi": "Việt Nam tăng từ 36% lên 51%."
+          },
+          {
+            "en": "Japan expanded from 16% to 34%, still trailing the other three countries.",
+            "vi": "Nhật Bản tăng từ 16% lên 34% nhưng vẫn thấp nhất."
+          }
+        ]
+      }
+    ],
+    "scaffolds": [
+      {
+        "label": "Introduction (Mở bài)",
+        "starter": "The [chart/diagram/map] illustrates..."
+      },
+      {
+        "label": "Overview (Tổng quan)",
+        "starter": "Overall, it is clear that..."
+      },
+      {
+        "label": "Body Paragraph 1 (Thân bài 1)",
+        "starter": "Looking at the details, ..."
+      },
+      {
+        "label": "Body Paragraph 2 (Thân bài 2)",
+        "starter": "In contrast / Meanwhile, ..."
+      }
+    ],
+    "samples": [
+      {
+        "band": 8.0,
+        "wordCount": 148,
+        "essay": "The bar chart illustrates the share of total electricity produced from renewable sources in Denmark, Germany, Vietnam, and Japan in 2015 and 2025.\n\nOverall, renewable adoption rose significantly across all four countries over the ten-year period. Denmark remained the clear leader in both years, whereas Japan consistently generated the smallest proportion, even though its share more than doubled.\n\nIn Europe, Denmark stood far ahead of the other nations, expanding from 56% in 2015 to an impressive 84% by 2025. Germany witnessed the largest absolute surge of 31 percentage points, exactly doubling its renewable electricity share from 31% to 62% and overtaking Vietnam in the process.\n\nTurning to Asia, Vietnam posted steady progress, climbing by 15 percentage points from 36% to just over half of total generation (51%) in 2025. Japan started from the lowest base at 16%, yet achieved rapid relative growth to reach 34% a decade later."
+      }
+    ]
+  },
+  "task2": {
+    "id": "wr-t2-remote-work",
+    "task": 2,
+    "title": "Remote Work vs Traditional Office",
+    "year": 2026,
+    "essayType": "Opinion (Agree or Disagree)",
+    "topic": "Work & Career",
+    "durationMinutes": 40,
+    "minWords": 250,
+    "prompt": "Some people believe that working from home brings more benefits to employees and companies than working in a traditional office. To what extent do you agree or disagree?",
+    "outline": [
+      {
+        "section": "Introduction",
+        "labelVi": "Mở bài",
+        "ideas": [
+          {
+            "en": "Digital collaboration tools have made remote work mainstream worldwide.",
+            "vi": "Công cụ số đã đưa làm việc từ xa trở nên phổ biến."
+          },
+          {
+            "en": "Thesis: Largely agree that remote work yields greater benefits, provided teams maintain intentional communication.",
+            "vi": "Luận điểm: Phần lớn đồng ý làm việc từ xa mang lại nhiều lợi ích hơn nếu duy trì giao tiếp tốt."
+          }
+        ]
+      },
+      {
+        "section": "Body 1",
+        "labelVi": "Thân bài 1 (Lợi ích)",
+        "ideas": [
+          {
+            "en": "Eliminating daily commutes saves hours each week and reduces burnout and urban traffic emissions.",
+            "vi": "Loại bỏ thời gian đi lại giúp giảm kiệt sức và khí thải giao thông."
+          },
+          {
+            "en": "Companies cut real-estate overhead and recruit top talent across geographic borders.",
+            "vi": "Doanh nghiệp tiết kiệm chi phí văn phòng và tuyển dụng nhân tài toàn cầu."
+          }
+        ]
+      },
+      {
+        "section": "Body 2",
+        "labelVi": "Thân bài 2 (Hạn chế & giải pháp)",
+        "ideas": [
+          {
+            "en": "Critics warn that remote setups weaken spontaneous mentoring and blur work-life boundaries.",
+            "vi": "Ý kiến trái chiều lo ngại thiếu tương tác trực tiếp và mờ ranh giới công việc – cuộc sống."
+          },
+          {
+            "en": "However, structured hybrid sprints and clear digital boundaries effectively mitigate these drawbacks.",
+            "vi": "Tuy nhiên lịch làm việc linh hoạt và quy tắc rõ ràng có thể khắc phục."
+          }
+        ]
+      },
+      {
+        "section": "Conclusion",
+        "labelVi": "Kết bài",
+        "ideas": [
+          {
+            "en": "Reiterate that flexibility, cost savings, and productivity outweigh manageable collaboration hurdles.",
+            "vi": "Khẳng định lại lợi ích vượt trội hơn các thách thức có thể kiểm soát."
+          }
+        ]
+      }
+    ],
+    "scaffolds": [
+      {
+        "label": "Introduction (Mở bài)",
+        "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+      },
+      {
+        "label": "Body Paragraph 1 (Thân bài 1)",
+        "starter": "On the one hand / First and foremost, ... For example, ..."
+      },
+      {
+        "label": "Body Paragraph 2 (Thân bài 2)",
+        "starter": "On the other hand / Furthermore, ... Consequently, ..."
+      },
+      {
+        "label": "Conclusion (Kết bài)",
+        "starter": "In conclusion, although ..., it is clear that ..."
+      }
+    ],
+    "samples": [
+      {
+        "band": 8.0,
+        "wordCount": 222,
+        "essay": "The rapid rise of cloud computing and video conferencing has transformed remote work from a rare perk into a mainstream employment model. I largely agree that working from home offers greater advantages to both employees and organizations than traditional office attendance, even though certain collaborative challenges must be managed thoughtfully.\n\nThe most compelling benefit of remote work is the dramatic improvement in time efficiency and employee wellbeing. Eliminating two hours of daily commuting lowers stress, reduces urban carbon emissions, and allows staff to invest time in family, exercise, or personal learning. Simultaneously, employers enjoy substantial savings on commercial office rent and utilities while gaining access to a global talent pool unconstrained by city boundaries.\n\nAdmittedly, skeptics point out that working exclusively from home can erode spontaneous brainstorming and make it harder for junior staff to absorb informal mentoring. Some employees also struggle with social isolation or find it difficult to switch off after hours. Nevertheless, these drawbacks are not inherent flaws of remote work itself; rather, they stem from outdated management habits. Companies that adopt clear asynchronous documentation, periodic in-person workshops, and strict right-to-disconnect policies consistently report high engagement alongside strong output.\n\nIn conclusion, while traditional offices still play a useful role for occasional team building, the productivity gains, cost reductions, and lifestyle flexibility of remote work clearly outweigh its manageable limitations."
+      }
+    ]
+  }
+}

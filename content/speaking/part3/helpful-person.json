@@ -1,0 +1,37 @@
+{
+  "id": "sp-p3-helpful-person",
+  "part": 3,
+  "topic": "A person who helped you learn an important skill",
+  "linkedPart2Id": "sp-p2-helpful-person",
+  "cycle": "Q3-2026",
+  "category": "People",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What qualities make someone an effective teacher or mentor?",
+      "sampleAnswer": "Patience, empathy, clear communication, and the ability to break complex ideas into encouraging, manageable steps.",
+      "vocab": [
+        "constructive feedback",
+        "pause deliberately"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Is it better to learn practical skills from a mentor or through online tutorials?",
+      "sampleAnswer": "Online tutorials are fantastic for foundational concepts, yet a live mentor spots blind spots and gives personalized corrections you can't get from a video.",
+      "vocab": [
+        "constructive feedback",
+        "pause deliberately"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "How important is lifelong learning in today's job market?",
+      "sampleAnswer": "It's essential—rapid automation means technical tools evolve every few years, so adaptability matters more than a single degree.",
+      "vocab": [
+        "constructive feedback",
+        "pause deliberately"
+      ]
+    }
+  ]
+}

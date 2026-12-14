@@ -1,0 +1,91 @@
+{
+  "id": "wr-t1-bar-renewable",
+  "task": 1,
+  "title": "Renewable Electricity Share in Four Countries (2015 vs 2025)",
+  "year": 2026,
+  "essayType": "Bar Chart",
+  "topic": "Environment",
+  "durationMinutes": 20,
+  "minWords": 150,
+  "chartImage": "./assets/images/writing/t1-bar-renewable.svg",
+  "prompt": "The bar chart compares the proportion of national electricity generated from renewable sources in Denmark, Germany, Vietnam, and Japan in 2015 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Paraphrase: The chart illustrates the percentage of electricity derived from renewable energy across four nations in 2015 and 2025.",
+          "vi": "Diễn đạt lại đề: Biểu đồ thể hiện tỷ lệ điện năng tái tạo tại 4 quốc gia năm 2015 và 2025."
+        }
+      ]
+    },
+    {
+      "section": "Overview",
+      "labelVi": "Tổng quan (Overview)",
+      "ideas": [
+        {
+          "en": "All four nations experienced substantial growth over the decade.",
+          "vi": "Cả 4 quốc gia đều tăng trưởng mạnh trong 10 năm."
+        },
+        {
+          "en": "Denmark consistently led by a wide margin, while Japan remained the lowest despite more than doubling.",
+          "vi": "Đan Mạch luôn dẫn đầu, còn Nhật Bản thấp nhất dù tăng hơn gấp đôi."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Châu Âu)",
+      "ideas": [
+        {
+          "en": "Denmark climbed from 56% in 2015 to 84% in 2025, approaching full renewable transition.",
+          "vi": "Đan Mạch tăng từ 56% lên 84%."
+        },
+        {
+          "en": "Germany recorded the sharpest percentage-point jump, doubling from 31% to 62%.",
+          "vi": "Đức tăng gấp đôi từ 31% lên 62%."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Châu Á)",
+      "ideas": [
+        {
+          "en": "Vietnam rose steadily from 36% to just over half (51%), overtaking Germany's 2015 baseline.",
+          "vi": "Việt Nam tăng từ 36% lên 51%."
+        },
+        {
+          "en": "Japan expanded from 16% to 34%, still trailing the other three countries.",
+          "vi": "Nhật Bản tăng từ 16% lên 34% nhưng vẫn thấp nhất."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "The [chart/diagram/map] illustrates..."
+    },
+    {
+      "label": "Overview (Tổng quan)",
+      "starter": "Overall, it is clear that..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "Looking at the details, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "In contrast / Meanwhile, ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 148,
+      "essay": "The bar chart illustrates the share of total electricity produced from renewable sources in Denmark, Germany, Vietnam, and Japan in 2015 and 2025.\n\nOverall, renewable adoption rose significantly across all four countries over the ten-year period. Denmark remained the clear leader in both years, whereas Japan consistently generated the smallest proportion, even though its share more than doubled.\n\nIn Europe, Denmark stood far ahead of the other nations, expanding from 56% in 2015 to an impressive 84% by 2025. Germany witnessed the largest absolute surge of 31 percentage points, exactly doubling its renewable electricity share from 31% to 62% and overtaking Vietnam in the process.\n\nTurning to Asia, Vietnam posted steady progress, climbing by 15 percentage points from 36% to just over half of total generation (51%) in 2025. Japan started from the lowest base at 16%, yet achieved rapid relative growth to reach 34% a decade later."
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+  "brand": "Hai Quach IELTS",
+  "generatedAt": "2026-12-14T02:11:41.650009+00:00",
+  "counts": {
+    "reading": 4,
+    "listening": 5,
+    "writing": 17,
+    "speaking": 32,
+    "speakingPapers": 4,
+    "dictation": 4,
+    "vocabWords": 120
+  },
+  "speaking": {
+    "part1": [
+      {
+        "id": "sp-p1-food-cooking",
+        "topic": "Food & Cooking",
+        "cycle": "Q2-2026",
+        "category": "Daily Life",
+        "questionCount": 5,
+        "file": "content/speaking/part1/food-cooking.json"
+      },
+      {
+        "id": "sp-p1-hometown",
+        "topic": "Hometown",
+        "cycle": "Q3-2026",
+        "category": "Places",
+        "questionCount": 5,
+        "file": "content/speaking/part1/hometown.json"
+      },
+      {
+        "id": "sp-p1-morning-routines",
+        "topic": "Morning routines",
+        "cycle": "Q3-2026",
+        "category": "Daily Life",
+        "questionCount": 5,
+        "file": "content/speaking/part1/morning-routines.json"
+      },
+      {
+        "id": "sp-p1-music",
+        "topic": "Music",
+        "cycle": "Q3-2026",
+        "category": "Leisure",
+        "questionCount": 5,
+        "file": "content/speaking/part1/music.json"
+      },
+      {
+        "id": "sp-p1-parks",
+        "topic": "Parks",
+        "cycle": "Q3-2026",
+        "category": "Places",
+        "questionCount": 5,
+        "file": "content/speaking/part1/parks.json"
+      },
+      {
+        "id": "sp-p1-reading-books",
+        "topic": "Reading & Books",
+        "cycle": "Q2-2026",
+        "category": "Education",
+        "questionCount": 5,
+        "file": "content/speaking/part1/reading-books.json"
+      },
+      {
+        "id": "sp-p1-technology",
+        "topic": "Technology",
+        "cycle": "Q3-2026",
+        "category": "Technology",
+        "questionCount": 5,
+        "file": "content/speaking/part1/technology.json"
+      },
+      {
+        "id": "sp-p1-tidiness",
+        "topic": "Tidiness",
+        "cycle": "Q3-2026",
+        "category": "Habits",
+        "questionCount": 5,
+        "file": "content/speaking/part1/tidiness.json"
+      },
+      {
+        "id": "sp-p1-watches",
+        "topic": "Watches",
+        "cycle": "Q3-2026",
+        "category": "Daily Life",
+        "questionCount": 6,
+        "file": "content/speaking/part1/watches.json"
+      },
+      {
+        "id": "sp-p1-weather",
+        "topic": "Weather",
+        "cycle": "Q2-2026",
+        "category": "Nature",
+        "questionCount": 5,
+        "file": "content/speaking/part1/weather.json"
+      },
+      {
+        "id": "sp-p1-websites",
+        "topic": "Websites",
+        "cycle": "Q3-2026",
+        "category": "Technology",
+        "questionCount": 5,
+        "file": "content/speaking/part1/websites.json"
+      },
+      {
+        "id": "sp-p1-work-study",
+        "topic": "Work & Study",
+        "cycle": "Q3-2026",
+        "category": "Education",
+        "questionCount": 5,
+        "file": "content/speaking/part1/work-study.json"
+      }
+    ],
+    "part2": [
+      {
+        "id": "sp-p2-environmental-event",
+        "topic": "Describe a local environmental initiative you know about",
+        "cycle": "Q2-2026",
+        "category": "Environment",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/environmental-event.json"
+      },
+      {
+        "id": "sp-p2-favorite-book",
+        "topic": "Describe a book that had a major impact on you",
+        "cycle": "Q3-2026",
+        "category": "Education",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/favorite-book.json"
+      },
+      {
+        "id": "sp-p2-helpful-person",
+        "topic": "Describe a person who helped you learn an important skill",
+        "cycle": "Q3-2026",
+        "category": "People",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/helpful-person.json"
+      },
+      {
+        "id": "sp-p2-important-decision",
+        "topic": "Describe an important decision you made recently",
+        "cycle": "Q2-2026",
+        "category": "Personal",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/important-decision.json"
+      },
+      {
+        "id": "sp-p2-memorable-journey",
+        "topic": "Describe a memorable journey you took using public transport",
+        "cycle": "Q3-2026",
+        "category": "Travel",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/memorable-journey.json"
+      },
+      {
+        "id": "sp-p2-quiet-place",
+        "topic": "Describe a quiet place where you like to spend time",
+        "cycle": "Q3-2026",
+        "category": "Places",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/quiet-place.json"
+      },
+      {
+        "id": "sp-p2-skill-learned",
+        "topic": "Describe a practical skill you learned outside school",
+        "cycle": "Q2-2026",
+        "category": "Skills",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/skill-learned.json"
+      },
+      {
+        "id": "sp-p2-useful-website",
+        "topic": "Describe a useful website you often visit for study or work",
+        "cycle": "Q3-2026",
+        "category": "Technology",
+        "linkedPart3Count": 3,
+        "file": "content/speaking/part2/useful-website.json"
+      }
+    ],
+    "part3": [
+      {
+        "id": "sp-p3-environmental-event",
+        "topic": "A local environmental initiative you know about",
+        "cycle": "Q2-2026",
+        "category": "Environment",
+        "questionCount": 3,
+        "file": "content/speaking/part3/environmental-event.json"
+      },
+      {
+        "id": "sp-p3-favorite-book",
+        "topic": "A book that had a major impact on you",
+        "cycle": "Q3-2026",
+        "category": "Education",
+        "questionCount": 3,
+        "file": "content/speaking/part3/favorite-book.json"
+      },
+      {
+        "id": "sp-p3-helpful-person",
+        "topic": "A person who helped you learn an important skill",
+        "cycle": "Q3-2026",
+        "category": "People",
+        "questionCount": 3,
+        "file": "content/speaking/part3/helpful-person.json"
+      },
+      {
+        "id": "sp-p3-important-decision",
+        "topic": "An important decision you made recently",
+        "cycle": "Q2-2026",
+        "category": "Personal",
+        "questionCount": 3,
+        "file": "content/speaking/part3/important-decision.json"
+      },
+      {
+        "id": "sp-p3-memorable-journey",
+        "topic": "A memorable journey you took using public transport",
+        "cycle": "Q3-2026",
+        "category": "Travel",
+        "questionCount": 3,
+        "file": "content/speaking/part3/memorable-journey.json"
+      },
+      {
+        "id": "sp-p3-quiet-place",
+        "topic": "A quiet place where you like to spend time",
+        "cycle": "Q3-2026",
+        "category": "Places",
+        "questionCount": 3,
+        "file": "content/speaking/part3/quiet-place.json"
+      },
+      {
+        "id": "sp-p3-skill-learned",
+        "topic": "A practical skill you learned outside school",
+        "cycle": "Q2-2026",
+        "category": "Skills",
+        "questionCount": 3,
+        "file": "content/speaking/part3/skill-learned.json"
+      },
+      {
+        "id": "sp-p3-useful-website",
+        "topic": "A useful website you often visit for study or work",
+        "cycle": "Q3-2026",
+        "category": "Technology",
+        "questionCount": 3,
+        "file": "content/speaking/part3/useful-website.json"
+      }
+    ],
+    "papers": [
+      {
+        "id": "sp-paper-01",
+        "title": "Speaking Mock Paper 01 — Daily Life & Reading Habits",
+        "cycle": "Q3-2026",
+        "difficulty": "Band 6.5–8.0",
+        "part1Topic": "Watches",
+        "part2Topic": "Describe a book that had a major impact on you",
+        "file": "content/speaking/papers/paper-01.json"
+      },
+      {
+        "id": "sp-paper-02",
+        "title": "Speaking Mock Paper 02 — Urban Parks & Scenic Rail Travel",
+        "cycle": "Q3-2026",
+        "difficulty": "Band 6.5–8.0",
+        "part1Topic": "Parks",
+        "part2Topic": "Describe a memorable journey you took using public transport",
+        "file": "content/speaking/papers/paper-02.json"
+      },
+      {
+        "id": "sp-paper-03",
+        "title": "Speaking Mock Paper 03 — Digital Tools & Mentorship",
+        "cycle": "Q3-2026",
+        "difficulty": "Band 7.0–8.5",
+        "part1Topic": "Websites",
+        "part2Topic": "Describe a person who helped you learn an important skill",
+        "file": "content/speaking/papers/paper-03.json"
+      },
+      {
+        "id": "sp-paper-04",
+        "title": "Speaking Mock Paper 04 — Morning Routines & Quiet Sanctuaries",
+        "cycle": "Q3-2026",
+        "difficulty": "Band 6.5–8.0",
+        "part1Topic": "Morning routines",
+        "part2Topic": "Describe a quiet place where you like to spend time",
+        "file": "content/speaking/papers/paper-04.json"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "id": "rd-starter-pack-01",
+      "title": "Academic Reading Starter Test 01",
+      "set": "Starter Pack 01",
+      "category": "Starter Tests",
+      "durationMinutes": 60,
+      "totalQuestions": 40,
+      "questionTypes": [
+        "True / False / Not Given",
+        "Note Completion",
+        "Matching Headings",
+        "Multiple Choice",
+        "Summary Completion",
+        "Yes / No / Not Given",
+        "Matching Researchers"
+      ],
+      "passages": [
+        {
+          "id": "rd-starter1-p1",
+          "number": 1,
+          "title": "Cooling the Concrete: How Urban Microclimates Are Redesigned",
+          "durationMinutes": 20,
+          "questionRange": "1–13",
+          "questionTypes": [
+            "True / False / Not Given",
+            "Note Completion"
+          ]
+        },
+        {
+          "id": "rd-starter1-p2",
+          "number": 2,
+          "title": "The Forgotten Craft of Polynesian Wayfinding",
+          "durationMinutes": 20,
+          "questionRange": "14–26",
+          "questionTypes": [
+            "Matching Headings",
+            "Multiple Choice",
+            "Summary Completion"
+          ]
+        },
+        {
+          "id": "rd-starter1-p3",
+          "number": 3,
+          "title": "Why Spaced Practice Outperforms Marathon Cramming",
+          "durationMinutes": 20,
+          "questionRange": "27–40",
+          "questionTypes": [
+            "Yes / No / Not Given",
+            "Matching Researchers",
+            "Multiple Choice"
+          ]
+        }
+      ],
+      "file": "content/reading/sets/starter-pack-01.json"
+    }
+  ],
+  "listening": [
+    {
+      "id": "ls-starter-pack-01",
+      "title": "Listening Starter Test 01 (4 Sections)",
+      "set": "Starter Pack 01",
+      "category": "Starter Tests",
+      "durationMinutes": 40,
+      "totalQuestions": 40,
+      "questionTypes": [
+        "Form Completion",
+        "Multiple Choice",
+        "Note Completion",
+        "Matching Decisions",
+        "Lecture Note Completion"
+      ],
+      "sections": [
+        {
+          "id": "ls-starter1-s1",
+          "number": 1,
+          "title": "Section 1 — University Accommodation Enquiry",
+          "durationMinutes": 10,
+          "questionRange": "1–10",
+          "questionTypes": [
+            "Form Completion"
+          ],
+          "audio": "./assets/audio/listening/s1-accommodation.mp3"
+        },
+        {
+          "id": "ls-starter1-s2",
+          "number": 2,
+          "title": "Section 2 — Harbor Heritage Park Orientation",
+          "durationMinutes": 10,
+          "questionRange": "11–20",
+          "questionTypes": [
+            "Multiple Choice",
+            "Note Completion"
+          ],
+          "audio": "./assets/audio/listening/s2-heritage-park.mp3"
+        },
+        {
+          "id": "ls-starter1-s3",
+          "number": 3,
+          "title": "Section 3 — Urban Beekeeping Research Seminar",
+          "durationMinutes": 10,
+          "questionRange": "21–30",
+          "questionTypes": [
+            "Multiple Choice",
+            "Matching Decisions",
+            "Note Completion"
+          ],
+          "audio": "./assets/audio/listening/s3-urban-bees.mp3"
+        },
+        {
+          "id": "ls-starter1-s4",
+          "number": 4,
+          "title": "Section 4 — Deep-Sea Bioluminescence Lecture",
+          "durationMinutes": 10,
+          "questionRange": "31–40",
+          "questionTypes": [
+            "Lecture Note Completion"
+          ],
+          "audio": "./assets/audio/listening/s4-bioluminescence.mp3"
+        }
+      ],
+      "file": "content/listening/sets/starter-pack-01.json"
+    }
+  ],
+  "writing": {
+    "task1": [
+      {
+        "id": "wr-t1-bar-renewable",
+        "task": 1,
+        "title": "Renewable Electricity Share in Four Countries (2015 vs 2025)",
+        "year": 2026,
+        "essayType": "Bar Chart",
+        "topic": "Environment",
+        "durationMinutes": 20,
+        "minWords": 150,
+        "chartImage": "./assets/images/writing/t1-bar-renewable.svg",
+        "sampleCount": 1,
+        "file": "content/writing/task1/t1-bar-renewable.json"
+      },
+      {
+        "id": "wr-t1-line-commute",
+        "task": 1,
+        "title": "Daily Commuters by Transport Mode in Metro City (2005–2025)",
+        "year": 2026,
+        "essayType": "Line Graph",
+        "topic": "Transport",
+        "durationMinutes": 20,
+        "minWords": 150,
+        "chartImage": "./assets/images/writing/t1-line-commute.svg",
+        "sampleCount": 1,
+        "file": "content/writing/task1/t1-line-commute.json"
+      },
+      {
+        "id": "wr-t1-map-harbor",
+        "task": 1,
+        "title": "Redevelopment of Riverside Town Center (2000 vs 2025)",
+        "year": 2026,
+        "essayType": "Map",
+        "topic": "Urbanization",
+        "durationMinutes": 20,
+        "minWords": 150,
+        "chartImage": "./assets/images/writing/t1-map-harbor.svg",
+        "sampleCount": 1,
+        "file": "content/writing/task1/t1-map-harbor.json"
+      },
+      {
+        "id": "wr-t1-pie-spending",
+        "task": 1,
+        "title": "Average Household Monthly Budget (2000 vs 2025)",
+        "year": 2025,
+        "essayType": "Pie Chart",
+        "topic": "Economy",
+        "durationMinutes": 20,
+        "minWords": 150,
+        "chartImage": "./assets/images/writing/t1-pie-spending.svg",
+        "sampleCount": 1,
+        "file": "content/writing/task1/t1-pie-spending.json"
+      },
+      {
+        "id": "wr-t1-process-recycling",
+        "task": 1,
+        "title": "Closed-Loop Process of Recycling Plastic Bottles",
+        "year": 2026,
+        "essayType": "Process",
+        "topic": "Environment",
+        "durationMinutes": 20,
+        "minWords": 150,
+        "chartImage": "./assets/images/writing/t1-process-recycling.svg",
+        "sampleCount": 1,
+        "file": "content/writing/task1/t1-process-recycling.json"
+      },
+      {
+        "id": "wr-t1-table-study",
+        "task": 1,
+        "title": "International University Enrolments by Field (2018 vs 2024)",
+        "year": 2025,
+        "essayType": "Table",
+        "topic": "Education",
+        "durationMinutes": 20,
+        "minWords": 150,
+        "chartImage": "./assets/images/writing/t1-table-study.svg",
+        "sampleCount": 1,
+        "file": "content/writing/task1/t1-table-study.json"
+      }
+    ],
+    "task2": [
+      {
+        "id": "wr-t2-ai-education",
+        "task": 2,
+        "title": "AI Tutors vs Human Teachers in Schools",
+        "year": 2026,
+        "essayType": "Discussion (Both Views)",
+        "topic": "Education",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-ai-education.json"
+      },
+      {
+        "id": "wr-t2-cultural-heritage",
+        "task": 2,
+        "title": "Preserving Historic Buildings vs Modern Urban Development",
+        "year": 2026,
+        "essayType": "Discussion (Both Views)",
+        "topic": "Urbanization",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-cultural-heritage.json"
+      },
+      {
+        "id": "wr-t2-gap-year",
+        "task": 2,
+        "title": "Taking a Gap Year Before University",
+        "year": 2025,
+        "essayType": "Two-Part Question",
+        "topic": "Education",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-gap-year.json"
+      },
+      {
+        "id": "wr-t2-plastic-tax",
+        "task": 2,
+        "title": "Taxing Single-Use Plastics vs Public Education",
+        "year": 2026,
+        "essayType": "Opinion (Agree or Disagree)",
+        "topic": "Environment",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-plastic-tax.json"
+      },
+      {
+        "id": "wr-t2-preventive-health",
+        "task": 2,
+        "title": "Funding Preventive Healthcare vs Hospital Treatment",
+        "year": 2025,
+        "essayType": "Opinion (Agree or Disagree)",
+        "topic": "Health",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-preventive-health.json"
+      },
+      {
+        "id": "wr-t2-public-transit",
+        "task": 2,
+        "title": "Free Public Transport to Reduce Urban Traffic",
+        "year": 2026,
+        "essayType": "Advantages & Disadvantages",
+        "topic": "Transport",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-public-transit.json"
+      },
+      {
+        "id": "wr-t2-remote-work",
+        "task": 2,
+        "title": "Remote Work vs Traditional Office",
+        "year": 2026,
+        "essayType": "Opinion (Agree or Disagree)",
+        "topic": "Work & Career",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-remote-work.json"
+      },
+      {
+        "id": "wr-t2-urban-loneliness",
+        "task": 2,
+        "title": "Causes and Solutions of Social Isolation in Modern Cities",
+        "year": 2025,
+        "essayType": "Problem & Solution",
+        "topic": "Society",
+        "durationMinutes": 40,
+        "minWords": 250,
+        "sampleCount": 1,
+        "file": "content/writing/task2/t2-urban-loneliness.json"
+      }
+    ],
+    "twoTask": [
+      {
+        "id": "wr-two-task-01",
+        "title": "Full Writing Mock 01 — Renewable Energy & Remote Work",
+        "year": 2026,
+        "durationMinutes": 60,
+        "task1Title": "Renewable Electricity Share in Four Countries (2015 vs 2025)",
+        "task2Title": "Remote Work vs Traditional Office",
+        "file": "content/writing/two-task/two-task-01.json"
+      },
+      {
+        "id": "wr-two-task-02",
+        "title": "Full Writing Mock 02 — Urban Commuting & Free Public Transit",
+        "year": 2026,
+        "durationMinutes": 60,
+        "task1Title": "Daily Commuters by Transport Mode in Metro City (2005–2025)",
+        "task2Title": "Free Public Transport to Reduce Urban Traffic",
+        "file": "content/writing/two-task/two-task-02.json"
+      },
+      {
+        "id": "wr-two-task-03",
+        "title": "Full Writing Mock 03 — Plastic Recycling & Plastic Taxes",
+        "year": 2026,
+        "durationMinutes": 60,
+        "task1Title": "Closed-Loop Process of Recycling Plastic Bottles",
+        "task2Title": "Taxing Single-Use Plastics vs Public Education",
+        "file": "content/writing/two-task/two-task-03.json"
+      }
+    ]
+  },
+  "dictation": [
+    {
+      "id": "dc-starter1-s1",
+      "title": "Listening Starter 01 — Section 1 — University Accommodation Enquiry",
+      "set": "Listening Starter 01",
+      "sectionCount": 1,
+      "sentenceCount": 13,
+      "accent": "British English",
+      "audio": "./assets/audio/listening/s1-accommodation.mp3",
+      "file": "content/dictation/sets/dictation-s1.json"
+    },
+    {
+      "id": "dc-starter1-s2",
+      "title": "Listening Starter 01 — Section 2 — Harbor Heritage Park Orientation",
+      "set": "Listening Starter 01",
+      "sectionCount": 1,
+      "sentenceCount": 7,
+      "accent": "Australian English",
+      "audio": "./assets/audio/listening/s2-heritage-park.mp3",
+      "file": "content/dictation/sets/dictation-s2.json"
+    },
+    {
+      "id": "dc-starter1-s3",
+      "title": "Listening Starter 01 — Section 3 — Urban Beekeeping Research Seminar",
+      "set": "Listening Starter 01",
+      "sectionCount": 1,
+      "sentenceCount": 7,
+      "accent": "British & Australian English",
+      "audio": "./assets/audio/listening/s3-urban-bees.mp3",
+      "file": "content/dictation/sets/dictation-s3.json"
+    },
+    {
+      "id": "dc-starter1-s4",
+      "title": "Listening Starter 01 — Section 4 — Deep-Sea Bioluminescence Lecture",
+      "set": "Listening Starter 01",
+      "sectionCount": 1,
+      "sentenceCount": 7,
+      "accent": "British English",
+      "audio": "./assets/audio/listening/s4-bioluminescence.mp3",
+      "file": "content/dictation/sets/dictation-s4.json"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "vc-academic-connectors",
+      "topic": "Academic IELTS Writing & Speaking Phrases",
+      "topicVi": "Cụm từ học thuật Writing & Speaking",
+      "level": "Band 8.0+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/academic-connectors.json"
+    },
+    {
+      "id": "vc-culture-travel",
+      "topic": "Culture, Travel & Daily Life",
+      "topicVi": "Văn hóa, Du lịch & Đời sống",
+      "level": "Band 7.0+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/culture-travel.json"
+    },
+    {
+      "id": "vc-education",
+      "topic": "Education & Learning",
+      "topicVi": "Giáo dục & Học tập",
+      "level": "Band 7.5+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/education.json"
+    },
+    {
+      "id": "vc-environment",
+      "topic": "Environment & Climate",
+      "topicVi": "Môi trường & Khí hậu",
+      "level": "Band 7.5+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/environment.json"
+    },
+    {
+      "id": "vc-health-society",
+      "topic": "Health & Society",
+      "topicVi": "Sức khỏe & Xã hội",
+      "level": "Band 7.5+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/health-society.json"
+    },
+    {
+      "id": "vc-technology",
+      "topic": "Technology & AI",
+      "topicVi": "Công nghệ & Trí tuệ nhân tạo",
+      "level": "Band 7.5+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/technology.json"
+    },
+    {
+      "id": "vc-urbanization",
+      "topic": "Cities & Urbanization",
+      "topicVi": "Đô thị hóa & Thành phố",
+      "level": "Band 7.5+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/urbanization.json"
+    },
+    {
+      "id": "vc-work-economy",
+      "topic": "Work & Economy",
+      "topicVi": "Công việc & Kinh tế",
+      "level": "Band 7.5+",
+      "wordCount": 15,
+      "file": "content/vocab/packs/work-economy.json"
+    }
+  ]
+}

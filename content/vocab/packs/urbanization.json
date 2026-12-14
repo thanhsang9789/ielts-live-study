@@ -1,0 +1,128 @@
+{
+  "id": "vc-urbanization",
+  "topic": "Cities & Urbanization",
+  "topicVi": "Đô thị hóa & Thành phố",
+  "level": "Band 7.5+",
+  "words": [
+    {
+      "word": "infrastructure",
+      "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+      "pos": "n.",
+      "meaningVi": "cơ sở hạ tầng",
+      "meaningEn": "basic physical systems like roads and power",
+      "example": "Modern rail infrastructure eases highway bottlenecks."
+    },
+    {
+      "word": "congestion",
+      "ipa": "/kənˈdʒes.tʃən/",
+      "pos": "n.",
+      "meaningVi": "sự tắc nghẽn",
+      "meaningEn": "overcrowding of traffic on roads",
+      "example": "Congestion charges encourage commuters to take the metro."
+    },
+    {
+      "word": "metropolitan",
+      "ipa": "/ˌmet.rəˈpɒl.ɪ.tən/",
+      "pos": "adj.",
+      "meaningVi": "thuộc đô thị lớn",
+      "meaningEn": "relating to a large dense city and suburbs",
+      "example": "Metropolitan regions often experience warmer night temperatures."
+    },
+    {
+      "word": "pedestrianize",
+      "ipa": "/pəˈdes.tri.ə.naɪz/",
+      "pos": "v.",
+      "meaningVi": "chuyển thành phố đi bộ",
+      "meaningEn": "make a street free of motor vehicles",
+      "example": "City planners decided to pedestrianize the historic waterfront."
+    },
+    {
+      "word": "redevelopment",
+      "ipa": "/ˌriː.dɪˈvel.əp.mənt/",
+      "pos": "n.",
+      "meaningVi": "sự tái phát triển",
+      "meaningEn": "rebuilding or renovating an urban area",
+      "example": "Harbor redevelopment turned old warehouses into cafés."
+    },
+    {
+      "word": "commuter",
+      "ipa": "/kəˈmjuː.tər/",
+      "pos": "n.",
+      "meaningVi": "người đi làm hằng ngày",
+      "meaningEn": "person who travels regularly to work",
+      "example": "Thousands of daily commuters rely on the suburban train."
+    },
+    {
+      "word": "affordability",
+      "ipa": "/əˌfɔː.dəˈbɪl.ə.ti/",
+      "pos": "n.",
+      "meaningVi": "khả năng chi trả",
+      "meaningEn": "extent to which something is reasonably priced",
+      "example": "Housing affordability is a pressing issue for young graduates."
+    },
+    {
+      "word": "gentrification",
+      "ipa": "/ˌdʒen.trɪ.fɪˈkeɪ.ʃən/",
+      "pos": "n.",
+      "meaningVi": "sự chỉnh trang làm tăng giá khu phố",
+      "meaningEn": "renovation that raises property values and displaces locals",
+      "example": "Rapid gentrification can push out longtime family shops."
+    },
+    {
+      "word": "amenities",
+      "ipa": "/əˈmiː.nə.tiz/",
+      "pos": "n.",
+      "meaningVi": "tiện ích công cộng",
+      "meaningEn": "useful features or facilities of a place",
+      "example": "Residents appreciate local amenities like libraries and parks."
+    },
+    {
+      "word": "high-density",
+      "ipa": "/ˌhaɪ ˈden.sə.ti/",
+      "pos": "adj.",
+      "meaningVi": "mật độ cao",
+      "meaningEn": "closely compacted housing or population",
+      "example": "High-density neighborhoods work best near transit lines."
+    },
+    {
+      "word": "preservation",
+      "ipa": "/ˌprez.əˈveɪ.ʃən/",
+      "pos": "n.",
+      "meaningVi": "sự bảo tồn di sản",
+      "meaningEn": "maintaining historic sites in their original state",
+      "example": "Heritage preservation protects a city's architectural soul."
+    },
+    {
+      "word": "retrofit",
+      "ipa": "/ˈret.rəʊ.fɪt/",
+      "pos": "v.",
+      "meaningVi": "cải tạo nâng cấp",
+      "meaningEn": "add new technology or insulation to an older building",
+      "example": "Architects can retrofit old factories into modern studios."
+    },
+    {
+      "word": "urban sprawl",
+      "ipa": "/ˈɜː.bən sprɔːl/",
+      "pos": "n.",
+      "meaningVi": "sự mở rộng đô thị dàn trải",
+      "meaningEn": "uncontrolled expansion of urban areas",
+      "example": "Unchecked urban sprawl encroaches on fertile farmland."
+    },
+    {
+      "word": "walkable",
+      "ipa": "/ˈwɔː.kə.bəl/",
+      "pos": "adj.",
+      "meaningVi": "thuận tiện đi bộ",
+      "meaningEn": "safe and pleasant to travel on foot",
+      "example": "Walkable neighborhoods foster spontaneous social interaction."
+    },
+    {
+      "word": "vibrant",
+      "ipa": "/ˈvaɪ.brənt/",
+      "pos": "adj.",
+      "meaningVi": "sôi động, đầy sức sống",
+      "meaningEn": "full of energy and enthusiasm",
+      "example": "Night markets give the downtown district a vibrant atmosphere."
+    }
+  ]
+}

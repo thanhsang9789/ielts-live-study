@@ -1,0 +1,87 @@
+{
+  "id": "wr-t1-line-commute",
+  "task": 1,
+  "title": "Daily Commuters by Transport Mode in Metro City (2005–2025)",
+  "year": 2026,
+  "essayType": "Line Graph",
+  "topic": "Transport",
+  "durationMinutes": 20,
+  "minWords": 150,
+  "chartImage": "./assets/images/writing/t1-line-commute.svg",
+  "prompt": "The line graph shows the number of daily commuters using metro rail, private cars, and cycling in Metro City between 2005 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "The line graph tracks daily commuter numbers across three modes of transport in Metro City over a 20-year period from 2005 to 2025.",
+          "vi": "Biểu đồ đường theo dõi số người đi làm hằng ngày theo 3 phương tiện giai đoạn 2005–2025."
+        }
+      ]
+    },
+    {
+      "section": "Overview",
+      "labelVi": "Tổng quan",
+      "ideas": [
+        {
+          "en": "Metro rail and cycling rose dramatically, whereas private car commuting declined after peaking in 2010.",
+          "vi": "Tàu điện ngầm và xe đạp tăng mạnh; ô tô cá nhân giảm sau đỉnh năm 2010."
+        },
+        {
+          "en": "Metro rail overtook private cars around 2018 to become the dominant mode.",
+          "vi": "Tàu điện vượt ô tô cá nhân để trở thành phương tiện chính."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Metro & Ô tô)",
+      "ideas": [
+        {
+          "en": "Private cars began at 310,000 in 2005, peaked at 330,000 in 2010, then dropped steadily to 210,000 in 2025.",
+          "vi": "Ô tô bắt đầu 310k, đạt đỉnh 330k năm 2010 rồi giảm còn 210k."
+        },
+        {
+          "en": "Metro ridership more than tripled from 110,000 to 365,000.",
+          "vi": "Metro tăng hơn gấp 3 từ 110k lên 365k."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Xe đạp)",
+      "ideas": [
+        {
+          "en": "Cycling remained the smallest category throughout, yet surged more than fourfold from 35,000 to 160,000.",
+          "vi": "Xe đạp vẫn thấp nhất nhưng tăng hơn 4 lần từ 35k lên 160k."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "The [chart/diagram/map] illustrates..."
+    },
+    {
+      "label": "Overview (Tổng quan)",
+      "starter": "Overall, it is clear that..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "Looking at the details, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "In contrast / Meanwhile, ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 141,
+      "essay": "The line graph tracks the number of daily commuters using metro rail, private cars, and bicycles in Metro City from 2005 to 2025.\n\nOverall, sustainable transport modes experienced rapid expansion, whereas car commuting contracted after reaching a peak in 2010. Notably, metro rail overtook private cars in the late 2010s to become the city's primary commuting option.\n\nIn 2005, private cars dominated with 310,000 daily users and edged up to 330,000 by 2010. Thereafter, car usage fell steadily to 210,000 in 2025. Conversely, metro rail passengers climbed continuously from 110,000 in 2005 to 290,000 in 2020 before surging to 365,000 at the end of the period.\n\nCycling accounted for the fewest commuters throughout the two decades, yet recorded the fastest proportional rise. Starting at just 35,000 in 2005, bicycle commuting accelerated sharply after 2015 to reach 160,000 daily trips by 2025."
+    }
+  ]
+}

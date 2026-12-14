@@ -1,0 +1,128 @@
+{
+  "id": "vc-technology",
+  "topic": "Technology & AI",
+  "topicVi": "Công nghệ & Trí tuệ nhân tạo",
+  "level": "Band 7.5+",
+  "words": [
+    {
+      "word": "algorithm",
+      "ipa": "/ˈæl.ɡə.rɪ.ðəm/",
+      "pos": "n.",
+      "meaningVi": "thuật toán",
+      "meaningEn": "set of rules followed in calculations by a computer",
+      "example": "Streaming algorithms recommend music tailored to your mood."
+    },
+    {
+      "word": "automation",
+      "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
+      "pos": "n.",
+      "meaningVi": "tự động hóa",
+      "meaningEn": "use of largely automatic equipment in operations",
+      "example": "Automation handles repetitive tasks while creating new tech roles."
+    },
+    {
+      "word": "indispensable",
+      "ipa": "/ˌɪn.dɪˈspen.sə.bəl/",
+      "pos": "adj.",
+      "meaningVi": "không thể thiếu",
+      "meaningEn": "absolutely necessary",
+      "example": "Cloud backups have become indispensable for remote teams."
+    },
+    {
+      "word": "obsolete",
+      "ipa": "/ˌɒb.səˈliːt/",
+      "pos": "adj.",
+      "meaningVi": "lỗi thời",
+      "meaningEn": "no longer produced or used; out of date",
+      "example": "Streaming platforms rendered optical discs nearly obsolete."
+    },
+    {
+      "word": "innovative",
+      "ipa": "/ˈɪn.ə.və.tɪv/",
+      "pos": "adj.",
+      "meaningVi": "đổi mới, sáng tạo",
+      "meaningEn": "featuring new methods or original ideas",
+      "example": "Innovative cool-roof coatings lower summer electricity bills."
+    },
+    {
+      "word": "cybersecurity",
+      "ipa": "/ˌsaɪ.bə.sɪˈkjʊə.rə.ti/",
+      "pos": "n.",
+      "meaningVi": "an ninh mạng",
+      "meaningEn": "protection of digital systems from attacks",
+      "example": "Banks invest heavily in cybersecurity to guard user data."
+    },
+    {
+      "word": "disruptive",
+      "ipa": "/dɪsˈrʌp.tɪv/",
+      "pos": "adj.",
+      "meaningVi": "mang tính đột phá / gây gián đoạn",
+      "meaningEn": "radically changing an existing industry",
+      "example": "Generative AI is a disruptive force in software development."
+    },
+    {
+      "word": "intuitive",
+      "ipa": "/ɪnˈtjuː.ɪ.tɪv/",
+      "pos": "adj.",
+      "meaningVi": "trực quan, dễ dùng",
+      "meaningEn": "easy to understand and use without instruction",
+      "example": "An intuitive interface reduces friction for first-time learners."
+    },
+    {
+      "word": "privacy",
+      "ipa": "/ˈprɪv.ə.si/",
+      "pos": "n.",
+      "meaningVi": "quyền riêng tư",
+      "meaningEn": "state of being free from unwanted surveillance",
+      "example": "Strict data-privacy laws protect citizens from tracking."
+    },
+    {
+      "word": "digital divide",
+      "ipa": "/ˈdɪdʒ.ɪ.təl dɪˈvaɪd/",
+      "pos": "n.",
+      "meaningVi": "khoảng cách số",
+      "meaningEn": "gulf between those with and without internet access",
+      "example": "Rural broadband projects aim to narrow the digital divide."
+    },
+    {
+      "word": "autonomous",
+      "ipa": "/ɔːˈtɒn.ə.məs/",
+      "pos": "adj.",
+      "meaningVi": "tự hành, tự chủ",
+      "meaningEn": "acting independently without human control",
+      "example": "Autonomous electric shuttles are being tested in campuses."
+    },
+    {
+      "word": "misinformation",
+      "ipa": "/ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+      "pos": "n.",
+      "meaningVi": "thông tin sai lệch",
+      "meaningEn": "false or inaccurate information spread online",
+      "example": "Fact-checking portals help curb viral misinformation."
+    },
+    {
+      "word": "efficiency",
+      "ipa": "/ɪˈfɪʃ.ən.si/",
+      "pos": "n.",
+      "meaningVi": "hiệu suất",
+      "meaningEn": "achieving maximum output with minimum wasted effort",
+      "example": "Optical sensors boost recycling sorting efficiency."
+    },
+    {
+      "word": "immersive",
+      "ipa": "/ɪˈmɜː.sɪv/",
+      "pos": "adj.",
+      "meaningVi": "nhập vai, sống động",
+      "meaningEn": "deeply engaging and surrounding the user",
+      "example": "Podcasts offer an immersive way to absorb natural English."
+    },
+    {
+      "word": "breakthrough",
+      "ipa": "/ˈbreɪk.θruː/",
+      "pos": "n.",
+      "meaningVi": "bước đột phá",
+      "meaningEn": "sudden dramatic and important discovery",
+      "example": "Battery breakthroughs are extending electric vehicle range."
+    }
+  ]
+}

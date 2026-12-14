@@ -1,0 +1,79 @@
+{
+  "id": "wr-t1-table-study",
+  "task": 1,
+  "title": "International University Enrolments by Field (2018 vs 2024)",
+  "year": 2025,
+  "essayType": "Table",
+  "topic": "Education",
+  "durationMinutes": 20,
+  "minWords": 150,
+  "chartImage": "./assets/images/writing/t1-table-study.svg",
+  "prompt": "The table gives information about international university enrolments across five academic fields in 2018 and 2024, together with percentage changes. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "The table compares international student enrolments across five disciplines in 2018 and 2024.",
+          "vi": "Bảng số liệu so sánh số sinh viên quốc tế ở 5 ngành học năm 2018 và 2024."
+        }
+      ]
+    },
+    {
+      "section": "Overview",
+      "labelVi": "Tổng quan",
+      "ideas": [
+        {
+          "en": "Four of the five fields expanded, led by a 90% surge in Computer Science & AI, whereas Humanities & Arts was the sole discipline to contract.",
+          "vi": "4/5 ngành tăng trưởng, nổi bật nhất là CS & AI (+90%), riêng Nhân văn & Nghệ thuật giảm."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1",
+      "ideas": [
+        {
+          "en": "Business remained the most populous field (112,500 to 124,900), while Computer Science & AI nearly doubled to 91,600.",
+          "vi": "Kinh doanh đông nhất; CS & AI gần như tăng gấp đôi lên 91,600."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2",
+      "ideas": [
+        {
+          "en": "Health & Medicine jumped 44.9%, Engineering grew 10%, and Humanities dropped 18.1% to 28,500.",
+          "vi": "Y tế tăng 44.9%, Kỹ thuật tăng 10%, Nhân văn giảm 18.1%."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "The [chart/diagram/map] illustrates..."
+    },
+    {
+      "label": "Overview (Tổng quan)",
+      "starter": "Overall, it is clear that..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "Looking at the details, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "In contrast / Meanwhile, ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 132,
+      "essay": "The table compares international university enrolments across five fields of study between 2018 and 2024.\n\nOverall, global student demand grew in four out of five academic fields, with Computer Science and AI experiencing by far the fastest expansion. By contrast, Humanities and Arts was the only sector to lose enrolments, while Business and Management remained the largest overall.\n\nIn 2018, Business attracted 112,500 international students, rising moderately by 11% to 124,900 in 2024. Computer Science and AI recorded the most dramatic trajectory, soaring by 90% from 48,200 to 91,600 and overtaking Engineering to claim second place.\n\nHealth and Medicine also posted robust growth of 44.9%, climbing from 39,400 to 57,100, whereas Engineering rose modestly by 10% to 70,400. Conversely, enrolments in Humanities and Arts fell by 18.1%, dropping from 34,800 to 28,500."
+    }
+  ]
+}

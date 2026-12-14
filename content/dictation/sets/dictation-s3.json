@@ -1,0 +1,59 @@
+{
+  "id": "dc-starter1-s3",
+  "title": "Listening Starter 01 — Section 3 — Urban Beekeeping Research Seminar",
+  "set": "Listening Starter 01",
+  "sectionCount": 1,
+  "accent": "British & Australian English",
+  "audio": "./assets/audio/listening/s3-urban-bees.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "speaker": "Maya",
+      "start": 0.0,
+      "end": 7.13,
+      "text": "Hey Liam, have you finished analyzing the survey data for our urban beekeeping seminar presentation?"
+    },
+    {
+      "id": 2,
+      "speaker": "Liam",
+      "start": 7.13,
+      "end": 20.68,
+      "text": "Almost, Maya! I was genuinely surprised by the rooftop hive statistics. Everyone assumes countryside meadows have higher pollination diversity, yet city gardens actually bloom across a longer season."
+    },
+    {
+      "id": 3,
+      "speaker": "Maya",
+      "start": 20.68,
+      "end": 33.14,
+      "text": "Right, because municipal parks and balcony pots contain ornamental flowers from spring well into late autumn. Did Professor Clark approve our focus on solitary native bees too?"
+    },
+    {
+      "id": 4,
+      "speaker": "Liam",
+      "start": 33.14,
+      "end": 44.92,
+      "text": "Yes, she warned us not to focus exclusively on honeybees. Overcrowding too many commercial honeybee hives on city rooftops can actually create competition for nectar with wild bumblebees."
+    },
+    {
+      "id": 5,
+      "speaker": "Maya",
+      "start": 44.92,
+      "end": 57.34,
+      "text": "That's a brilliant critical angle for our discussion section. For the methodology slide, should we include the interviews with all forty residents or just summarize the three main barriers they mentioned?"
+    },
+    {
+      "id": 6,
+      "speaker": "Liam",
+      "start": 57.34,
+      "end": 67.91,
+      "text": "Let's summarize the three main barriers—fear of stings, lack of balcony space, and uncertainty about pesticide-free soil—and put the full questionnaire in our appendix."
+    },
+    {
+      "id": 7,
+      "speaker": "Maya",
+      "start": 67.91,
+      "end": 77.79,
+      "text": "Smart idea. I'll design a clear comparison chart tonight, and let's rehearse our timing tomorrow afternoon so we stay strictly under twelve minutes."
+    }
+  ]
+}

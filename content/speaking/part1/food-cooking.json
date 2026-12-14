@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-food-cooking",
+  "part": 1,
+  "topic": "Food & Cooking",
+  "cycle": "Q2-2026",
+  "category": "Daily Life",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Do you like cooking?",
+      "sampleAnswer": "I enjoy cooking simple weekday meals because it lets me control the ingredients and it's surprisingly therapeutic after a busy day.",
+      "vocab": [
+        "control the ingredients",
+        "therapeutic",
+        "home-cooked"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "What is your favorite local dish?",
+      "sampleAnswer": "I'd have to say pho or bun cha—the balance of fragrant herbs, savory broth, and fresh noodles never gets old.",
+      "vocab": [
+        "fragrant herbs",
+        "savory broth",
+        "never gets old"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Did you learn to cook when you were a child?",
+      "sampleAnswer": "I picked up the basics by helping my mother chop vegetables and stir-fry greens on weekends, and I improved properly when I moved out for university.",
+      "vocab": [
+        "picked up the basics",
+        "stir-fry",
+        "moved out"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Do you prefer eating at home or eating out?",
+      "sampleAnswer": "Eating at home is healthier and far more budget-friendly on weekdays, while dining out with friends is my favorite weekend treat.",
+      "vocab": [
+        "budget-friendly",
+        "dining out",
+        "weekend treat"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Would you like to try cooking a dish from another country?",
+      "sampleAnswer": "Yes, I've been meaning to learn how to make authentic Japanese ramen broth from scratch or traditional Italian risotto.",
+      "vocab": [
+        "from scratch",
+        "authentic",
+        "culinary skills"
+      ]
+    }
+  ]
+}

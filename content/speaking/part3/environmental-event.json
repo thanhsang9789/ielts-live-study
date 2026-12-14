@@ -1,0 +1,37 @@
+{
+  "id": "sp-p3-environmental-event",
+  "part": 3,
+  "topic": "A local environmental initiative you know about",
+  "linkedPart2Id": "sp-p2-environmental-event",
+  "cycle": "Q2-2026",
+  "category": "Environment",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Who holds greater responsibility for protecting the environment: individuals or governments?",
+      "sampleAnswer": "Both matter, yet governments hold the decisive leverage through clean-energy policy, public transit investment, and strict industrial regulations.",
+      "vocab": [
+        "civic pride",
+        "native shade trees"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "How can cities encourage residents to recycle more consistently?",
+      "sampleAnswer": "Clear color-coded bins, convenient curbside collection, and small financial deposits on bottles dramatically boost participation.",
+      "vocab": [
+        "civic pride",
+        "native shade trees"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Are young people more environmentally conscious than previous generations?",
+      "sampleAnswer": "Generally yes—growing up with climate news and social campaigns has made sustainability a core expectation for many young consumers.",
+      "vocab": [
+        "civic pride",
+        "native shade trees"
+      ]
+    }
+  ]
+}

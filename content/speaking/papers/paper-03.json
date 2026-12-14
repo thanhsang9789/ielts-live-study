@@ -1,0 +1,89 @@
+{
+  "id": "sp-paper-03",
+  "title": "Speaking Mock Paper 03 — Digital Tools & Mentorship",
+  "cycle": "Q3-2026",
+  "difficulty": "Band 7.0–8.5",
+  "part1": {
+    "topic": "Websites",
+    "questions": [
+      {
+        "id": "p1-q1",
+        "text": "What kinds of websites do you visit most often?",
+        "sampleAnswer": "Mostly educational platforms, news portals, and GitHub. When I'm preparing for IELTS, I also spend a fair amount of time on online dictionaries and podcast sites.",
+        "vocab": [
+          "educational platforms",
+          "news portals",
+          "spend a fair amount of time"
+        ]
+      },
+      {
+        "id": "p1-q2",
+        "text": "What is your favorite website and why?",
+        "sampleAnswer": "I'd probably pick Wikipedia or YouTube—both let me dive into almost any academic topic in minutes, whether it's urban climate science or English pronunciation.",
+        "vocab": [
+          "dive into",
+          "academic topic",
+          "accessible"
+        ]
+      },
+      {
+        "id": "p1-q3",
+        "text": "Are there any websites you used to visit that you no longer use?",
+        "sampleAnswer": "Yes, I used to browse traditional web forums every evening, but most of those communities have migrated to Discord servers or short-form apps.",
+        "vocab": [
+          "web forums",
+          "migrated to",
+          "short-form apps"
+        ]
+      },
+      {
+        "id": "p1-q4",
+        "text": "Do you prefer reading news on websites or on social media?",
+        "sampleAnswer": "Definitely on dedicated news websites. They usually offer deeper fact-checked journalism without the sensational clickbait you get in social feeds.",
+        "vocab": [
+          "fact-checked journalism",
+          "sensational clickbait",
+          "in-depth"
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "topic": "Describe a person who helped you learn an important skill",
+    "bullets": [
+      "Who this person is",
+      "What skill they taught you",
+      "How they helped you improve",
+      "And explain how you feel about their support"
+    ],
+    "prepSeconds": 60,
+    "talkSeconds": 120,
+    "sampleAnswer": "I'd like to talk about my university mentor, Mr. Minh, who taught me how to structure persuasive presentations in English. Before working with him, I used to cram slides with text and rush through my delivery whenever I felt nervous. He patiently coached me to open with a vivid story, pause deliberately between key points, and record mock rehearsals. Thanks to his constructive feedback, I not only passed my final defense with distinction but also gained confidence in IELTS Speaking.",
+    "vocab": [
+      "constructive feedback",
+      "pause deliberately",
+      "cram slides",
+      "with distinction"
+    ]
+  },
+  "part3": {
+    "topic": "A person who helped you learn an important skill",
+    "questions": [
+      {
+        "id": "p3-q1",
+        "text": "What qualities make someone an effective teacher or mentor?",
+        "sampleAnswer": "Patience, empathy, clear communication, and the ability to break complex ideas into encouraging, manageable steps."
+      },
+      {
+        "id": "p3-q2",
+        "text": "Is it better to learn practical skills from a mentor or through online tutorials?",
+        "sampleAnswer": "Online tutorials are fantastic for foundational concepts, yet a live mentor spots blind spots and gives personalized corrections you can't get from a video."
+      },
+      {
+        "id": "p3-q3",
+        "text": "How important is lifelong learning in today's job market?",
+        "sampleAnswer": "It's essential—rapid automation means technical tools evolve every few years, so adaptability matters more than a single degree."
+      }
+    ]
+  }
+}

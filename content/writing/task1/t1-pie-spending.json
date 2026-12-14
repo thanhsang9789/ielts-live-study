@@ -1,0 +1,79 @@
+{
+  "id": "wr-t1-pie-spending",
+  "task": 1,
+  "title": "Average Household Monthly Budget (2000 vs 2025)",
+  "year": 2025,
+  "essayType": "Pie Chart",
+  "topic": "Economy",
+  "durationMinutes": 20,
+  "minWords": 150,
+  "chartImage": "./assets/images/writing/t1-pie-spending.svg",
+  "prompt": "The two pie charts compare how an average household allocated its monthly budget across five categories in 2000 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "The pie charts compare the breakdown of average monthly household expenditure across five areas in 2000 and 2025.",
+          "vi": "Hai biểu đồ tròn so sánh cơ cấu chi tiêu hộ gia đình năm 2000 và 2025."
+        }
+      ]
+    },
+    {
+      "section": "Overview",
+      "labelVi": "Tổng quan",
+      "ideas": [
+        {
+          "en": "Housing remained the largest expense and absorbed a notably larger share by 2025, while food dropped markedly.",
+          "vi": "Nhà ở chiếm tỷ trọng lớn nhất và tăng mạnh, trong khi thực phẩm giảm rõ rệt."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1",
+      "ideas": [
+        {
+          "en": "Housing rose by 10 percentage points from 32% to 42%, while Education & Tech edged up from 12% to 14%.",
+          "vi": "Nhà ở tăng từ 32% lên 42%; Giáo dục & Công nghệ tăng nhẹ 12% → 14%."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2",
+      "ideas": [
+        {
+          "en": "Food fell from 28% to 20%, and Transport and Other declined slightly to 15% and 9% respectively.",
+          "vi": "Thực phẩm giảm từ 28% còn 20%; Giao thông và Khác giảm nhẹ."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "The [chart/diagram/map] illustrates..."
+    },
+    {
+      "label": "Overview (Tổng quan)",
+      "starter": "Overall, it is clear that..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "Looking at the details, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "In contrast / Meanwhile, ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 134,
+      "essay": "The pie charts compare average monthly household spending across five categories in 2000 and 2025.\n\nOverall, housing constituted the single largest outlay in both years and expanded substantially over the quarter century, whereas spending on food declined sharply. Minor shifts occurred across transport, education and technology, and miscellaneous expenses.\n\nIn 2000, housing accounted for nearly a third of household budgets at 32%, followed closely by food at 28%. By 2025, housing costs had surged by ten percentage points to 42%, widening the gap over food, which shrank to exactly one-fifth of total spending.\n\nMeanwhile, education and technology was the only other category to grow, edging up from 12% to 14%. Both transport and other expenses saw modest reductions of two percentage points each, falling from 17% to 15% and from 11% to 9%, respectively."
+    }
+  ]
+}

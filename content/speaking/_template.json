@@ -1,0 +1,18 @@
+{
+  "id": "sp-p1-example",
+  "part": 1,
+  "topic": "Example Topic",
+  "cycle": "Q3-2026",
+  "category": "Daily Life",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Sample IELTS Speaking question?",
+      "sampleAnswer": "Band 7.5+ sample response here.",
+      "vocab": [
+        "collocation one",
+        "useful phrase"
+      ]
+    }
+  ]
+}

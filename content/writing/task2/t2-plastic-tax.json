@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-plastic-tax",
+  "task": 2,
+  "title": "Taxing Single-Use Plastics vs Public Education",
+  "year": 2026,
+  "essayType": "Opinion (Agree or Disagree)",
+  "topic": "Environment",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Imposing heavy taxes on single-use plastic products is the most effective way to protect the environment. To what extent do you agree or disagree?",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Single-use plastics clog waterways and persist for centuries.",
+          "vi": "Nhựa dùng một lần gây ô nhiễm nguồn nước hàng trăm năm."
+        },
+        {
+          "en": "Thesis: Partly agree—taxes trigger fast behavioral change, yet affordable alternatives and producer responsibility are equally vital.",
+          "vi": "Luận điểm: Đồng ý một phần—thuế tạo thay đổi nhanh nhưng cần giải pháp thay thế giá rẻ và trách nhiệm doanh nghiệp."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Hiệu quả của thuế)",
+      "ideas": [
+        {
+          "en": "Bag levies in countries like Ireland and the UK slashed single-use bag consumption by over 80% within years.",
+          "vi": "Phí túi nhựa giúp giảm hơn 80% lượng tiêu thụ tại nhiều nước."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Cần kết hợp giải pháp khác)",
+      "ideas": [
+        {
+          "en": "Taxes alone burden low-income households unless paired with reusable infrastructure and strict packaging rules for manufacturers.",
+          "vi": "Chỉ đánh thuế sẽ gây gánh nặng cho người thu nhập thấp nếu thiếu hạ tầng tái sử dụng và quy định nhà sản xuất."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "Plastic taxes are a potent catalyst, best deployed within a broader circular-economy toolkit.",
+          "vi": "Thuế nhựa là chất xúc tác mạnh khi kết hợp trong chiến lược kinh tế tuần hoàn."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 171,
+      "essay": "Plastic waste has become one of the most visible ecological crises of the twenty-first century. While I agree that taxing single-use plastics is an exceptionally effective catalyst for reducing consumption, I contend that lasting progress also depends on manufacturer regulation and affordable reusable alternatives.\n\nFinancial disincentives work swiftly because they alter everyday habits at the point of purchase. Whenever governments introduce even modest fees on disposable carrier bags or beverage cups, shoppers rapidly adopt reusable totes and tumblers. Furthermore, revenue collected from plastic taxes can be ring-fenced to upgrade municipal recycling facilities and clean up polluted rivers.\n\nHowever, taxation alone is insufficient if consumers have no practical substitutes. Much plastic waste originates upstream in supermarket food packaging rather than consumer choice. Without strict laws requiring corporations to redesign packaging with biodegradable or refillable materials, heavy taxes risk penalizing lower-income families while leaving industrial output untouched.\n\nIn conclusion, taxing single-use plastics delivers immediate behavioral gains, yet it achieves maximum environmental impact only when combined with corporate packaging standards and accessible refill infrastructure."
+    }
+  ]
+}

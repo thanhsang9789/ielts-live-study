@@ -1,0 +1,428 @@
+{
+  "id": "rd-starter-pack-01",
+  "title": "Academic Reading Starter Test 01",
+  "set": "Starter Pack 01",
+  "category": "Starter Tests",
+  "durationMinutes": 60,
+  "totalQuestions": 40,
+  "questionTypes": [
+    "True / False / Not Given",
+    "Note Completion",
+    "Matching Headings",
+    "Multiple Choice",
+    "Summary Completion",
+    "Yes / No / Not Given",
+    "Matching Researchers"
+  ],
+  "passages": [
+    {
+      "id": "rd-starter1-p1",
+      "number": 1,
+      "title": "Cooling the Concrete: How Urban Microclimates Are Redesigned",
+      "durationMinutes": 20,
+      "questionRange": "1–13",
+      "questionTypes": [
+        "True / False / Not Given",
+        "Note Completion"
+      ],
+      "passageHtml": "\n<p><strong>A</strong> Across rapidly expanding metropolitan regions, temperatures in dense city centers routinely climb between three and seven degrees Celsius higher than in surrounding rural farmland. Meteorologists refer to this phenomenon as the Urban Heat Island (UHI) effect. Conventional asphalt roads and dark bitumen rooftops absorb up to ninety percent of incoming solar radiation during the afternoon and release that stored thermal energy slowly after sunset, preventing city air from cooling overnight.</p>\n<p><strong>B</strong> Historically, municipal planners treated rising summer heat primarily as an indoor engineering issue, relying on mechanical air conditioning to maintain livable offices and apartments. However, waste heat expelled from thousands of external condenser units actually intensifies outdoor street temperatures by up to 1.5 degrees Celsius in narrow high-rise corridors. This creates a costly feedback loop: hotter streets drive heavier cooling demand, straining electrical grids during peak afternoon hours.</p>\n<p><strong>C</strong> In response, a growing coalition of urban climatologists and architects is redesigning streetscapes to cool cities passively. One widely tested intervention involves coating roofs and pedestrian plazas with high-albedo mineral pigments that reflect sunlight rather than absorbing it. In field trials conducted across Mediterranean municipalities, reflective coatings lowered peak rooftop surface temperatures by nearly twenty degrees Celsius and trimmed indoor cooling consumption by roughly fifteen percent.</p>\n<p><strong>D</strong> Yet reflective surfaces alone carry unintended trade-offs. At street level, overly bright pavements can bounce ultraviolet glare onto pedestrians and nearby glass facades, making sunlit walkways feel uncomfortable even when air temperatures drop slightly. Consequently, planners increasingly pair cool materials with biological shading—particularly multi-layered tree canopies and vegetated \"green roofs.\" Through evapotranspiration, mature street trees convert liquid water into vapor, acting like silent natural air conditioners while filtering airborne dust.</p>\n<p><strong>E</strong> Equally vital is restoring wind corridors. During the late twentieth century, uninterrupted walls of waterfront skyscrapers inadvertently blocked coastal sea breezes from penetrating inland neighborhoods. Cities such as Stuttgart in Germany and Singapore now enforce ventilation-corridor zoning rules that preserve open green wedges and stagger building heights. Combined with permeable paving stones that retain rainwater for gradual evaporation, these passive strategies demonstrate that resilient cities can stay remarkably comfortable without endlessly expanding energy use.</p>\n",
+      "questionGroups": [
+        {
+          "type": "tfng",
+          "instruction": "Questions 1–7: Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE, or NOT GIVEN.",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Dense urban centers can be up to seven degrees warmer than nearby rural areas.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states temperatures routinely climb between three and seven degrees Celsius higher than surrounding rural farmland."
+            },
+            {
+              "number": 2,
+              "prompt": "Dark rooftops release all of their absorbed solar heat before sunset.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A explains they release stored thermal energy slowly AFTER sunset, preventing overnight cooling."
+            },
+            {
+              "number": 3,
+              "prompt": "External air-conditioning units can make narrow city streets even hotter.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B notes waste heat from condenser units intensifies outdoor street temperatures by up to 1.5°C."
+            },
+            {
+              "number": 4,
+              "prompt": "Mediterranean cities have made reflective roof paint legally mandatory for all new homes.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions field trials across Mediterranean municipalities, but says nothing about legal mandates."
+            },
+            {
+              "number": 5,
+              "prompt": "Highly reflective street pavements can cause uncomfortable glare for pedestrians.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D warns that overly bright pavements bounce ultraviolet glare onto pedestrians."
+            },
+            {
+              "number": 6,
+              "prompt": "Mature street trees require significantly more water than urban parks.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D explains trees cool via evapotranspiration, without comparing their water usage to parks."
+            },
+            {
+              "number": 7,
+              "prompt": "Tall waterfront skyscrapers sometimes prevent cool ocean breezes from reaching inland districts.",
+              "answer": "TRUE",
+              "explanation": "Paragraph E states uninterrupted walls of waterfront skyscrapers blocked coastal sea breezes from penetrating inland."
+            }
+          ]
+        },
+        {
+          "type": "completion",
+          "instruction": "Questions 8–13: Complete the notes below. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "template": "\n<ul style=\"line-height:2.1;padding-left:18px;\">\n  <li>Conventional dark asphalt and bitumen can absorb up to {{8}} percent of incoming solar energy.</li>\n  <li>Heavy afternoon cooling demand places strain on municipal electrical {{9}}.</li>\n  <li>Reflective mineral coatings cut peak rooftop surface heat by almost {{10}} degrees Celsius.</li>\n  <li>Street trees cool surrounding air naturally through a biological process called {{11}} while also trapping dust.</li>\n  <li>Both {{12}} and Singapore protect coastal or valley airflow through ventilation-corridor zoning.</li>\n  <li>Special {{13}} paving stones hold rainwater so it can evaporate gradually.</li>\n</ul>\n",
+          "items": [
+            {
+              "number": 8,
+              "answer": [
+                "90",
+                "ninety"
+              ],
+              "explanation": "Paragraph A: 'absorb up to ninety percent of incoming solar radiation'."
+            },
+            {
+              "number": 9,
+              "answer": [
+                "grids"
+              ],
+              "explanation": "Paragraph B: 'straining electrical grids during peak afternoon hours'."
+            },
+            {
+              "number": 10,
+              "answer": [
+                "20",
+                "twenty"
+              ],
+              "explanation": "Paragraph C: 'lowered peak rooftop surface temperatures by nearly twenty degrees Celsius'."
+            },
+            {
+              "number": 11,
+              "answer": [
+                "evapotranspiration"
+              ],
+              "explanation": "Paragraph D: 'Through evapotranspiration, mature street trees convert liquid water into vapor'."
+            },
+            {
+              "number": 12,
+              "answer": [
+                "Stuttgart"
+              ],
+              "explanation": "Paragraph E: 'Cities such as Stuttgart in Germany and Singapore now enforce ventilation-corridor zoning rules'."
+            },
+            {
+              "number": 13,
+              "answer": [
+                "permeable"
+              ],
+              "explanation": "Paragraph E: 'Combined with permeable paving stones that retain rainwater'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-starter1-p2",
+      "number": 2,
+      "title": "The Forgotten Craft of Polynesian Wayfinding",
+      "durationMinutes": 20,
+      "questionRange": "14–26",
+      "questionTypes": [
+        "Matching Headings",
+        "Multiple Choice",
+        "Summary Completion"
+      ],
+      "passageHtml": "\n<p><strong>A</strong> Long before European mariners carried magnetic compasses or brass sextants across open water, Pacific Island navigators sailed double-hulled voyaging canoes thousands of kilometers across the world's largest ocean. Spanning a vast maritime triangle bounded by Hawaii, Aotearoa (New Zealand), and Rapa Nui (Easter Island), these deliberate two-way expeditions relied entirely on acute sensory observation and memorized environmental knowledge—a discipline known today as wayfinding.</p>\n<p><strong>B</strong> At the heart of wayfinding is the star compass, a mental framework dividing the horizon into thirty-two directional houses. Rather than tracking stars high overhead, navigators focus on points where bright stars rise from or sink below the eastern and western horizons. Because celestial bodies follow predictable paths at a given latitude, memorizing over one hundred fifty star bearings allows a master navigator to hold a steady heading throughout the night, switching seamlessly to the sun's angle and wind patterns at dawn.</p>\n<p><strong>C</strong> When dense tropical cloud cover obscures both sun and stars for days at a time, wayfinders read the ocean itself. Distant weather systems generate steady long-period swells that travel across thousands of kilometers of open sea without shifting direction quickly. By sitting quietly in the hull—or even lying flat to feel subtle pitch-and-roll rhythms—trained navigators distinguish up to three overlapping swell patterns simultaneously, detecting when a landmass disrupts or refracts an approaching wave train.</p>\n<p><strong>D</strong> Spotting a low-lying coral atoll from sea level presents another challenge, since palms rarely become visible beyond sixteen kilometers. Wayfinders expand their 'target screen' by monitoring seabirds such as fairy terns and noddies, which forage out at sea by day but return to roost on land each evening. Skilled observers also watch for faint greenish reflections on the underside of cumulus clouds caused by sunlight bouncing off shallow turquoise lagoons—a subtle optical clue visible well before land breaks the horizon.</p>\n<p><strong>E</strong> By the mid-twentieth century, colonial schooling and motorized shipping had nearly extinguished non-instrument navigation in Hawaii. In 1976, however, the Polynesian Voyaging Society constructed the double-hulled canoe <em>Hōkūleʻa</em> and invited Micronesian master navigator Mau Piailug from Satawal to guide it 4,000 kilometers to Tahiti without a single electronic instrument. The triumphant voyage silenced skeptics who had claimed Pacific settlement was accidental drift, sparking a cultural revival that has since trained a new generation of navigators who sail around the globe using ancestral methods.</p>\n",
+      "questionGroups": [
+        {
+          "type": "matching",
+          "instruction": "Questions 14–18: Match each paragraph (A–E) with the most suitable heading (i–vii).",
+          "options": [
+            "i. Detecting unseen islands through wildlife and light",
+            "ii. A landmark voyage that revived an endangered tradition",
+            "iii. Mapping directional bearings using rising and setting stars",
+            "iv. The construction materials used for modern fiberglass yachts",
+            "v. Navigating across the Pacific without mechanical tools",
+            "vi. Sensing ocean swell patterns during overcast weather",
+            "vii. Why magnetic compasses failed near the equator"
+          ],
+          "items": [
+            {
+              "number": 14,
+              "prompt": "Paragraph A",
+              "answer": "v",
+              "explanation": "Paragraph A introduces long-distance Pacific wayfinding without compasses or sextants."
+            },
+            {
+              "number": 15,
+              "prompt": "Paragraph B",
+              "answer": "iii",
+              "explanation": "Paragraph B explains the 32-house star compass based on where stars rise and set on the horizon."
+            },
+            {
+              "number": 16,
+              "prompt": "Paragraph C",
+              "answer": "vi",
+              "explanation": "Paragraph C details reading overlapping ocean swells when clouds hide the sky."
+            },
+            {
+              "number": 17,
+              "prompt": "Paragraph D",
+              "answer": "i",
+              "explanation": "Paragraph D covers seabirds and turquoise lagoon reflections on cloud undersides."
+            },
+            {
+              "number": 18,
+              "prompt": "Paragraph E",
+              "answer": "ii",
+              "explanation": "Paragraph E describes the 1976 Hōkūleʻa voyage led by Mau Piailug and the resulting revival."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instruction": "Questions 19–22: Choose the correct letter, A, B, C, or D.",
+          "items": [
+            {
+              "number": 19,
+              "prompt": "Why do wayfinders observe stars near the horizon rather than overhead?",
+              "options": [
+                "A. Overhead stars are too faint to see from a canoe.",
+                "B. Rising and setting points provide consistent directional bearings.",
+                "C. Clouds only clear near the horizon.",
+                "D. Horizon stars never change with the seasons."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph B explains stars rise and set at predictable points on the horizon at a given latitude."
+            },
+            {
+              "number": 20,
+              "prompt": "How can a navigator tell that an island lies nearby when feeling ocean swells?",
+              "options": [
+                "A. The water becomes suddenly warmer.",
+                "B. Swells stop moving completely.",
+                "C. A landmass interrupts or refracts the regular wave train.",
+                "D. Wind speed doubles near coral reefs."
+              ],
+              "answer": "C",
+              "explanation": "Paragraph C states trained navigators detect when a landmass disrupts or refracts an approaching wave train."
+            },
+            {
+              "number": 21,
+              "prompt": "What creates the greenish glow sometimes seen on the bottom of clouds?",
+              "options": [
+                "A. Dense rainforests reflecting moonlight",
+                "B. Sunlight bouncing upward from shallow lagoons",
+                "C. Bioluminescent algae in deep trenches",
+                "D. Volcanic ash drifting above an atoll"
+              ],
+              "answer": "B",
+              "explanation": "Paragraph D attributes the greenish cloud reflection to sunlight bouncing off shallow turquoise lagoons."
+            },
+            {
+              "number": 22,
+              "prompt": "What misconception did the 1976 Hōkūleʻa expedition disprove?",
+              "options": [
+                "A. That double-hulled canoes could not survive storms",
+                "B. That Tahiti was uninhabited before 1700",
+                "C. That Pacific islands were settled only by accidental drifting",
+                "D. That Micronesian navigators used hidden compasses"
+              ],
+              "answer": "C",
+              "explanation": "Paragraph E says the voyage silenced skeptics who claimed Pacific settlement was accidental drift."
+            }
+          ]
+        },
+        {
+          "type": "completion",
+          "instruction": "Questions 23–26: Complete the summary using ONE WORD ONLY from the passage.",
+          "template": "\n<p style=\"line-height:2;\">The mental star compass splits the horizon into thirty-two directional {{23}}. Even when skies turn cloudy, navigators sit or lie inside the {{24}} to feel intersecting ocean swells. Approaching low coral islands, they track seabirds such as fairy {{25}} flying home at dusk. In 1976, master navigator Mau Piailug guided <em>Hōkūleʻa</em> 4,000 kilometers to {{26}} without modern instruments.</p>\n",
+          "items": [
+            {
+              "number": 23,
+              "answer": [
+                "houses"
+              ],
+              "explanation": "Paragraph B: 'dividing the horizon into thirty-two directional houses'."
+            },
+            {
+              "number": 24,
+              "answer": [
+                "hull"
+              ],
+              "explanation": "Paragraph C: 'By sitting quietly in the hull'."
+            },
+            {
+              "number": 25,
+              "answer": [
+                "terns"
+              ],
+              "explanation": "Paragraph D: 'monitoring seabirds such as fairy terns and noddies'."
+            },
+            {
+              "number": 26,
+              "answer": [
+                "Tahiti"
+              ],
+              "explanation": "Paragraph E: 'guide it 4,000 kilometers to Tahiti'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-starter1-p3",
+      "number": 3,
+      "title": "Why Spaced Practice Outperforms Marathon Cramming",
+      "durationMinutes": 20,
+      "questionRange": "27–40",
+      "questionTypes": [
+        "Yes / No / Not Given",
+        "Matching Researchers",
+        "Multiple Choice"
+      ],
+      "passageHtml": "\n<p><strong>A</strong> Walk into any university library a week before final examinations and you will witness a familiar ritual: students highlighting textbooks for six uninterrupted hours in a single sitting. This strategy, known in cognitive psychology as massed practice, feels remarkably productive in the moment because freshly read paragraphs remain active in working memory. Yet laboratory and classroom studies consistently reveal a stark paradox: the very fluency that makes cramming feel effortless also masks how rapidly that knowledge will evaporate days later.</p>\n<p><strong>B</strong> The earliest rigorous demonstration of this memory decay dates back to the 1880s, when German psychologist Hermann Ebbinghaus memorized thousands of nonsense syllables and mapped his own forgetting curve. Ebbinghaus discovered that forgetting drops steeply within the first twenty-four hours, but reviewing material across widening intervals—rather than repeating it back-to-back—flattens the curve dramatically. For nearly a century, however, his 'spacing effect' remained largely confined to academic journals rather than everyday classrooms.</p>\n<p><strong>C</strong> Modern cognitive scientists have since uncovered why distributed review works so effectively. Dr. Robert Bjork at the University of California coined the phrase 'desirable difficulties' to explain that slight forgetting between study sessions is not a flaw—it is a biological trigger. When a learner must exert mental effort to reconstruct a vocabulary word or mathematical proof after a gap of several days, synaptic pathways associated with retrieval are strengthened far more deeply than when the answer is passively reread five minutes later.</p>\n<p><strong>D</strong> Extending this insight, researcher Dr. Henry Roediger demonstrated that spacing pairs powerfully with active retrieval practice—testing oneself with flashcards or blank-page recall rather than re-reading highlighted notes. In controlled trials with secondary-school students, groups who spent half their study time taking low-stakes practice quizzes outperformed marathon re-readers by more than thirty percent on retention exams administered a month later, even though the quiz group initially predicted they would score lower.</p>\n<p><strong>E</strong> That misjudgment points to an intriguing psychological hurdle noted by educational researcher Dr. Veronica Yan: learners routinely confuse short-term performance with long-term learning. Because spaced retrieval feels slower and exposes errors immediately, students often abandon it in favor of comforting, passive review. Digital spaced-repetition software helps bridge this gap by automatically scheduling reviews just before a memory is predicted to fade, transforming an uncomfortable cognitive struggle into a sustainable daily habit.</p>\n",
+      "questionGroups": [
+        {
+          "type": "ynng",
+          "instruction": "Questions 27–32: Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO, or NOT GIVEN.",
+          "items": [
+            {
+              "number": 27,
+              "prompt": "Massed practice often feels effective while students are doing it.",
+              "answer": "YES",
+              "explanation": "Paragraph A states massed practice feels remarkably productive in the moment due to working-memory fluency."
+            },
+            {
+              "number": 28,
+              "prompt": "Hermann Ebbinghaus's findings were immediately adopted by German public schools in the 1880s.",
+              "answer": "NO",
+              "explanation": "Paragraph B notes his spacing effect remained largely confined to academic journals for nearly a century."
+            },
+            {
+              "number": 29,
+              "prompt": "Partially forgetting information before reviewing it can actually strengthen long-term memory.",
+              "answer": "YES",
+              "explanation": "Paragraph C explains slight forgetting acts as a 'desirable difficulty' that strengthens retrieval pathways."
+            },
+            {
+              "number": 30,
+              "prompt": "Digital flashcard apps are more expensive than traditional printed study guides.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E mentions digital spaced-repetition software but never compares costs."
+            },
+            {
+              "number": 31,
+              "prompt": "Students in Dr. Roediger's quiz group accurately predicted their superior exam performance.",
+              "answer": "NO",
+              "explanation": "Paragraph D explicitly says the quiz group initially predicted they would score LOWER."
+            },
+            {
+              "number": 32,
+              "prompt": "Students sometimes quit effective study methods simply because those methods feel harder.",
+              "answer": "YES",
+              "explanation": "Paragraph E notes students abandon spaced retrieval because it feels slower and exposes errors immediately."
+            }
+          ]
+        },
+        {
+          "type": "matching",
+          "instruction": "Questions 33–36: Match each finding or concept with the correct researcher (A–D).",
+          "options": [
+            "A. Hermann Ebbinghaus",
+            "B. Robert Bjork",
+            "C. Henry Roediger",
+            "D. Veronica Yan"
+          ],
+          "items": [
+            {
+              "number": 33,
+              "prompt": "Introduced the concept of 'desirable difficulties' to describe effortful recall",
+              "answer": "B",
+              "explanation": "Paragraph C credits Dr. Robert Bjork with coining 'desirable difficulties'."
+            },
+            {
+              "number": 34,
+              "prompt": "Plotted the rapid drop in memory retention using nonsense syllables",
+              "answer": "A",
+              "explanation": "Paragraph B describes Hermann Ebbinghaus mapping his forgetting curve using nonsense syllables."
+            },
+            {
+              "number": 35,
+              "prompt": "Observed that learners mistake immediate ease for durable learning",
+              "answer": "D",
+              "explanation": "Paragraph E attributes this observation to Dr. Veronica Yan."
+            },
+            {
+              "number": 36,
+              "prompt": "Showed that low-stakes self-testing beats passive re-reading by over 30% a month later",
+              "answer": "C",
+              "explanation": "Paragraph D details Dr. Henry Roediger's controlled trials with practice quizzes."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instruction": "Questions 37–40: Choose the correct letter, A, B, C, or D.",
+          "items": [
+            {
+              "number": 37,
+              "prompt": "Why does the author call marathon cramming a 'paradox' in Paragraph A?",
+              "options": [
+                "A. It requires very little time but produces high stress.",
+                "B. It feels smooth right away while leading to rapid forgetting later.",
+                "C. Only university students use it despite poor grades.",
+                "D. Highlighting textbooks uses too many colored pens."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph A states the fluency that makes cramming feel effortless masks how rapidly knowledge evaporates."
+            },
+            {
+              "number": 38,
+              "prompt": "According to Paragraph C, what happens biologically when a learner struggles to recall an answer after a few days?",
+              "options": [
+                "A. Working memory shuts down temporarily.",
+                "B. Synaptic retrieval pathways become stronger.",
+                "C. Older memories are erased to save space.",
+                "D. Reading speed increases automatically."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph C says effortful reconstruction strengthens synaptic pathways associated with retrieval."
+            },
+            {
+              "number": 39,
+              "prompt": "How do spaced-repetition apps help learners overcome the hurdle in Paragraph E?",
+              "options": [
+                "A. By removing all quizzes from the study plan",
+                "B. By shortening exams to five minutes",
+                "C. By scheduling reviews automatically right before memories fade",
+                "D. By translating textbooks into simpler language"
+              ],
+              "answer": "C",
+              "explanation": "Paragraph E explains software automatically schedules reviews just before a memory is predicted to fade."
+            },
+            {
+              "number": 40,
+              "prompt": "What is the writer's overall purpose in this passage?",
+              "options": [
+                "A. To argue against all forms of school examinations",
+                "B. To explain why distributed retrieval beats cramming and why learners resist it",
+                "C. To review the commercial history of software startups",
+                "D. To compare European and American university libraries"
+              ],
+              "answer": "B",
+              "explanation": "The passage explains Ebbinghaus's spacing effect, desirable difficulties, retrieval practice, and why learners resist it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

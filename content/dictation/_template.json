@@ -1,0 +1,17 @@
+{
+  "id": "dc-template-01",
+  "title": "Dictation Set Template",
+  "set": "Custom Dictation",
+  "sectionCount": 1,
+  "accent": "British English",
+  "audio": "./assets/audio/listening/your-file.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.2,
+      "speaker": "Narrator",
+      "text": "Write the exact spoken sentence here."
+    }
+  ]
+}

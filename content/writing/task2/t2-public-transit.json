@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-public-transit",
+  "task": 2,
+  "title": "Free Public Transport to Reduce Urban Traffic",
+  "year": 2026,
+  "essayType": "Advantages & Disadvantages",
+  "topic": "Transport",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Some cities have decided to make public transport completely free of charge in order to reduce traffic congestion. Do the advantages of this policy outweigh the disadvantages?",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Fare-free public transit has been piloted in several metropolitan areas to curb gridlock.",
+          "vi": "Giao thông công cộng miễn phí đã được thí điểm ở nhiều đô thị để giảm ùn tắc."
+        },
+        {
+          "en": "Thesis: Advantages outweigh disadvantages if funded sustainably alongside service expansion.",
+          "vi": "Luận điểm: Lợi ích vượt trội nếu có nguồn tài trợ bền vững đi kèm nâng cấp chất lượng."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Hạn chế)",
+      "ideas": [
+        {
+          "en": "Heavy fiscal burden on municipal budgets; risk of overcrowding or reduced maintenance funds.",
+          "vi": "Gánh nặng ngân sách thành phố và nguy cơ quá tải, thiếu vốn bảo trì."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Lợi ích vượt trội)",
+      "ideas": [
+        {
+          "en": "Directly supports low-income commuters, cuts air pollution, and lowers healthcare/congestion costs across the city.",
+          "vi": "Hỗ trợ người thu nhập thấp, giảm ô nhiễm không khí và chi phí kẹt xe toàn xã hội."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "When paired with congestion pricing for private cars, free transit yields net social and environmental gains.",
+          "vi": "Khi kết hợp thu phí ô tô vào nội đô, giao thông công cộng miễn phí mang lại lợi ích ròng rõ rệt."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 174,
+      "essay": "In an effort to relieve chronic traffic congestion, several cities have abolished fares on buses and trains. Although fare-free public transport creates fiscal pressures, I believe its social and environmental advantages outweigh the drawbacks when implemented alongside targeted urban policies.\n\nThe primary disadvantage of eliminating fares is the immediate loss of operating revenue. Municipal governments must cover maintenance, driver wages, and fleet expansion through higher local taxes or reallocations from other public services. Furthermore, if ridership surges without matching increases in bus frequency, commuters may face uncomfortable overcrowding.\n\nNevertheless, the broader payoffs are substantial. Removing financial barriers dramatically improves mobility for students, seniors, and low-income workers, stimulating local retail and employment. Even a modest shift away from private cars cuts particulate air pollution, lowers road-maintenance bills, and saves thousands of productive hours otherwise lost in gridlock. Cities can finance these networks fairly through congestion charges on private vehicles and commercial parking levies.\n\nIn conclusion, while budget sustainability demands careful planning, free public transport delivers far-reaching economic, social, and ecological dividends that outweigh its costs."
+    }
+  ]
+}

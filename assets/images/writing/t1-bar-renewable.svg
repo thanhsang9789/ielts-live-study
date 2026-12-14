@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="Plus Jakarta Sans, Arial, sans-serif">
+  <rect width="680" height="380" rx="12" fill="#FFFFFF"/>
+  <text x="340" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#18181B">Renewable Electricity Share in Four Countries (2015 vs 2025)</text>
+  <text x="340" y="54" text-anchor="middle" font-size="12" fill="#71717A">Percentage of total national electricity generation (%)</text>
+  <!-- Legend -->
+  <rect x="255" y="68" width="14" height="14" rx="3" fill="#94A3B8"/><text x="275" y="80" font-size="12" font-weight="600" fill="#334155">2015</text>
+  <rect x="345" y="68" width="14" height="14" rx="3" fill="#D97706"/><text x="365" y="80" font-size="12" font-weight="600" fill="#334155">2025</text>
+  <!-- Gridlines -->
+  <g stroke="#E4E4E7" stroke-width="1">
+    <line x1="70" y1="310" x2="640" y2="310"/>
+    <line x1="70" y1="265" x2="640" y2="265"/>
+    <line x1="70" y1="220" x2="640" y2="220"/>
+    <line x1="70" y1="175" x2="640" y2="175"/>
+    <line x1="70" y1="130" x2="640" y2="130"/>
+    <line x1="70" y1="100" x2="640" y2="100" stroke-dasharray="4 4"/>
+  </g>
+  <!-- Y Labels -->
+  <g font-size="11" fill="#71717A" text-anchor="end">
+    <text x="60" y="314">0%</text><text x="60" y="269">20%</text><text x="60" y="224">40%</text><text x="60" y="179">60%</text><text x="60" y="134">80%</text>
+  </g>
+  <!-- Bars (scale: 2.25px per %) -->
+  <!-- Denmark: 56% -> 84% -->
+  <rect x="105" y="184" width="38" height="126" rx="4" fill="#94A3B8"/><text x="124" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">56%</text>
+  <rect x="149" y="121" width="38" height="189" rx="4" fill="#D97706"/><text x="168" y="115" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">84%</text>
+  <text x="146" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#18181B">Denmark</text>
+  <!-- Germany: 31% -> 62% -->
+  <rect x="245" y="240" width="38" height="70" rx="4" fill="#94A3B8"/><text x="264" y="234" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">31%</text>
+  <rect x="289" y="170" width="38" height="140" rx="4" fill="#D97706"/><text x="308" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">62%</text>
+  <text x="286" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#18181B">Germany</text>
+  <!-- Vietnam: 36% -> 51% -->
+  <rect x="385" y="229" width="38" height="81" rx="4" fill="#94A3B8"/><text x="404" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">36%</text>
+  <rect x="429" y="195" width="38" height="115" rx="4" fill="#D97706"/><text x="448" y="189" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">51%</text>
+  <text x="426" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#18181B">Vietnam</text>
+  <!-- Japan: 16% -> 34% -->
+  <rect x="525" y="274" width="38" height="36" rx="4" fill="#94A3B8"/><text x="544" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">16%</text>
+  <rect x="569" y="233" width="38" height="77" rx="4" fill="#D97706"/><text x="588" y="227" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">34%</text>
+  <text x="566" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#18181B">Japan</text>
+</svg>

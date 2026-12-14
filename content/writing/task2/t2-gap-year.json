@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-gap-year",
+  "task": 2,
+  "title": "Taking a Gap Year Before University",
+  "year": 2025,
+  "essayType": "Two-Part Question",
+  "topic": "Education",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "In many countries, young people choose to take a year off between finishing high school and starting university to work or travel. Why is this trend becoming more common, and is it a positive or negative development?",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Gap years have gained popularity worldwide among high-school graduates.",
+          "vi": "Gap year ngày càng phổ biến với học sinh tốt nghiệp THPT."
+        },
+        {
+          "en": "Thesis: Driven by academic burnout and desire for career clarity; overall a highly positive trend when planned purposefully.",
+          "vi": "Xuất phát từ áp lực học tập và nhu cầu định hướng; nhìn chung rất tích cực nếu có kế hoạch rõ ràng."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Nguyên nhân)",
+      "ideas": [
+        {
+          "en": "Intense exam pressure leaves teenagers exhausted; high tuition makes choosing the wrong major financially risky.",
+          "vi": "Áp lực thi cử kéo dài và học phí đại học cao khiến người trẻ muốn chắc chắn khi chọn ngành."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Đánh giá tích cực)",
+      "ideas": [
+        {
+          "en": "Internships, part-time jobs, and travel foster maturity, financial literacy, and sharper motivation upon entering university.",
+          "vi": "Thực tập, làm thêm và trải nghiệm giúp trưởng thành, hiểu tài chính và có động lực học tập cao hơn."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "A structured gap year is a worthwhile investment rather than a wasted delay.",
+          "vi": "Một năm gap year có định hướng là khoản đầu tư xứng đáng."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 188,
+      "essay": "An increasing number of school leavers now postpone university enrolment for twelve months to gain work experience, volunteer, or travel abroad. This shift stems primarily from rising academic pressure and tuition costs, and I consider it a largely positive development provided the year is used purposefully.\n\nTwo practical motives explain the trend. First, twelve consecutive years of exam-driven schooling leave many eighteen-year-olds mentally fatigued and uncertain about their passions. Second, with university degrees becoming increasingly expensive, young people are reluctant to rush into a four-year major they might later regret. Spending a year shadowing professionals or earning money offers crucial real-world perspective.\n\nWhen structured thoughtfully, a gap year delivers lasting personal and academic benefits. Teenagers who manage their own budgets, navigate unfamiliar cultures, or handle workplace deadlines arrive on campus far more self-reliant and focused than peers who transition straight from high school. Although critics worry students may lose study momentum, universities consistently report that gap-year entrants achieve strong grades and lower dropout rates.\n\nIn conclusion, the growing appeal of gap years reflects a sensible desire for maturity and informed career choices, making it an overwhelmingly constructive trend."
+    }
+  ]
+}

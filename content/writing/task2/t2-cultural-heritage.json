@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-cultural-heritage",
+  "task": 2,
+  "title": "Preserving Historic Buildings vs Modern Urban Development",
+  "year": 2026,
+  "essayType": "Discussion (Both Views)",
+  "topic": "Urbanization",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Some people argue that historic buildings should be preserved at all costs, while others believe they should be replaced with modern structures to meet housing and business needs. Discuss both views and give your own opinion.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Growing cities constantly face tension between heritage conservation and urban density.",
+          "vi": "Đô thị phát triển luôn đối mặt mâu thuẫn giữa bảo tồn di sản và mở rộng không gian."
+        },
+        {
+          "en": "Thesis: Rather than choosing extremes, cities should protect landmark heritage through adaptive reuse while permitting modern development elsewhere.",
+          "vi": "Nên bảo tồn các công trình tiêu biểu bằng tái sử dụng thích ứng và phát triển hiện đại ở khu vực phù hợp."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Phát triển hiện đại)",
+      "ideas": [
+        {
+          "en": "Dilapidated old structures are energy-inefficient and occupy prime transit land needed for affordable apartments.",
+          "vi": "Công trình cũ xuống cấp tốn năng lượng và chiếm đất trung tâm cần cho nhà ở."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Bảo tồn di sản)",
+      "ideas": [
+        {
+          "en": "Historic architecture anchors cultural identity, attracts tourism, and can be retrofitted into cafés, museums, and studios.",
+          "vi": "Kiến trúc lịch sử giữ bản sắc văn hóa, thu hút du lịch và có thể cải tạo thành bảo tàng, studio."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "Selective preservation and adaptive reuse allow cities to grow without erasing their soul.",
+          "vi": "Bảo tồn có chọn lọc giúp đô thị phát triển mà không đánh mất linh hồn."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 167,
+      "essay": "Rapidly growing cities frequently confront a difficult dilemma: whether to safeguard historic architecture or clear prime land for modern towers. While urban density is undeniably vital, I believe selective conservation paired with adaptive reuse strikes the wisest balance.\n\nAdvocates of redevelopment point out that aging, uninsulated structures consume excessive energy and cost fortunes to maintain. In cities facing acute housing shortages, replacing derelict low-rise buildings with energy-efficient apartments and transit hubs directly improves everyday affordability for thousands of residents.\n\nConversely, demolition carried too far leaves cities looking sterile and indistinguishable. Landmark heritage buildings anchor collective memory, showcase irreplaceable craftsmanship, and draw cultural tourism that enriches local businesses. Increasingly, architects demonstrate that preservation need not freeze buildings in time: old warehouses and townhouses can be retrofitted with modern insulation and transformed into vibrant libraries, galleries, and coworking spaces.\n\nIn conclusion, while unsafe structures of little historical merit should give way to modern housing, architecturally significant buildings deserve thoughtful preservation so cities can modernize without erasing their cultural identity."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-tidiness",
+  "part": 1,
+  "topic": "Tidiness",
+  "cycle": "Q3-2026",
+  "category": "Habits",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Are you a tidy person?",
+      "sampleAnswer": "I'd say I'm selectively tidy—my study desk and digital folders are spotless because clutter kills my focus, though my wardrobe occasionally gets chaotic during exam weeks.",
+      "vocab": [
+        "selectively tidy",
+        "spotless",
+        "clutter"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "How do you keep your room or workspace organized?",
+      "sampleAnswer": "I follow a 'two-minute rule': if putting something back takes less than two minutes, I do it immediately, and every Sunday night I do a quick reset of my desk.",
+      "vocab": [
+        "two-minute rule",
+        "quick reset",
+        "declutter"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Do you think it is important to teach children to be tidy?",
+      "sampleAnswer": "Absolutely. Building small organizational habits early fosters independence and respect for shared living spaces later in life.",
+      "vocab": [
+        "fosters independence",
+        "shared living spaces",
+        "organizational habits"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Is your workplace or study space usually clean?",
+      "sampleAnswer": "Yes, I keep only my laptop, a notebook, a pen, and a water bottle on the desk. Minimalism makes it much easier to slip into deep work.",
+      "vocab": [
+        "minimalism",
+        "deep work",
+        "organized"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "How do you feel when you are in a messy room?",
+      "sampleAnswer": "Honestly, it makes me feel slightly anxious and distracted, as if there are unfinished chores competing for my attention.",
+      "vocab": [
+        "anxious",
+        "competing for my attention",
+        "overwhelming"
+      ]
+    }
+  ]
+}

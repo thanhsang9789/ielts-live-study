@@ -1,0 +1,39 @@
+{
+  "id": "sp-p2-environmental-event",
+  "part": 2,
+  "topic": "Describe a local environmental initiative you know about",
+  "cycle": "Q2-2026",
+  "category": "Environment",
+  "prepSeconds": 60,
+  "talkSeconds": 120,
+  "bullets": [
+    "What the initiative is",
+    "Who organizes and participates in it",
+    "What activities it involves",
+    "And explain how it benefits the local community"
+  ],
+  "sampleAnswer": "A wonderful local initiative I admire is a weekend river-cleanup and tree-planting drive organized by university volunteers in my city. Every first Sunday of the month, dozens of students and residents gather along the canal wearing gloves to collect plastic bottles, sort recyclables, and plant native shade trees. Beyond making the waterfront visibly cleaner, it sparks genuine civic pride and encourages nearby cafés to switch away from single-use straws.",
+  "vocab": [
+    "civic pride",
+    "native shade trees",
+    "single-use",
+    "waterfront"
+  ],
+  "part3FollowUps": [
+    {
+      "id": "p3-q1",
+      "text": "Who holds greater responsibility for protecting the environment: individuals or governments?",
+      "sampleAnswer": "Both matter, yet governments hold the decisive leverage through clean-energy policy, public transit investment, and strict industrial regulations."
+    },
+    {
+      "id": "p3-q2",
+      "text": "How can cities encourage residents to recycle more consistently?",
+      "sampleAnswer": "Clear color-coded bins, convenient curbside collection, and small financial deposits on bottles dramatically boost participation."
+    },
+    {
+      "id": "p3-q3",
+      "text": "Are young people more environmentally conscious than previous generations?",
+      "sampleAnswer": "Generally yes—growing up with climate news and social campaigns has made sustainability a core expectation for many young consumers."
+    }
+  ]
+}

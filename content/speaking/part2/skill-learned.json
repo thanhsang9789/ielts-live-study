@@ -1,0 +1,39 @@
+{
+  "id": "sp-p2-skill-learned",
+  "part": 2,
+  "topic": "Describe a practical skill you learned outside school",
+  "cycle": "Q2-2026",
+  "category": "Skills",
+  "prepSeconds": 60,
+  "talkSeconds": 120,
+  "bullets": [
+    "What the skill is",
+    "When and how you learned it",
+    "How difficult it was at first",
+    "And explain how this skill has benefited you"
+  ],
+  "sampleAnswer": "One super practical skill I picked up outside formal schooling is touch-typing quickly and accurately in English. When I first prepared for computer-delivered IELTS Writing, hunting for keys slowed down my train of thought and left me with barely two minutes to proofread. I spent fifteen minutes a day on typing drills for a month, and now I can comfortably draft 280 words with plenty of time left to refine vocabulary and grammar.",
+  "vocab": [
+    "touch-typing",
+    "train of thought",
+    "proofread",
+    "refine vocabulary"
+  ],
+  "part3FollowUps": [
+    {
+      "id": "p3-q1",
+      "text": "Which practical life skills should schools teach more of?",
+      "sampleAnswer": "Personal finance, critical media literacy, basic cooking, and digital communication would prepare teenagers far better for adulthood."
+    },
+    {
+      "id": "p3-q2",
+      "text": "Why do adults sometimes struggle to pick up new skills compared to children?",
+      "sampleAnswer": "Adults face tighter schedules and stronger fear of making mistakes, even though they actually have better metacognitive strategies."
+    },
+    {
+      "id": "p3-q3",
+      "text": "Will AI make certain human skills obsolete?",
+      "sampleAnswer": "Routine clerical skills will shrink, while critical judgment, creative synthesis, and empathetic communication will become even more valuable."
+    }
+  ]
+}

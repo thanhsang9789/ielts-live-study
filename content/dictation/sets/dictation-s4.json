@@ -1,0 +1,59 @@
+{
+  "id": "dc-starter1-s4",
+  "title": "Listening Starter 01 — Section 4 — Deep-Sea Bioluminescence Lecture",
+  "set": "Listening Starter 01",
+  "sectionCount": 1,
+  "accent": "British English",
+  "audio": "./assets/audio/listening/s4-bioluminescence.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "speaker": "Lecturer",
+      "start": 0.0,
+      "end": 11.27,
+      "text": "In today's marine biology lecture, we examine one of nature's most dazzling chemical phenomena: deep-sea bioluminescence, the production of visible light by living organisms."
+    },
+    {
+      "id": 2,
+      "speaker": "Lecturer",
+      "start": 11.27,
+      "end": 26.48,
+      "text": "Below a depth of two hundred meters—the so-called twilight zone—sunlight fades rapidly. Remarkably, recent deep-ocean surveys estimate that more than seventy-five percent of animals living in open midwater can generate their own light."
+    },
+    {
+      "id": 3,
+      "speaker": "Lecturer",
+      "start": 26.48,
+      "end": 44.6,
+      "text": "The underlying chemistry relies on two core molecules: a light-emitting compound called luciferin and a catalyst enzyme known as luciferase. When luciferin reacts with oxygen, energy is released almost entirely as cold blue-green light, wasting virtually no energy as heat."
+    },
+    {
+      "id": 4,
+      "speaker": "Lecturer",
+      "start": 44.6,
+      "end": 57.83,
+      "text": "Why blue-green? Because shorter blue wavelengths travel farther through clear seawater than red or yellow light, making blue signals visible to neighbors—and predators—across tens of meters."
+    },
+    {
+      "id": 5,
+      "speaker": "Lecturer",
+      "start": 57.83,
+      "end": 71.02,
+      "text": "Deep-sea creatures deploy this living glow for three primary survival strategies. First, defense: certain deep-water squid eject a luminous cloud to startle attackers and slip away in the dark."
+    },
+    {
+      "id": 6,
+      "speaker": "Lecturer",
+      "start": 71.02,
+      "end": 84.65,
+      "text": "Second, camouflage, specifically counter-illumination: hatchetfish carry light organs along their undersides that match the faint sunlight filtering down from above, erasing their silhouette from predators gazing upward."
+    },
+    {
+      "id": 7,
+      "speaker": "Lecturer",
+      "start": 84.65,
+      "end": 105.76,
+      "text": "Third, predation: the iconic anglerfish dangles a glowing lure powered by symbiotic bacteria to attract curious prey straight toward its jaws. Beyond ocean ecology, scientists now harness bioluminescent proteins as harmless markers in medical imaging to track cancer cells and detect bacterial contamination in food."
+    }
+  ]
+}

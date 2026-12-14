@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-technology",
+  "part": 1,
+  "topic": "Technology",
+  "cycle": "Q3-2026",
+  "category": "Technology",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What piece of technology do you use most in your daily life?",
+      "sampleAnswer": "Without question, my laptop. It's my primary hub for coding, researching IELTS essays, attending video calls, and organizing personal projects.",
+      "vocab": [
+        "primary hub",
+        "indispensable",
+        "organizing"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Do you think people rely too much on technology today?",
+      "sampleAnswer": "In some respects, yes—many of us can barely navigate an unfamiliar street without GPS, though the productivity gains usually outweigh the drawbacks.",
+      "vocab": [
+        "rely heavily on",
+        "outweigh the drawbacks",
+        "productivity gains"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "How do you feel when a new gadget is released?",
+      "sampleAnswer": "I'm curious about meaningful innovations like better battery life or AI study tools, but I rarely queue up to upgrade every single year.",
+      "vocab": [
+        "meaningful innovations",
+        "upgrade cycle",
+        "curious"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Is there any technology you find difficult to use?",
+      "sampleAnswer": "Complex video-editing timelines still intimidate me a little, though clean tutorials usually help me get the hang of them within a weekend.",
+      "vocab": [
+        "intimidate",
+        "get the hang of",
+        "learning curve"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "How has technology improved language learning?",
+      "sampleAnswer": "Speech recognition, spaced-repetition apps, and instant access to native podcasts allow learners to immerse themselves in English without living abroad.",
+      "vocab": [
+        "spaced-repetition",
+        "immerse themselves",
+        "speech recognition"
+      ]
+    }
+  ]
+}

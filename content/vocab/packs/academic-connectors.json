@@ -1,0 +1,128 @@
+{
+  "id": "vc-academic-connectors",
+  "topic": "Academic IELTS Writing & Speaking Phrases",
+  "topicVi": "Cụm từ học thuật Writing & Speaking",
+  "level": "Band 8.0+",
+  "words": [
+    {
+      "word": "conversely",
+      "ipa": "/ˈkɒn.vɜːs.li/",
+      "pos": "adv.",
+      "meaningVi": "ngược lại",
+      "meaningEn": "introducing a contrasting statement",
+      "example": "Car usage fell; conversely, metro ridership tripled."
+    },
+    {
+      "word": "nevertheless",
+      "ipa": "/ˌnev.ə.ðəˈles/",
+      "pos": "adv.",
+      "meaningVi": "tuy nhiên, dẫu vậy",
+      "meaningEn": "in spite of that; notwithstanding",
+      "example": "The policy is costly; nevertheless, its benefits are clear."
+    },
+    {
+      "word": "predominantly",
+      "ipa": "/prɪˈdɒm.ɪ.nənt.li/",
+      "pos": "adv.",
+      "meaningVi": "chủ yếu là",
+      "meaningEn": "mainly; for the most part",
+      "example": "Solar growth occurred predominantly in southern provinces."
+    },
+    {
+      "word": "proportion",
+      "ipa": "/prəˈpɔː.ʃən/",
+      "pos": "n.",
+      "meaningVi": "tỷ lệ, phần",
+      "meaningEn": "part or share considered in relation to a whole",
+      "example": "The proportion of renewable electricity doubled in a decade."
+    },
+    {
+      "word": "trajectory",
+      "ipa": "/trəˈdʒek.tər.i/",
+      "pos": "n.",
+      "meaningVi": "quỹ đạo, xu hướng phát triển",
+      "meaningEn": "path or progression followed over time",
+      "example": "AI enrolments followed an upward trajectory after 2020."
+    },
+    {
+      "word": "catalyst",
+      "ipa": "/ˈkæt.əl.ɪst/",
+      "pos": "n.",
+      "meaningVi": "chất xúc tác",
+      "meaningEn": "event or factor that precipitates rapid change",
+      "example": "Plastic bag fees acted as a catalyst for reusable totes."
+    },
+    {
+      "word": "paradox",
+      "ipa": "/ˈpær.ə.dɒks/",
+      "pos": "n.",
+      "meaningVi": "nghịch lý",
+      "meaningEn": "seemingly contradictory situation that proves true",
+      "example": "Cramming presents a paradox: it feels easy yet fades fast."
+    },
+    {
+      "word": "substantial",
+      "ipa": "/səbˈstæn.ʃəl/",
+      "pos": "adj.",
+      "meaningVi": "đáng kể, lớn",
+      "meaningEn": "of considerable importance, size, or worth",
+      "example": "All four nations posted substantial clean-energy gains."
+    },
+    {
+      "word": "marginally",
+      "ipa": "/ˈmɑː.dʒɪ.nəl.i/",
+      "pos": "adv.",
+      "meaningVi": "nhẹ, không đáng kể",
+      "meaningEn": "to only a limited extent; slightly",
+      "example": "Transport spending dipped only marginally by two percent."
+    },
+    {
+      "word": "compelling",
+      "ipa": "/kəmˈpel.ɪŋ/",
+      "pos": "adj.",
+      "meaningVi": "thuyết phục mạnh mẽ",
+      "meaningEn": "evoking interest or conviction powerfully",
+      "example": "Time savings remain the most compelling case for remote work."
+    },
+    {
+      "word": "unprecedented",
+      "ipa": "/ʌnˈpres.ɪ.den.tɪd/",
+      "pos": "adj.",
+      "meaningVi": "chưa từng có tiền lệ",
+      "meaningEn": "never done or known before",
+      "example": "AI tools offer unprecedented access to personalized drills."
+    },
+    {
+      "word": "inevitable",
+      "ipa": "/ɪnˈev.ɪ.tə.bəl/",
+      "pos": "adj.",
+      "meaningVi": "tất yếu, không thể tránh khỏi",
+      "meaningEn": "certain to happen; unavoidable",
+      "example": "Urban loneliness is not an inevitable result of density."
+    },
+    {
+      "word": "strikingly",
+      "ipa": "/ˈstraɪ.kɪŋ.li/",
+      "pos": "adv.",
+      "meaningVi": "một cách nổi bật, ấn tượng",
+      "meaningEn": "in a way that attracts strong attention",
+      "example": "Denmark stood strikingly ahead of the other countries."
+    },
+    {
+      "word": "pivotal",
+      "ipa": "/ˈpɪv.ə.təl/",
+      "pos": "adj.",
+      "meaningVi": "then chốt, mang tính bước ngoặt",
+      "meaningEn": "of crucial importance to success",
+      "example": "Establishing a daily study habit was a pivotal decision."
+    },
+    {
+      "word": "comprehensive",
+      "ipa": "/ˌkɒm.prɪˈhen.sɪv/",
+      "pos": "adj.",
+      "meaningVi": "toàn diện",
+      "meaningEn": "complete and including all or nearly all elements",
+      "example": "A comprehensive IELTS plan balances all four skills evenly."
+    }
+  ]
+}

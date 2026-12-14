@@ -1,0 +1,79 @@
+{
+  "id": "wr-t1-process-recycling",
+  "task": 1,
+  "title": "Closed-Loop Process of Recycling Plastic Bottles",
+  "year": 2026,
+  "essayType": "Process",
+  "topic": "Environment",
+  "durationMinutes": 20,
+  "minWords": 150,
+  "chartImage": "./assets/images/writing/t1-process-recycling.svg",
+  "prompt": "The diagram illustrates the closed-loop process by which used plastic bottles are recycled into new products. Summarize the information by selecting and reporting the main features.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "The diagram outlines the six-stage circular process through which used plastic bottles are collected and remanufactured.",
+          "vi": "Sơ đồ mô tả quy trình khép kín 6 bước tái chế chai nhựa."
+        }
+      ]
+    },
+    {
+      "section": "Overview",
+      "labelVi": "Tổng quan",
+      "ideas": [
+        {
+          "en": "The closed-loop cycle comprises six main stages, transforming discarded bottles via optical sorting, shredding, and high-temperature melting back into retail goods.",
+          "vi": "Quy trình gồm 6 bước chính từ thu gom, phân loại quang học, nghiền rửa, nấu chảy đến đóng chai tái sử dụng."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Bước 1–3)",
+      "ideas": [
+        {
+          "en": "Collection via curbside bins/return machines → infrared optical sorting by color/resin → washing, label removal, and shredding into flakes.",
+          "vi": "Thu gom → phân loại bằng cảm biến hồng ngoại → rửa, bỏ nhãn và nghiền thành mảnh nhựa."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Bước 4–6)",
+      "ideas": [
+        {
+          "en": "Flakes melted at 270°C into food-grade rPET pellets → blow-molded into new bottles/fibers → returned to retail shelves to restart the cycle.",
+          "vi": "Nấu chảy ở 270°C tạo hạt rPET → thổi khuôn chai mới → phân phối lại cửa hàng."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "The [chart/diagram/map] illustrates..."
+    },
+    {
+      "label": "Overview (Tổng quan)",
+      "starter": "Overall, it is clear that..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "Looking at the details, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "In contrast / Meanwhile, ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 140,
+      "essay": "The diagram illustrates the six-stage closed-loop cycle used to recycle discarded plastic bottles into new packaging and textiles.\n\nOverall, the process is completely circular, converting post-consumer waste into clean flakes and food-grade pellets before molding them into fresh products that eventually re-enter the collection stream.\n\nInitially, used bottles are gathered from curbside recycling bins and automated return machines. Next, they undergo optical sorting, where infrared sensors separate PET bottles by color and resin type. In the third stage, labels are stripped away and the bottles are thoroughly washed and shredded into clean plastic flakes.\n\nDuring the fourth stage, these flakes are heated to 270°C and formed into food-grade rPET pellets. Subsequently, blow-molding machines reshape the pellets into new beverage bottles or textile fibers. Finally, the finished bottles are filled and distributed to retail stores, allowing the loop to begin again."
+    }
+  ]
+}

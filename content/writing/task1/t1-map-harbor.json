@@ -1,0 +1,79 @@
+{
+  "id": "wr-t1-map-harbor",
+  "task": 1,
+  "title": "Redevelopment of Riverside Town Center (2000 vs 2025)",
+  "year": 2026,
+  "essayType": "Map",
+  "topic": "Urbanization",
+  "durationMinutes": 20,
+  "minWords": 150,
+  "chartImage": "./assets/images/writing/t1-map-harbor.svg",
+  "prompt": "The two maps show the changes that took place in Riverside Town Center between 2000 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "The maps depict the transformation of Riverside Town Center over a 25-year period from 2000 to 2025.",
+          "vi": "Hai bản đồ cho thấy sự thay đổi của trung tâm thị trấn Riverside từ năm 2000 đến 2025."
+        }
+      ]
+    },
+    {
+      "section": "Overview",
+      "labelVi": "Tổng quan",
+      "ideas": [
+        {
+          "en": "The town shifted from an industrial and agricultural riverfront to a pedestrian-friendly residential, cultural, and leisure hub.",
+          "vi": "Thị trấn chuyển từ khu công nghiệp – nông nghiệp ven sông thành khu dân cư, văn hóa và giải trí thân thiện với người đi bộ."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Phía Bắc)",
+      "ideas": [
+        {
+          "en": "In the northwest, the old textile factory was converted into a Design Museum and Coworking Hub; northeast farmland was replaced by Eco Apartments.",
+          "vi": "Nhà máy dệt cũ thành Bảo tàng Thiết kế & Coworking; đất nông nghiệp thành Căn hộ sinh thái."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Ven sông phía Nam)",
+      "ideas": [
+        {
+          "en": "The cargo warehouse became waterfront cafés, the surface car park was turned into a pedestrian park with underground parking, and a ferry pier was added on Blue River.",
+          "vi": "Kho hàng thành quán cà phê ven sông, bãi xe mặt đất thành công viên đi bộ + bãi đỗ ngầm, thêm bến phà."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "The [chart/diagram/map] illustrates..."
+    },
+    {
+      "label": "Overview (Tổng quan)",
+      "starter": "Overall, it is clear that..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "Looking at the details, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "In contrast / Meanwhile, ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 131,
+      "essay": "The maps illustrate the redevelopment of Riverside Town Center between 2000 and 2025.\n\nOverall, the district underwent a sweeping transition from an industrial and agricultural waterfront into a modern cultural, residential, and pedestrian-oriented hub, while Blue River remained along the southern edge with new ferry connectivity.\n\nIn the northern half, the old textile factory in the northwest was repurposed into a Design Museum and coworking hub. Directly to the east, the open farmland that occupied the northeast corner in 2000 was cleared to make room for a complex of eco apartments.\n\nAlong the southern riverfront, the former cargo warehouse was transformed into waterfront cafés. Adjacent to it, the surface car park was replaced by a green pedestrian park with parking relocated underground, complemented by a new ferry pier along Blue River."
+    }
+  ]
+}

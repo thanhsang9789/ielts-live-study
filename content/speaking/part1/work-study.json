@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-work-study",
+  "part": 1,
+  "topic": "Work & Study",
+  "cycle": "Q3-2026",
+  "category": "Education",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Do you work or are you a student?",
+      "sampleAnswer": "I'm currently focusing on both my career development and intensive IELTS preparation so I can open doors to international opportunities.",
+      "vocab": [
+        "intensive preparation",
+        "open doors to",
+        "career development"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "What do you enjoy most about what you do?",
+      "sampleAnswer": "I love solving practical problems and seeing tangible progress—whether it's completing a project or watching my writing band score climb.",
+      "vocab": [
+        "tangible progress",
+        "practical problems",
+        "rewarding"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Is there anything challenging about your daily schedule?",
+      "sampleAnswer": "Balancing deep focused study with everyday responsibilities takes discipline, so I rely on time-blocking to stay consistent.",
+      "vocab": [
+        "time-blocking",
+        "stay consistent",
+        "juggling"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Do you prefer studying or working alone or in a team?",
+      "sampleAnswer": "A mix of both works best: solo sessions help me absorb complex reading passages, while group discussions sharpen my speaking fluency.",
+      "vocab": [
+        "absorb complex",
+        "sharpen fluency",
+        "collaborative"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "What are your plans for the next few years?",
+      "sampleAnswer": "My immediate target is achieving Band 7.5+ in IELTS, followed by pursuing advanced training and collaborating with international teams.",
+      "vocab": [
+        "immediate target",
+        "pursue advanced training",
+        "international teams"
+      ]
+    }
+  ]
+}

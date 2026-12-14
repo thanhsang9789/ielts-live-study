@@ -1,0 +1,90 @@
+{
+  "id": "wr-t2-remote-work",
+  "task": 2,
+  "title": "Remote Work vs Traditional Office",
+  "year": 2026,
+  "essayType": "Opinion (Agree or Disagree)",
+  "topic": "Work & Career",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Some people believe that working from home brings more benefits to employees and companies than working in a traditional office. To what extent do you agree or disagree?",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Digital collaboration tools have made remote work mainstream worldwide.",
+          "vi": "Công cụ số đã đưa làm việc từ xa trở nên phổ biến."
+        },
+        {
+          "en": "Thesis: Largely agree that remote work yields greater benefits, provided teams maintain intentional communication.",
+          "vi": "Luận điểm: Phần lớn đồng ý làm việc từ xa mang lại nhiều lợi ích hơn nếu duy trì giao tiếp tốt."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Lợi ích)",
+      "ideas": [
+        {
+          "en": "Eliminating daily commutes saves hours each week and reduces burnout and urban traffic emissions.",
+          "vi": "Loại bỏ thời gian đi lại giúp giảm kiệt sức và khí thải giao thông."
+        },
+        {
+          "en": "Companies cut real-estate overhead and recruit top talent across geographic borders.",
+          "vi": "Doanh nghiệp tiết kiệm chi phí văn phòng và tuyển dụng nhân tài toàn cầu."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Hạn chế & giải pháp)",
+      "ideas": [
+        {
+          "en": "Critics warn that remote setups weaken spontaneous mentoring and blur work-life boundaries.",
+          "vi": "Ý kiến trái chiều lo ngại thiếu tương tác trực tiếp và mờ ranh giới công việc – cuộc sống."
+        },
+        {
+          "en": "However, structured hybrid sprints and clear digital boundaries effectively mitigate these drawbacks.",
+          "vi": "Tuy nhiên lịch làm việc linh hoạt và quy tắc rõ ràng có thể khắc phục."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "Reiterate that flexibility, cost savings, and productivity outweigh manageable collaboration hurdles.",
+          "vi": "Khẳng định lại lợi ích vượt trội hơn các thách thức có thể kiểm soát."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 222,
+      "essay": "The rapid rise of cloud computing and video conferencing has transformed remote work from a rare perk into a mainstream employment model. I largely agree that working from home offers greater advantages to both employees and organizations than traditional office attendance, even though certain collaborative challenges must be managed thoughtfully.\n\nThe most compelling benefit of remote work is the dramatic improvement in time efficiency and employee wellbeing. Eliminating two hours of daily commuting lowers stress, reduces urban carbon emissions, and allows staff to invest time in family, exercise, or personal learning. Simultaneously, employers enjoy substantial savings on commercial office rent and utilities while gaining access to a global talent pool unconstrained by city boundaries.\n\nAdmittedly, skeptics point out that working exclusively from home can erode spontaneous brainstorming and make it harder for junior staff to absorb informal mentoring. Some employees also struggle with social isolation or find it difficult to switch off after hours. Nevertheless, these drawbacks are not inherent flaws of remote work itself; rather, they stem from outdated management habits. Companies that adopt clear asynchronous documentation, periodic in-person workshops, and strict right-to-disconnect policies consistently report high engagement alongside strong output.\n\nIn conclusion, while traditional offices still play a useful role for occasional team building, the productivity gains, cost reductions, and lifestyle flexibility of remote work clearly outweigh its manageable limitations."
+    }
+  ]
+}

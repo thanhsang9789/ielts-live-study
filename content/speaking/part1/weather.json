@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-weather",
+  "part": 1,
+  "topic": "Weather",
+  "cycle": "Q2-2026",
+  "category": "Nature",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What kind of weather do you like best?",
+      "sampleAnswer": "I'm fond of crisp autumn mornings—cool enough for a light jacket, with bright sunshine and low humidity.",
+      "vocab": [
+        "crisp autumn",
+        "low humidity",
+        "pleasant"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Does the weather affect your mood?",
+      "sampleAnswer": "Definitely. Endless overcast drizzle tends to make me sluggish, whereas a clear sunny sky instantly boosts my motivation to get outdoors.",
+      "vocab": [
+        "overcast drizzle",
+        "sluggish",
+        "boosts my motivation"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "What is the weather usually like in your hometown?",
+      "sampleAnswer": "It's tropical and warm for most of the year, split neatly between a dry season and a monsoon season with sudden afternoon downpours.",
+      "vocab": [
+        "tropical",
+        "monsoon season",
+        "afternoon downpours"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Do you check the weather forecast every day?",
+      "sampleAnswer": "Almost every morning before leaving home, mostly so I know whether to pack a raincoat or take public transit.",
+      "vocab": [
+        "weather forecast",
+        "pack a raincoat",
+        "caught in the rain"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Do people in your country talk about the weather often?",
+      "sampleAnswer": "Yes, especially during heatwaves or sudden storms—it's a universal icebreaker among neighbors and coworkers.",
+      "vocab": [
+        "heatwaves",
+        "universal icebreaker",
+        "small talk"
+      ]
+    }
+  ]
+}

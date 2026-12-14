@@ -1,0 +1,507 @@
+/* ==========================================================================
+   App Shell Layout: Persistent Sidebar, Top Skill Bar, Main Viewport, Vocab Bar
+   ========================================================================== */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-canvas);
+}
+
+/* --- Left Persistent Sidebar --- */
+.sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 40;
+  transition: transform 0.22s ease;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 18px 14px;
+  cursor: pointer;
+}
+
+.sidebar-brand img {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.sidebar-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.sidebar-brand-title {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--brand);
+}
+
+.sidebar-brand-sub {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.sidebar-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 12px 16px;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.nav-item:hover {
+  background: var(--bg-surface-muted);
+}
+
+.nav-item.active {
+  background: var(--brand-soft);
+  color: var(--brand-soft-text);
+  font-weight: 700;
+}
+
+.nav-item .material-symbols-rounded {
+  font-size: 20px;
+  opacity: 0.85;
+}
+
+.nav-item.active .material-symbols-rounded {
+  opacity: 1;
+}
+
+.nav-sublist {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 0 6px 34px;
+}
+
+.nav-subitem {
+  padding: 6px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  transition: background 0.12s, color 0.12s;
+}
+
+.nav-subitem:hover {
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+}
+
+.nav-subitem.active {
+  color: var(--skill-accent);
+  background: var(--skill-accent-soft);
+  font-weight: 700;
+}
+
+/* Collapsible Features Drawer Header */
+.nav-section-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 14px 0 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.nav-section-toggle:hover {
+  background: var(--bg-surface-muted);
+}
+
+.nav-section-toggle .chevron {
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.nav-section-toggle.collapsed .chevron {
+  transform: rotate(180deg);
+}
+
+/* Sidebar Bottom Utility Footer */
+.sidebar-footer {
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--bg-sidebar);
+}
+
+.sidebar-utility-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-select {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--border-lip);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icon-square-btn {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--border-lip);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  transition: background 0.14s, transform 0.1s;
+}
+
+.icon-square-btn:hover {
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+}
+
+/* --- Main Right Column --- */
+.main-column {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-bottom: calc(var(--vocab-bar-height) + 12px);
+}
+
+/* --- Top Skill Switcher Bar --- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg-canvas);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-menu-btn {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-bottom: 3px solid var(--border-lip);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.skill-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 10px;
+  flex: 1;
+  max-width: 820px;
+}
+
+.skill-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  border-bottom: 3.5px solid var(--border-lip);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.skill-pill:hover {
+  transform: translateY(-1px);
+  background: var(--bg-surface-hover);
+}
+
+.skill-pill:active {
+  transform: translateY(1px);
+}
+
+.skill-pill-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.skill-pill[data-skill="reading"] .skill-pill-icon { color: var(--reading); background: var(--reading-soft); }
+.skill-pill[data-skill="listening"] .skill-pill-icon { color: var(--listening); background: var(--listening-soft); }
+.skill-pill[data-skill="writing"] .skill-pill-icon { color: var(--writing); background: var(--writing-soft); }
+.skill-pill[data-skill="speaking"] .skill-pill-icon { color: var(--speaking); background: var(--speaking-soft); }
+
+.skill-pill.active[data-skill="reading"] {
+  border-color: var(--reading);
+  border-bottom-color: var(--reading-lip);
+  background: var(--reading-soft);
+}
+.skill-pill.active[data-skill="listening"] {
+  border-color: var(--listening);
+  border-bottom-color: var(--listening-lip);
+  background: var(--listening-soft);
+}
+.skill-pill.active[data-skill="writing"] {
+  border-color: var(--writing);
+  border-bottom-color: var(--writing-lip);
+  background: var(--writing-soft);
+}
+.skill-pill.active[data-skill="speaking"] {
+  border-color: var(--speaking);
+  border-bottom-color: var(--speaking-lip);
+  background: var(--speaking-soft);
+}
+
+.skill-pill-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+}
+
+.skill-pill-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.skill-pill-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.skill-pill.active .skill-pill-count {
+  color: var(--text-secondary);
+}
+
+.topbar-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skill-accent-line {
+  height: 3px;
+  background: var(--skill-accent);
+  transition: background 0.2s ease;
+}
+
+/* --- Main Content Viewport --- */
+.main-content {
+  flex: 1;
+  padding: 20px 24px 32px;
+  max-width: 1260px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+  gap: 14px;
+}
+
+.spinner {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 3.5px solid var(--border);
+  border-top-color: var(--brand);
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* --- Bottom Floating Vocabulary Bar --- */
+.vocab-bar-wrapper {
+  position: fixed;
+  left: var(--sidebar-width);
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+}
+
+.vocab-bar {
+  background: var(--bg-vocab-bar);
+  border-top: 1.5px solid var(--bg-vocab-border);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.vocab-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.vocab-bar-word {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.vocab-bar-ipa {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  margin-left: 6px;
+}
+
+.vocab-bar-sub {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vocab-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.vocab-drawer {
+  background: var(--bg-surface);
+  border-top: 1.5px solid var(--border);
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.1);
+  padding: 18px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* --- Responsive Breakpoints --- */
+.sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 38;
+}
+
+@media (max-width: 980px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .sidebar.open {
+    transform: translateX(0);
+    box-shadow: var(--shadow-float);
+  }
+  .main-column {
+    margin-left: 0;
+  }
+  .vocab-bar-wrapper {
+    left: 0;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .topbar {
+    padding: 10px 14px;
+    flex-wrap: wrap;
+  }
+  .skill-tabs {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: none;
+  }
+  .main-content {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .skill-pill {
+    padding: 8px 10px;
+    gap: 7px;
+  }
+  .skill-pill-name {
+    font-size: 13px;
+  }
+  .skill-pill-count {
+    font-size: 11px;
+  }
+  .topbar-actions .btn-label-hide-sm {
+    display: none;
+  }
+}

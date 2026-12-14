@@ -1,0 +1,167 @@
+{
+  "id": "wr-two-task-03",
+  "title": "Full Writing Mock 03 — Plastic Recycling & Plastic Taxes",
+  "year": 2026,
+  "durationMinutes": 60,
+  "task1": {
+    "id": "wr-t1-process-recycling",
+    "task": 1,
+    "title": "Closed-Loop Process of Recycling Plastic Bottles",
+    "year": 2026,
+    "essayType": "Process",
+    "topic": "Environment",
+    "durationMinutes": 20,
+    "minWords": 150,
+    "chartImage": "./assets/images/writing/t1-process-recycling.svg",
+    "prompt": "The diagram illustrates the closed-loop process by which used plastic bottles are recycled into new products. Summarize the information by selecting and reporting the main features.",
+    "outline": [
+      {
+        "section": "Introduction",
+        "labelVi": "Mở bài",
+        "ideas": [
+          {
+            "en": "The diagram outlines the six-stage circular process through which used plastic bottles are collected and remanufactured.",
+            "vi": "Sơ đồ mô tả quy trình khép kín 6 bước tái chế chai nhựa."
+          }
+        ]
+      },
+      {
+        "section": "Overview",
+        "labelVi": "Tổng quan",
+        "ideas": [
+          {
+            "en": "The closed-loop cycle comprises six main stages, transforming discarded bottles via optical sorting, shredding, and high-temperature melting back into retail goods.",
+            "vi": "Quy trình gồm 6 bước chính từ thu gom, phân loại quang học, nghiền rửa, nấu chảy đến đóng chai tái sử dụng."
+          }
+        ]
+      },
+      {
+        "section": "Body 1",
+        "labelVi": "Thân bài 1 (Bước 1–3)",
+        "ideas": [
+          {
+            "en": "Collection via curbside bins/return machines → infrared optical sorting by color/resin → washing, label removal, and shredding into flakes.",
+            "vi": "Thu gom → phân loại bằng cảm biến hồng ngoại → rửa, bỏ nhãn và nghiền thành mảnh nhựa."
+          }
+        ]
+      },
+      {
+        "section": "Body 2",
+        "labelVi": "Thân bài 2 (Bước 4–6)",
+        "ideas": [
+          {
+            "en": "Flakes melted at 270°C into food-grade rPET pellets → blow-molded into new bottles/fibers → returned to retail shelves to restart the cycle.",
+            "vi": "Nấu chảy ở 270°C tạo hạt rPET → thổi khuôn chai mới → phân phối lại cửa hàng."
+          }
+        ]
+      }
+    ],
+    "scaffolds": [
+      {
+        "label": "Introduction (Mở bài)",
+        "starter": "The [chart/diagram/map] illustrates..."
+      },
+      {
+        "label": "Overview (Tổng quan)",
+        "starter": "Overall, it is clear that..."
+      },
+      {
+        "label": "Body Paragraph 1 (Thân bài 1)",
+        "starter": "Looking at the details, ..."
+      },
+      {
+        "label": "Body Paragraph 2 (Thân bài 2)",
+        "starter": "In contrast / Meanwhile, ..."
+      }
+    ],
+    "samples": [
+      {
+        "band": 8.0,
+        "wordCount": 140,
+        "essay": "The diagram illustrates the six-stage closed-loop cycle used to recycle discarded plastic bottles into new packaging and textiles.\n\nOverall, the process is completely circular, converting post-consumer waste into clean flakes and food-grade pellets before molding them into fresh products that eventually re-enter the collection stream.\n\nInitially, used bottles are gathered from curbside recycling bins and automated return machines. Next, they undergo optical sorting, where infrared sensors separate PET bottles by color and resin type. In the third stage, labels are stripped away and the bottles are thoroughly washed and shredded into clean plastic flakes.\n\nDuring the fourth stage, these flakes are heated to 270°C and formed into food-grade rPET pellets. Subsequently, blow-molding machines reshape the pellets into new beverage bottles or textile fibers. Finally, the finished bottles are filled and distributed to retail stores, allowing the loop to begin again."
+      }
+    ]
+  },
+  "task2": {
+    "id": "wr-t2-plastic-tax",
+    "task": 2,
+    "title": "Taxing Single-Use Plastics vs Public Education",
+    "year": 2026,
+    "essayType": "Opinion (Agree or Disagree)",
+    "topic": "Environment",
+    "durationMinutes": 40,
+    "minWords": 250,
+    "prompt": "Imposing heavy taxes on single-use plastic products is the most effective way to protect the environment. To what extent do you agree or disagree?",
+    "outline": [
+      {
+        "section": "Introduction",
+        "labelVi": "Mở bài",
+        "ideas": [
+          {
+            "en": "Single-use plastics clog waterways and persist for centuries.",
+            "vi": "Nhựa dùng một lần gây ô nhiễm nguồn nước hàng trăm năm."
+          },
+          {
+            "en": "Thesis: Partly agree—taxes trigger fast behavioral change, yet affordable alternatives and producer responsibility are equally vital.",
+            "vi": "Luận điểm: Đồng ý một phần—thuế tạo thay đổi nhanh nhưng cần giải pháp thay thế giá rẻ và trách nhiệm doanh nghiệp."
+          }
+        ]
+      },
+      {
+        "section": "Body 1",
+        "labelVi": "Thân bài 1 (Hiệu quả của thuế)",
+        "ideas": [
+          {
+            "en": "Bag levies in countries like Ireland and the UK slashed single-use bag consumption by over 80% within years.",
+            "vi": "Phí túi nhựa giúp giảm hơn 80% lượng tiêu thụ tại nhiều nước."
+          }
+        ]
+      },
+      {
+        "section": "Body 2",
+        "labelVi": "Thân bài 2 (Cần kết hợp giải pháp khác)",
+        "ideas": [
+          {
+            "en": "Taxes alone burden low-income households unless paired with reusable infrastructure and strict packaging rules for manufacturers.",
+            "vi": "Chỉ đánh thuế sẽ gây gánh nặng cho người thu nhập thấp nếu thiếu hạ tầng tái sử dụng và quy định nhà sản xuất."
+          }
+        ]
+      },
+      {
+        "section": "Conclusion",
+        "labelVi": "Kết bài",
+        "ideas": [
+          {
+            "en": "Plastic taxes are a potent catalyst, best deployed within a broader circular-economy toolkit.",
+            "vi": "Thuế nhựa là chất xúc tác mạnh khi kết hợp trong chiến lược kinh tế tuần hoàn."
+          }
+        ]
+      }
+    ],
+    "scaffolds": [
+      {
+        "label": "Introduction (Mở bài)",
+        "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+      },
+      {
+        "label": "Body Paragraph 1 (Thân bài 1)",
+        "starter": "On the one hand / First and foremost, ... For example, ..."
+      },
+      {
+        "label": "Body Paragraph 2 (Thân bài 2)",
+        "starter": "On the other hand / Furthermore, ... Consequently, ..."
+      },
+      {
+        "label": "Conclusion (Kết bài)",
+        "starter": "In conclusion, although ..., it is clear that ..."
+      }
+    ],
+    "samples": [
+      {
+        "band": 8.0,
+        "wordCount": 171,
+        "essay": "Plastic waste has become one of the most visible ecological crises of the twenty-first century. While I agree that taxing single-use plastics is an exceptionally effective catalyst for reducing consumption, I contend that lasting progress also depends on manufacturer regulation and affordable reusable alternatives.\n\nFinancial disincentives work swiftly because they alter everyday habits at the point of purchase. Whenever governments introduce even modest fees on disposable carrier bags or beverage cups, shoppers rapidly adopt reusable totes and tumblers. Furthermore, revenue collected from plastic taxes can be ring-fenced to upgrade municipal recycling facilities and clean up polluted rivers.\n\nHowever, taxation alone is insufficient if consumers have no practical substitutes. Much plastic waste originates upstream in supermarket food packaging rather than consumer choice. Without strict laws requiring corporations to redesign packaging with biodegradable or refillable materials, heavy taxes risk penalizing lower-income families while leaving industrial output untouched.\n\nIn conclusion, taxing single-use plastics delivers immediate behavioral gains, yet it achieves maximum environmental impact only when combined with corporate packaging standards and accessible refill infrastructure."
+      }
+    ]
+  }
+}

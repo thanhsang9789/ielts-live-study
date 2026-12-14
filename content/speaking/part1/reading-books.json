@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-reading-books",
+  "part": 1,
+  "topic": "Reading & Books",
+  "cycle": "Q2-2026",
+  "category": "Education",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Do you enjoy reading books in your free time?",
+      "sampleAnswer": "Very much so. Reading non-fiction before bed helps me wind down away from glowing screens while broadening my perspective.",
+      "vocab": [
+        "non-fiction",
+        "wind down",
+        "broadening my perspective"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Do you prefer paper books or e-books?",
+      "sampleAnswer": "I love the tactile feel and scent of physical paperbacks, but e-readers win hands down for traveling and looking up unfamiliar English vocabulary instantly.",
+      "vocab": [
+        "tactile feel",
+        "win hands down",
+        "look up vocabulary"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "What kinds of books did you read as a child?",
+      "sampleAnswer": "I was obsessed with adventure comics and illustrated science encyclopedias that explained how volcanoes and spacecraft worked.",
+      "vocab": [
+        "obsessed with",
+        "illustrated",
+        "sparked my curiosity"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Would you ever like to write a book yourself?",
+      "sampleAnswer": "Perhaps a practical handbook on self-directed learning one day, once I have enough hands-on experience to share.",
+      "vocab": [
+        "practical handbook",
+        "self-directed learning",
+        "hands-on experience"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Do you think people read less today than in the past?",
+      "sampleAnswer": "People probably read fewer long-form novels, yet they actually read mountains of articles, newsletters, and messages on their phones every day.",
+      "vocab": [
+        "long-form novels",
+        "short attention spans",
+        "digital reading"
+      ]
+    }
+  ]
+}

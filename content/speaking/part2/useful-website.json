@@ -1,0 +1,39 @@
+{
+  "id": "sp-p2-useful-website",
+  "part": 2,
+  "topic": "Describe a useful website you often visit for study or work",
+  "cycle": "Q3-2026",
+  "category": "Technology",
+  "prepSeconds": 60,
+  "talkSeconds": 120,
+  "bullets": [
+    "What the website is",
+    "How you first discovered it",
+    "What features make it useful to you",
+    "And explain why you would recommend it to others"
+  ],
+  "sampleAnswer": "A website I rely on almost daily is a clean, distraction-free online IELTS practice portal I built and customized for my own revision. I originally got inspired after noticing how interactive split-pane reading screens and sentence-by-sentence listening dictation sped up my accuracy. Having all four skills, a built-in countdown timer, and a floating vocabulary flashcard bar in one place eliminates the hassle of juggling ten browser tabs.",
+  "vocab": [
+    "distraction-free",
+    "split-pane",
+    "eliminates the hassle",
+    "juggling tabs"
+  ],
+  "part3FollowUps": [
+    {
+      "id": "p3-q1",
+      "text": "What makes a website user-friendly compared to a frustrating one?",
+      "sampleAnswer": "Fast loading speed, intuitive navigation, clear visual hierarchy, and freedom from intrusive pop-up ads."
+    },
+    {
+      "id": "p3-q2",
+      "text": "Do older people face challenges when essential services move online?",
+      "sampleAnswer": "Yes, tiny fonts, unfamiliar icons, and security fears around phishing can exclude seniors unless interfaces remain accessible."
+    },
+    {
+      "id": "p3-q3",
+      "text": "Should governments regulate how websites collect user data?",
+      "sampleAnswer": "Absolutely—transparent consent and strict privacy laws protect citizens from manipulative profiling and data breaches."
+    }
+  ]
+}

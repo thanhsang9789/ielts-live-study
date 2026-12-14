@@ -1,0 +1,128 @@
+{
+  "id": "vc-education",
+  "topic": "Education & Learning",
+  "topicVi": "Giáo dục & Học tập",
+  "level": "Band 7.5+",
+  "words": [
+    {
+      "word": "curriculum",
+      "ipa": "/kəˈrɪk.jə.ləm/",
+      "pos": "n.",
+      "meaningVi": "chương trình giảng dạy",
+      "meaningEn": "subjects comprising a course of study",
+      "example": "Financial literacy should be part of the secondary curriculum."
+    },
+    {
+      "word": "pedagogy",
+      "ipa": "/ˈped.ə.ɡɒdʒ.i/",
+      "pos": "n.",
+      "meaningVi": "phương pháp sư phạm",
+      "meaningEn": "the method and practice of teaching",
+      "example": "Modern pedagogy emphasizes active problem-solving over rote drills."
+    },
+    {
+      "word": "retention",
+      "ipa": "/rɪˈten.ʃən/",
+      "pos": "n.",
+      "meaningVi": "khả năng ghi nhớ",
+      "meaningEn": "continued possession or recall of knowledge",
+      "example": "Spaced retrieval dramatically improves long-term retention."
+    },
+    {
+      "word": "literacy",
+      "ipa": "/ˈlɪt.ər.ə.si/",
+      "pos": "n.",
+      "meaningVi": "trình độ hiểu biết / biết chữ",
+      "meaningEn": "competence or knowledge in a specified area",
+      "example": "Digital media literacy helps students spot misinformation."
+    },
+    {
+      "word": "self-directed",
+      "ipa": "/ˌself.daɪˈrek.tɪd/",
+      "pos": "adj.",
+      "meaningVi": "tự định hướng",
+      "meaningEn": "guided by oneself without constant supervision",
+      "example": "Self-directed learners set clear weekly revision targets."
+    },
+    {
+      "word": "mentorship",
+      "ipa": "/ˈmen.tɔː.ʃɪp/",
+      "pos": "n.",
+      "meaningVi": "sự cố vấn, hướng dẫn",
+      "meaningEn": "guidance provided by an experienced mentor",
+      "example": "Strong mentorship accelerates early career confidence."
+    },
+    {
+      "word": "tuition",
+      "ipa": "/tjuːˈɪʃ.ən/",
+      "pos": "n.",
+      "meaningVi": "học phí",
+      "meaningEn": "fee charged for academic instruction",
+      "example": "Rising university tuition makes scholarships vital."
+    },
+    {
+      "word": "extracurricular",
+      "ipa": "/ˌek.strə.kəˈrɪk.jə.lər/",
+      "pos": "adj.",
+      "meaningVi": "ngoại khóa",
+      "meaningEn": "outside the regular academic course",
+      "example": "Debate clubs are valuable extracurricular activities."
+    },
+    {
+      "word": "proficient",
+      "ipa": "/prəˈfɪʃ.ənt/",
+      "pos": "adj.",
+      "meaningVi": "thành thạo",
+      "meaningEn": "competent or skilled in doing something",
+      "example": "Consistent daily listening builds proficient comprehension."
+    },
+    {
+      "word": "cognitive",
+      "ipa": "/ˈkɒɡ.nə.tɪv/",
+      "pos": "adj.",
+      "meaningVi": "thuộc nhận thức",
+      "meaningEn": "relating to mental processes of acquiring knowledge",
+      "example": "Bilingualism strengthens cognitive flexibility."
+    },
+    {
+      "word": "enrolment",
+      "ipa": "/ɪnˈrəʊl.mənt/",
+      "pos": "n.",
+      "meaningVi": "sự ghi danh, tuyển sinh",
+      "meaningEn": "official registration in a course or institution",
+      "example": "International enrolment in computer science surged by 90%."
+    },
+    {
+      "word": "dropout",
+      "ipa": "/ˈdrɒp.aʊt/",
+      "pos": "n.",
+      "meaningVi": "người bỏ học",
+      "meaningEn": "person who abandons a course of study",
+      "example": "Supportive advising helps lower college dropout rates."
+    },
+    {
+      "word": "plagiarism",
+      "ipa": "/ˈpleɪ.dʒər.ɪ.zəm/",
+      "pos": "n.",
+      "meaningVi": "đạo văn",
+      "meaningEn": "taking someone else's work as one's own",
+      "example": "Universities enforce strict penalties for academic plagiarism."
+    },
+    {
+      "word": "discipline",
+      "ipa": "/ˈdɪs.ə.plɪn/",
+      "pos": "n.",
+      "meaningVi": "kỷ luật / ngành học",
+      "meaningEn": "branch of knowledge or controlled behavior",
+      "example": "Wayfinding is a sophisticated navigational discipline."
+    },
+    {
+      "word": "aptitude",
+      "ipa": "/ˈæp.tɪ.tjuːd/",
+      "pos": "n.",
+      "meaningVi": "năng khiếu",
+      "meaningEn": "natural ability to do something well",
+      "example": "Early exposure uncovers a child's musical aptitude."
+    }
+  ]
+}

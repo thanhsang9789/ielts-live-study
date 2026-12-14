@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-parks",
+  "part": 1,
+  "topic": "Parks",
+  "cycle": "Q3-2026",
+  "category": "Places",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Do you often go to parks in your city?",
+      "sampleAnswer": "I try to visit a nearby lakeside park three or four times a week, usually right before sunset, to unwind after hours of studying.",
+      "vocab": [
+        "lakeside park",
+        "unwind",
+        "right before sunset"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "What activities do people usually do in parks in your country?",
+      "sampleAnswer": "Early in the morning you'll see seniors doing tai chi and badminton, while in the evening families stroll around, teenagers jog, and street vendors sell snacks near the gates.",
+      "vocab": [
+        "stroll around",
+        "tai chi",
+        "green space"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Why are public parks important in modern cities?",
+      "sampleAnswer": "They act as the 'green lungs' of dense urban areas, reducing heat, encouraging physical exercise, and giving residents a free communal space to socialize.",
+      "vocab": [
+        "green lungs",
+        "dense urban areas",
+        "communal space"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Did you visit parks often when you were a child?",
+      "sampleAnswer": "Constantly! Every Sunday my dad took me to the local botanical garden to feed the fish and ride my bicycle along the shaded paths.",
+      "vocab": [
+        "botanical garden",
+        "shaded paths",
+        "fond memories"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Would you like to see more parks built in your hometown?",
+      "sampleAnswer": "Without a doubt. Rapid urbanization has replaced lots of open land with high-rise apartments, so pocket parks and tree-lined walkways are badly needed.",
+      "vocab": [
+        "rapid urbanization",
+        "pocket parks",
+        "tree-lined walkways"
+      ]
+    }
+  ]
+}

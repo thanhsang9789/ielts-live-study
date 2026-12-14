@@ -1,0 +1,30 @@
+{
+  "id": "wr-t2-example",
+  "task": 2,
+  "title": "Sample Writing Task 2 Title",
+  "year": 2026,
+  "essayType": "Opinion (Agree or Disagree)",
+  "topic": "Education",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Write the full IELTS Writing prompt here.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Paraphrase question.",
+          "vi": "Diễn đạt lại đề bài."
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 265,
+      "essay": "Sample essay text..."
+    }
+  ]
+}

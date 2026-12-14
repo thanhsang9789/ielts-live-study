@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-preventive-health",
+  "task": 2,
+  "title": "Funding Preventive Healthcare vs Hospital Treatment",
+  "year": 2025,
+  "essayType": "Opinion (Agree or Disagree)",
+  "topic": "Health",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Governments should spend more money on preventing diseases through healthy lifestyle campaigns than on treating people who are already ill. To what extent do you agree or disagree?",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "Chronic lifestyle illnesses strain national healthcare budgets globally.",
+          "vi": "Bệnh mạn tính do lối sống đang tạo gánh nặng cho ngân sách y tế."
+        },
+        {
+          "en": "Thesis: Strongly agree on boosting preventive investment while safeguarding essential hospital care.",
+          "vi": "Đồng ý tăng mạnh đầu tư phòng bệnh nhưng vẫn đảm bảo điều trị cấp thiết."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Lợi ích phòng bệnh)",
+      "ideas": [
+        {
+          "en": "Vaccination, nutrition education, and walkable sports parks prevent diabetes and heart disease at a fraction of surgical costs.",
+          "vi": "Tiêm chủng, giáo dục dinh dưỡng và công viên thể thao tiết kiệm chi phí hơn nhiều so với điều trị."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Cân bằng điều trị)",
+      "ideas": [
+        {
+          "en": "Hospital funding cannot be slashed recklessly since emergencies and genetic illnesses still require modern equipment.",
+          "vi": "Không thể cắt giảm quá mức bệnh viện vì cấp cứu và bệnh di truyền vẫn cần thiết bị hiện đại."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "Shifting incremental funding toward prevention creates healthier citizens and more resilient hospitals.",
+          "vi": "Ưu tiên mở rộng ngân sách phòng bệnh giúp giảm tải bệnh viện về dài hạn."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 165,
+      "essay": "Rising rates of diabetes, obesity, and cardiovascular disease have pushed public healthcare systems to their financial limits. I strongly agree that governments should allocate a significantly larger share of health budgets to disease prevention, while still maintaining robust hospital care for unavoidable illnesses.\n\nInvesting in prevention is both more humane and far more cost-effective than late-stage treatment. Funding clean cycling lanes, nutritious school lunches, regular health screenings, and anti-smoking campaigns tackles root causes before conditions escalate into expensive surgeries or lifelong medication. A healthier workforce also suffers fewer sick days, boosting national productivity.\n\nOf course, prioritizing prevention must not come at the expense of emergency wards or specialized care for genetic and acute conditions. Rather, prevention works as a long-term pressure valve: every chronic illness averted frees up hospital beds, doctors, and funding for patients whose conditions genuinely require intensive clinical treatment.\n\nIn conclusion, rebalancing healthcare budgets toward preventive public health is the smartest way to protect citizen wellbeing and keep medical systems financially sustainable."
+    }
+  ]
+}

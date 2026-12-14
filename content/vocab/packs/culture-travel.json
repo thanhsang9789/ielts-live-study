@@ -1,0 +1,128 @@
+{
+  "id": "vc-culture-travel",
+  "topic": "Culture, Travel & Daily Life",
+  "topicVi": "Văn hóa, Du lịch & Đời sống",
+  "level": "Band 7.0+",
+  "words": [
+    {
+      "word": "heritage",
+      "ipa": "/ˈher.ɪ.tɪdʒ/",
+      "pos": "n.",
+      "meaningVi": "di sản",
+      "meaningEn": "valued objects and qualities passed down through generations",
+      "example": "Coastal towns take pride in their maritime heritage."
+    },
+    {
+      "word": "authentic",
+      "ipa": "/ɔːˈθen.tɪk/",
+      "pos": "adj.",
+      "meaningVi": "đích thực, nguyên bản",
+      "meaningEn": "of undisputed origin; genuine",
+      "example": "Travelers seek authentic local street food over chain cafés."
+    },
+    {
+      "word": "eclectic",
+      "ipa": "/ɪˈklek.tɪk/",
+      "pos": "adj.",
+      "meaningVi": "đa dạng, phong phú gu",
+      "meaningEn": "deriving ideas or tastes from a broad range of sources",
+      "example": "She has an eclectic playlist spanning jazz and indie rock."
+    },
+    {
+      "word": "punctual",
+      "ipa": "/ˈpʌŋk.tʃu.əl/",
+      "pos": "adj.",
+      "meaningVi": "đúng giờ",
+      "meaningEn": "happening or doing something at the agreed time",
+      "example": "Wearing a wristwatch helps me stay punctual for meetings."
+    },
+    {
+      "word": "heirloom",
+      "ipa": "/ˈeə.luːm/",
+      "pos": "n.",
+      "meaningVi": "vật gia truyền",
+      "meaningEn": "valuable object belonging to a family for generations",
+      "example": "A mechanical watch can become a cherished family heirloom."
+    },
+    {
+      "word": "sanctuary",
+      "ipa": "/ˈsæŋk.tʃu.ə.ri/",
+      "pos": "n.",
+      "meaningVi": "chốn bình yên / khu bảo tồn",
+      "meaningEn": "place of refuge or peaceful safety",
+      "example": "The quiet second-floor café is my weekend study sanctuary."
+    },
+    {
+      "word": "broaden horizons",
+      "ipa": "/ˈbrɔː.dən həˈraɪ.zənz/",
+      "pos": "phr.",
+      "meaningVi": "mở rộng tầm nhìn",
+      "meaningEn": "expand one's range of interests and knowledge",
+      "example": "Studying abroad helps young people broaden their horizons."
+    },
+    {
+      "word": "itinerary",
+      "ipa": "/aɪˈtɪn.ər.ər.i/",
+      "pos": "n.",
+      "meaningVi": "lịch trình du lịch",
+      "meaningEn": "planned route or journey",
+      "example": "We left a free afternoon in our itinerary to explore alleys."
+    },
+    {
+      "word": "hospitality",
+      "ipa": "/ˌhɒs.pɪˈtæl.ə.ti/",
+      "pos": "n.",
+      "meaningVi": "lòng hiếu khách",
+      "meaningEn": "friendly and generous reception of guests",
+      "example": "Vietnam is renowned for its warm hospitality."
+    },
+    {
+      "word": "craftsmanship",
+      "ipa": "/ˈkrɑːfts.mən.ʃɪp/",
+      "pos": "n.",
+      "meaningVi": "tay nghề thủ công tinh xảo",
+      "meaningEn": "skill in a particular craft",
+      "example": "Traditional wooden boats display remarkable craftsmanship."
+    },
+    {
+      "word": "unwind",
+      "ipa": "/ʌnˈwaɪnd/",
+      "pos": "v.",
+      "meaningVi": "thư giãn xả hơi",
+      "meaningEn": "relax after a period of work or tension",
+      "example": "I walk around the lake at sunset to unwind."
+    },
+    {
+      "word": "culinary",
+      "ipa": "/ˈkʌl.ɪ.nər.i/",
+      "pos": "adj.",
+      "meaningVi": "thuộc ẩm thực",
+      "meaningEn": "connected with cooking or kitchens",
+      "example": "Hue is celebrated for its royal culinary traditions."
+    },
+    {
+      "word": "discreet",
+      "ipa": "/dɪˈskriːt/",
+      "pos": "adj.",
+      "meaningVi": "kín đáo, tinh tế",
+      "meaningEn": "careful and unobtrusive",
+      "example": "Glancing at a watch is more discreet than checking a phone."
+    },
+    {
+      "word": "nostalgic",
+      "ipa": "/nɒsˈtæl.dʒɪk/",
+      "pos": "adj.",
+      "meaningVi": "hoài niệm",
+      "meaningEn": "feeling longing for the past",
+      "example": "The scent of old paperbacks makes me feel nostalgic."
+    },
+    {
+      "word": "smoothie",
+      "ipa": "/ˈsmuː.ði/",
+      "pos": "n.",
+      "meaningVi": "sinh tố trái cây",
+      "meaningEn": "thick smooth drink of fresh fruit blended with milk or yogurt",
+      "example": "A mango smoothie is my favorite afternoon study refresher."
+    }
+  ]
+}

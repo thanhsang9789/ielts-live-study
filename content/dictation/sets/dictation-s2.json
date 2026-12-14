@@ -1,0 +1,59 @@
+{
+  "id": "dc-starter1-s2",
+  "title": "Listening Starter 01 — Section 2 — Harbor Heritage Park Orientation",
+  "set": "Listening Starter 01",
+  "sectionCount": 1,
+  "accent": "Australian English",
+  "audio": "./assets/audio/listening/s2-heritage-park.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "speaker": "Guide",
+      "start": 0.0,
+      "end": 12.56,
+      "text": "Welcome everyone to Harbor Heritage Park! Before you head off to explore the waterfront, I'd like to share a quick orientation so you get the most out of your visit today."
+    },
+    {
+      "id": 2,
+      "speaker": "Guide",
+      "start": 12.56,
+      "end": 24.47,
+      "text": "The park originally opened in 1924 as a timber shipping yard before community volunteers transformed it into a coastal nature reserve in 1998."
+    },
+    {
+      "id": 3,
+      "speaker": "Guide",
+      "start": 24.47,
+      "end": 34.68,
+      "text": "Right behind our visitor center is the Lighthouse Gallery, which displays historic maritime maps and opens daily from nine thirty until five."
+    },
+    {
+      "id": 4,
+      "speaker": "Guide",
+      "start": 34.68,
+      "end": 46.41,
+      "text": "If you follow the wooden boardwalk east along the bay, you'll reach the Pelican Pier. Please note that feeding the seabirds is strictly prohibited to protect their natural diet."
+    },
+    {
+      "id": 5,
+      "speaker": "Guide",
+      "start": 46.41,
+      "end": 58.55,
+      "text": "Families with young children should definitely check out the Tide Pool Discovery Zone near the southern headland, where marine biologists run free thirty-minute workshops at eleven and two."
+    },
+    {
+      "id": 6,
+      "speaker": "Guide",
+      "start": 58.55,
+      "end": 69.07,
+      "text": "For lunch, our Harbor Café serves seasonal organic dishes, or you're welcome to use the shaded picnic lawns beside the botanical conservatory."
+    },
+    {
+      "id": 7,
+      "speaker": "Guide",
+      "start": 69.07,
+      "end": 80.27,
+      "text": "Finally, our electric shuttle bus loops around all five park stops every twenty minutes, and tickets are completely free if you show your entrance wristband."
+    }
+  ]
+}

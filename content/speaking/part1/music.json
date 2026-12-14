@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-music",
+  "part": 1,
+  "topic": "Music",
+  "cycle": "Q3-2026",
+  "category": "Leisure",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What kind of music do you enjoy listening to?",
+      "sampleAnswer": "My taste is pretty eclectic—I listen to lo-fi instrumental beats while reading or writing, and switch to indie pop or acoustic ballads when commuting.",
+      "vocab": [
+        "eclectic",
+        "lo-fi instrumental",
+        "commuting"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Have you ever learned to play a musical instrument?",
+      "sampleAnswer": "I taught myself basic acoustic guitar chords in university. I'm far from a virtuoso, yet strumming a few songs is a wonderful stress reliever.",
+      "vocab": [
+        "basic chords",
+        "far from a virtuoso",
+        "stress reliever"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Do you prefer listening to live music or recorded music?",
+      "sampleAnswer": "Nothing beats the electric atmosphere of a live concert, though for day-to-day focus, studio recordings with noise-cancelling headphones are much more practical.",
+      "vocab": [
+        "electric atmosphere",
+        "noise-cancelling",
+        "practical"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "How has the way you listen to music changed over the years?",
+      "sampleAnswer": "Growing up I downloaded individual MP3 files onto a tiny player, whereas today streaming algorithms curate entire playlists tailored to my mood.",
+      "vocab": [
+        "streaming algorithms",
+        "curate playlists",
+        "tailored to"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Do you think children should learn music at school?",
+      "sampleAnswer": "Yes, music education strengthens memory, rhythm, and creative expression, and it offers a refreshing break from exam-heavy subjects.",
+      "vocab": [
+        "creative expression",
+        "refreshing break",
+        "exam-heavy"
+      ]
+    }
+  ]
+}

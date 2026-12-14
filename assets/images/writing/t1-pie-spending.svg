@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="Plus Jakarta Sans, Arial, sans-serif">
+  <rect width="680" height="380" rx="12" fill="#FFFFFF"/>
+  <text x="340" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#18181B">Average Household Monthly Budget (2000 vs 2025)</text>
+  <!-- Donut 2000 (circumference r=62 -> C=389.56) -->
+  <g transform="translate(185,185)">
+    <circle r="62" fill="none" stroke="#2563EB" stroke-width="44" stroke-dasharray="125 390" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#D97706" stroke-width="44" stroke-dasharray="109 390" stroke-dashoffset="-125" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#16A34A" stroke-width="44" stroke-dasharray="66 390" stroke-dashoffset="-234" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#9333EA" stroke-width="44" stroke-dasharray="47 390" stroke-dashoffset="-300" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#94A3B8" stroke-width="44" stroke-dasharray="43 390" stroke-dashoffset="-347" transform="rotate(-90)"/>
+    <text y="5" text-anchor="middle" font-size="18" font-weight="800" fill="#18181B">2000</text>
+  </g>
+  <!-- Donut 2025 -->
+  <g transform="translate(495,185)">
+    <circle r="62" fill="none" stroke="#2563EB" stroke-width="44" stroke-dasharray="164 390" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#D97706" stroke-width="44" stroke-dasharray="78 390" stroke-dashoffset="-164" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#16A34A" stroke-width="44" stroke-dasharray="58 390" stroke-dashoffset="-242" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#9333EA" stroke-width="44" stroke-dasharray="55 390" stroke-dashoffset="-300" transform="rotate(-90)"/>
+    <circle r="62" fill="none" stroke="#94A3B8" stroke-width="44" stroke-dasharray="35 390" stroke-dashoffset="-355" transform="rotate(-90)"/>
+    <text y="5" text-anchor="middle" font-size="18" font-weight="800" fill="#18181B">2025</text>
+  </g>
+  <!-- Legend Table -->
+  <g font-size="12" fill="#334155">
+    <rect x="75" y="305" width="12" height="12" rx="3" fill="#2563EB"/><text x="93" y="315" font-weight="700">Housing (32% → 42%)</text>
+    <rect x="260" y="305" width="12" height="12" rx="3" fill="#D97706"/><text x="278" y="315" font-weight="700">Food (28% → 20%)</text>
+    <rect x="435" y="305" width="12" height="12" rx="3" fill="#16A34A"/><text x="453" y="315" font-weight="700">Transport (17% → 15%)</text>
+    <rect x="135" y="335" width="12" height="12" rx="3" fill="#9333EA"/><text x="153" y="345" font-weight="700">Education &amp; Tech (12% → 14%)</text>
+    <rect x="385" y="335" width="12" height="12" rx="3" fill="#94A3B8"/><text x="403" y="345" font-weight="700">Other (11% → 9%)</text>
+  </g>
+</svg>

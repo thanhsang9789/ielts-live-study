@@ -1,0 +1,37 @@
+{
+  "id": "sp-p3-useful-website",
+  "part": 3,
+  "topic": "A useful website you often visit for study or work",
+  "linkedPart2Id": "sp-p2-useful-website",
+  "cycle": "Q3-2026",
+  "category": "Technology",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What makes a website user-friendly compared to a frustrating one?",
+      "sampleAnswer": "Fast loading speed, intuitive navigation, clear visual hierarchy, and freedom from intrusive pop-up ads.",
+      "vocab": [
+        "distraction-free",
+        "split-pane"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Do older people face challenges when essential services move online?",
+      "sampleAnswer": "Yes, tiny fonts, unfamiliar icons, and security fears around phishing can exclude seniors unless interfaces remain accessible.",
+      "vocab": [
+        "distraction-free",
+        "split-pane"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Should governments regulate how websites collect user data?",
+      "sampleAnswer": "Absolutely—transparent consent and strict privacy laws protect citizens from manipulative profiling and data breaches.",
+      "vocab": [
+        "distraction-free",
+        "split-pane"
+      ]
+    }
+  ]
+}

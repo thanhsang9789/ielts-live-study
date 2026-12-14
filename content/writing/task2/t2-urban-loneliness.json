@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-urban-loneliness",
+  "task": 2,
+  "title": "Causes and Solutions of Social Isolation in Modern Cities",
+  "year": 2025,
+  "essayType": "Problem & Solution",
+  "topic": "Society",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Despite living closer together than ever before, many residents of large cities experience growing feelings of loneliness and social isolation. What are the main causes of this problem, and what measures can be taken to solve it?",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "High-density urban living paradoxically coincides with rising loneliness.",
+          "vi": "Sống ở đô thị mật độ cao nhưng tỷ lệ cô đơn lại tăng."
+        },
+        {
+          "en": "Outline: Driven by long working hours and screen-mediated lifestyles; solvable via walkable third places and community programs.",
+          "vi": "Nguyên nhân từ áp lực công việc & màn hình số; giải pháp qua không gian công cộng và chương trình cộng đồng."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Nguyên nhân)",
+      "ideas": [
+        {
+          "en": "High living costs force long working hours; residents migrate away from extended families and substitute social media for real contact.",
+          "vi": "Chi phí sống cao buộc làm việc nhiều giờ, xa gia đình và thay tương tác thật bằng mạng xã hội."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Giải pháp)",
+      "ideas": [
+        {
+          "en": "Planners should invest in accessible parks, libraries, and neighborhood hubs; employers and schools can encourage local volunteering and hobby clubs.",
+          "vi": "Quy hoạch công viên, thư viện, nhà văn hóa và khuyến khích câu lạc bộ, tình nguyện địa phương."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "Combining human-centered urban design with healthier digital habits can rebuild genuine community bonds.",
+          "vi": "Kết hợp thiết kế đô thị lấy con người làm trung tâm và thói quen số lành mạnh."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 190,
+      "essay": "One of the sharpest ironies of contemporary life is that millions of people packed into bustling metropolises feel profoundly disconnected. This epidemic of urban loneliness stems largely from economic pressure and digital substitution, yet thoughtful urban planning and community initiatives can reverse it.\n\nTwo key forces drive isolation in big cities. First, steep housing costs compel young adults to work exhausting hours and relocate far from extended family networks, leaving scant energy for neighborhood friendships. Second, smartphones and delivery apps allow residents to work, shop, and seek entertainment without exchanging a single word face-to-face, replacing deep belonging with shallow online scrolling.\n\nAddressing this issue requires action from both city planners and citizens. Municipalities should prioritize free 'third places'—shaded pocket parks, public libraries, and mixed-use plazas—where neighbors naturally cross paths without having to spend money. Meanwhile, community centers and workplaces can sponsor weekly sports leagues, language exchanges, and intergenerational volunteering schemes that give newcomers an easy entry point into local friendships.\n\nIn conclusion, urban isolation is not an inevitable byproduct of population density. By designing welcoming public spaces and nurturing offline communal routines, cities can become vibrant networks of genuine connection."
+    }
+  ]
+}

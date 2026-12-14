@@ -1,0 +1,39 @@
+{
+  "id": "sp-p2-favorite-book",
+  "part": 2,
+  "topic": "Describe a book that had a major impact on you",
+  "cycle": "Q3-2026",
+  "category": "Education",
+  "prepSeconds": 60,
+  "talkSeconds": 120,
+  "bullets": [
+    "What the book is and who wrote it",
+    "When and why you read it",
+    "What the book is mainly about",
+    "And explain why it made such a lasting impression on you"
+  ],
+  "sampleAnswer": "One book that genuinely reshaped my daily habits is *Atomic Habits* by James Clear. I picked it up two years ago when I was struggling to stay consistent with English study. Rather than relying on dramatic bursts of willpower, the author argues that tiny 1% daily improvements compound into remarkable results over time. What resonated with me most was the idea of designing your environment—like placing a vocabulary notebook on my desk—so good habits happen almost automatically.",
+  "vocab": [
+    "lasting impression",
+    "compound over time",
+    "resonated with me",
+    "willpower"
+  ],
+  "part3FollowUps": [
+    {
+      "id": "p3-q1",
+      "text": "Why do you think self-help and psychology books have become so popular?",
+      "sampleAnswer": "Modern work and study carry high pressure, so readers look for actionable frameworks to manage focus, habits, and stress."
+    },
+    {
+      "id": "p3-q2",
+      "text": "Do young people today read differently compared to older generations?",
+      "sampleAnswer": "Yes—younger readers consume more bite-sized digital articles and audiobooks, whereas older generations often prefer print newspapers and novels."
+    },
+    {
+      "id": "p3-q3",
+      "text": "Should schools assign classic literature or let students choose modern books?",
+      "sampleAnswer": "A balance works best: classics build cultural literacy, while student-chosen books nurture a lifelong love of reading."
+    }
+  ]
+}

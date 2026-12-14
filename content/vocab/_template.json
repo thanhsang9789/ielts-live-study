@@ -1,0 +1,20 @@
+{
+  "id": "vc-template",
+  "topic": "Topic Name",
+  "topicVi": "Tên chủ đề",
+  "level": "Band 7.5+",
+  "words": [
+    {
+      "word": "mitigate",
+      "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+      "pos": "verb",
+      "meaningVi": "giảm nhẹ, làm dịu bớt",
+      "meaningEn": "to make something less harmful, unpleasant, or bad",
+      "example": "Urban trees help mitigate extreme summer heat in dense cities.",
+      "collocations": [
+        "mitigate risks",
+        "mitigate climate change"
+      ]
+    }
+  ]
+}

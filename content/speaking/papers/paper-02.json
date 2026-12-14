@@ -1,0 +1,89 @@
+{
+  "id": "sp-paper-02",
+  "title": "Speaking Mock Paper 02 — Urban Parks & Scenic Rail Travel",
+  "cycle": "Q3-2026",
+  "difficulty": "Band 6.5–8.0",
+  "part1": {
+    "topic": "Parks",
+    "questions": [
+      {
+        "id": "p1-q1",
+        "text": "Do you often go to parks in your city?",
+        "sampleAnswer": "I try to visit a nearby lakeside park three or four times a week, usually right before sunset, to unwind after hours of studying.",
+        "vocab": [
+          "lakeside park",
+          "unwind",
+          "right before sunset"
+        ]
+      },
+      {
+        "id": "p1-q2",
+        "text": "What activities do people usually do in parks in your country?",
+        "sampleAnswer": "Early in the morning you'll see seniors doing tai chi and badminton, while in the evening families stroll around, teenagers jog, and street vendors sell snacks near the gates.",
+        "vocab": [
+          "stroll around",
+          "tai chi",
+          "green space"
+        ]
+      },
+      {
+        "id": "p1-q3",
+        "text": "Why are public parks important in modern cities?",
+        "sampleAnswer": "They act as the 'green lungs' of dense urban areas, reducing heat, encouraging physical exercise, and giving residents a free communal space to socialize.",
+        "vocab": [
+          "green lungs",
+          "dense urban areas",
+          "communal space"
+        ]
+      },
+      {
+        "id": "p1-q4",
+        "text": "Did you visit parks often when you were a child?",
+        "sampleAnswer": "Constantly! Every Sunday my dad took me to the local botanical garden to feed the fish and ride my bicycle along the shaded paths.",
+        "vocab": [
+          "botanical garden",
+          "shaded paths",
+          "fond memories"
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "topic": "Describe a memorable journey you took using public transport",
+    "bullets": [
+      "Where you went and why",
+      "What type of public transport you used",
+      "Who you traveled with",
+      "And explain why this journey was so memorable"
+    ],
+    "prepSeconds": 60,
+    "talkSeconds": 120,
+    "sampleAnswer": "A journey I'll never forget was taking the coastal Reunification Express train from Da Nang to Hue with two close friends. Instead of rushing through a tunnel by bus, the railway hugs the edge of Hai Van Pass, offering breathtaking views of turquoise coves on one side and misty emerald mountains on the other. We spent three hours sipping iced coffee, chatting with fellow travelers, and snapping photos as the train curved along the cliffs.",
+    "vocab": [
+      "breathtaking views",
+      "hugs the edge of",
+      "misty mountains",
+      "fellow travelers"
+    ]
+  },
+  "part3": {
+    "topic": "A memorable journey you took using public transport",
+    "questions": [
+      {
+        "id": "p3-q1",
+        "text": "What are the main advantages of investing in high-speed rail over highways?",
+        "sampleAnswer": "High-speed rail moves large volumes of passengers with far lower carbon emissions per kilometer and reduces urban highway congestion."
+      },
+      {
+        "id": "p3-q2",
+        "text": "Why do some people still prefer driving private cars even when public transit exists?",
+        "sampleAnswer": "Door-to-door convenience, schedule flexibility, and perceived comfort still outweigh cost savings for many commuters."
+      },
+      {
+        "id": "p3-q3",
+        "text": "How might public transport change in the next twenty years?",
+        "sampleAnswer": "Autonomous electric shuttles, integrated contactless ticketing, and AI-optimized bus routes will make transit far smoother."
+      }
+    ]
+  }
+}

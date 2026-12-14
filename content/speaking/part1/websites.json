@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-websites",
+  "part": 1,
+  "topic": "Websites",
+  "cycle": "Q3-2026",
+  "category": "Technology",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What kinds of websites do you visit most often?",
+      "sampleAnswer": "Mostly educational platforms, news portals, and GitHub. When I'm preparing for IELTS, I also spend a fair amount of time on online dictionaries and podcast sites.",
+      "vocab": [
+        "educational platforms",
+        "news portals",
+        "spend a fair amount of time"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "What is your favorite website and why?",
+      "sampleAnswer": "I'd probably pick Wikipedia or YouTube—both let me dive into almost any academic topic in minutes, whether it's urban climate science or English pronunciation.",
+      "vocab": [
+        "dive into",
+        "academic topic",
+        "accessible"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Are there any websites you used to visit that you no longer use?",
+      "sampleAnswer": "Yes, I used to browse traditional web forums every evening, but most of those communities have migrated to Discord servers or short-form apps.",
+      "vocab": [
+        "web forums",
+        "migrated to",
+        "short-form apps"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Do you prefer reading news on websites or on social media?",
+      "sampleAnswer": "Definitely on dedicated news websites. They usually offer deeper fact-checked journalism without the sensational clickbait you get in social feeds.",
+      "vocab": [
+        "fact-checked journalism",
+        "sensational clickbait",
+        "in-depth"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Have websites changed the way people study compared to the past?",
+      "sampleAnswer": "Dramatically. Learners now have instant access to interactive mock tests, authentic listening audio, and peer communities regardless of where they live.",
+      "vocab": [
+        "dramatically",
+        "instant access",
+        "interactive"
+      ]
+    }
+  ]
+}

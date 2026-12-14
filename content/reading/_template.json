@@ -1,0 +1,40 @@
+{
+  "id": "rd-template-01",
+  "title": "Academic Reading Test Template",
+  "set": "Custom Pack",
+  "category": "Academic",
+  "durationMinutes": 60,
+  "totalQuestions": 13,
+  "questionTypes": [
+    "True / False / Not Given",
+    "Note Completion"
+  ],
+  "passages": [
+    {
+      "id": "rd-template-01-p1",
+      "number": 1,
+      "title": "Passage Title Here",
+      "durationMinutes": 20,
+      "questionRange": "1–13",
+      "questionTypes": [
+        "True / False / Not Given",
+        "Note Completion"
+      ],
+      "passageHtml": "<p><strong>A</strong> Write your reading passage HTML paragraphs here.</p>",
+      "questionGroups": [
+        {
+          "type": "tfng",
+          "instruction": "Choose TRUE, FALSE, or NOT GIVEN.",
+          "items": [
+            {
+              "number": 1,
+              "prompt": "Statement text.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A confirms this."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

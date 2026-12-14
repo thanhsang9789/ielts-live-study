@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="Plus Jakarta Sans, Arial, sans-serif">
+  <rect width="680" height="380" rx="12" fill="#FFFFFF"/>
+  <text x="340" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#18181B">Daily Commuters by Transport Mode in Metro City (2005–2025)</text>
+  <text x="340" y="54" text-anchor="middle" font-size="12" fill="#71717A">Thousands of daily commuters</text>
+  <g stroke="#E4E4E7" stroke-width="1">
+    <line x1="75" y1="310" x2="620" y2="310"/>
+    <line x1="75" y1="255" x2="620" y2="255"/>
+    <line x1="75" y1="200" x2="620" y2="200"/>
+    <line x1="75" y1="145" x2="620" y2="145"/>
+    <line x1="75" y1="90" x2="620" y2="90"/>
+  </g>
+  <g font-size="11" fill="#71717A" text-anchor="end">
+    <text x="64" y="314">0</text><text x="64" y="259">100k</text><text x="64" y="204">200k</text><text x="64" y="149">300k</text><text x="64" y="94">400k</text>
+  </g>
+  <g font-size="12" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="100" y="335">2005</text><text x="225" y="335">2010</text><text x="350" y="335">2015</text><text x="475" y="335">2020</text><text x="600" y="335">2025</text>
+  </g>
+  <!-- Private Car: 310k, 330k, 295k, 240k, 210k -->
+  <polyline fill="none" stroke="#DC2626" stroke-width="3.5" points="100,140 225,129 350,148 475,178 600,195"/>
+  <!-- Metro Rail: 110k, 145k, 210k, 290k, 365k -->
+  <polyline fill="none" stroke="#2563EB" stroke-width="3.5" points="100,250 225,230 350,195 475,151 600,109"/>
+  <!-- Cycling: 35k, 48k, 75k, 125k, 160k -->
+  <polyline fill="none" stroke="#16A34A" stroke-width="3.5" points="100,291 225,284 350,269 475,241 600,222"/>
+  <g fill="#DC2626"><circle cx="100" cy="140" r="4.5"/><circle cx="225" cy="129" r="4.5"/><circle cx="350" cy="148" r="4.5"/><circle cx="475" cy="178" r="4.5"/><circle cx="600" cy="195" r="4.5"/></g>
+  <g fill="#2563EB"><circle cx="100" cy="250" r="4.5"/><circle cx="225" cy="230" r="4.5"/><circle cx="350" cy="195" r="4.5"/><circle cx="475" cy="151" r="4.5"/><circle cx="600" cy="109" r="4.5"/></g>
+  <g fill="#16A34A"><circle cx="100" cy="291" r="4.5"/><circle cx="225" cy="284" r="4.5"/><circle cx="350" cy="269" r="4.5"/><circle cx="475" cy="241" r="4.5"/><circle cx="600" cy="222" r="4.5"/></g>
+  <!-- Legend -->
+  <line x1="150" y1="362" x2="176" y2="362" stroke="#2563EB" stroke-width="3.5"/><text x="183" y="366" font-size="12" font-weight="700" fill="#18181B">Metro Rail</text>
+  <line x1="295" y1="362" x2="321" y2="362" stroke="#DC2626" stroke-width="3.5"/><text x="328" y="366" font-size="12" font-weight="700" fill="#18181B">Private Car</text>
+  <line x1="445" y1="362" x2="471" y2="362" stroke="#16A34A" stroke-width="3.5"/><text x="478" y="366" font-size="12" font-weight="700" fill="#18181B">Cycling</text>
+</svg>

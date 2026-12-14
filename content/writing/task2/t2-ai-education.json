@@ -1,0 +1,82 @@
+{
+  "id": "wr-t2-ai-education",
+  "task": 2,
+  "title": "AI Tutors vs Human Teachers in Schools",
+  "year": 2026,
+  "essayType": "Discussion (Both Views)",
+  "topic": "Education",
+  "durationMinutes": 40,
+  "minWords": 250,
+  "prompt": "Some people think artificial intelligence tools will eventually replace classroom teachers, while others argue that human teachers remain irreplaceable. Discuss both views and give your own opinion.",
+  "outline": [
+    {
+      "section": "Introduction",
+      "labelVi": "Mở bài",
+      "ideas": [
+        {
+          "en": "AI tutors now personalize explanations and grade exercises instantaneously.",
+          "vi": "Gia sư AI hiện có thể cá nhân hóa bài giảng và chấm bài tức thì."
+        },
+        {
+          "en": "Thesis: AI is a powerful assistant, yet human teachers remain indispensable for mentorship and emotional growth.",
+          "vi": "Luận điểm: AI là trợ thủ đắc lực, nhưng giáo viên con người không thể thay thế."
+        }
+      ]
+    },
+    {
+      "section": "Body 1",
+      "labelVi": "Thân bài 1 (Quan điểm AI thay thế)",
+      "ideas": [
+        {
+          "en": "Adaptive algorithms tailor pace and difficulty to each student 24/7 at low marginal cost.",
+          "vi": "Thuật toán thích ứng điều chỉnh tốc độ học 24/7 với chi phí thấp."
+        }
+      ]
+    },
+    {
+      "section": "Body 2",
+      "labelVi": "Thân bài 2 (Quan điểm giáo viên không thể thay thế)",
+      "ideas": [
+        {
+          "en": "Education goes beyond information transfer—teachers model empathy, ethical judgment, and collaborative debate.",
+          "vi": "Giáo dục không chỉ truyền đạt kiến thức mà còn rèn cảm xúc, đạo đức và kỹ năng xã hội."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "labelVi": "Kết bài",
+      "ideas": [
+        {
+          "en": "The ideal classroom pairs AI automation with human mentorship.",
+          "vi": "Lớp học lý tưởng kết hợp AI tự động hóa với sự dẫn dắt của giáo viên."
+        }
+      ]
+    }
+  ],
+  "scaffolds": [
+    {
+      "label": "Introduction (Mở bài)",
+      "starter": "In recent decades, ... While some argue that ..., I believe that ..."
+    },
+    {
+      "label": "Body Paragraph 1 (Thân bài 1)",
+      "starter": "On the one hand / First and foremost, ... For example, ..."
+    },
+    {
+      "label": "Body Paragraph 2 (Thân bài 2)",
+      "starter": "On the other hand / Furthermore, ... Consequently, ..."
+    },
+    {
+      "label": "Conclusion (Kết bài)",
+      "starter": "In conclusion, although ..., it is clear that ..."
+    }
+  ],
+  "samples": [
+    {
+      "band": 8.0,
+      "wordCount": 183,
+      "essay": "Advances in generative artificial intelligence have sparked intense debate over the future of schooling. While some observers predict that adaptive software will eventually replace classroom teachers, I side with those who believe human educators remain irreplaceable.\n\nProponents of AI-led instruction highlight its remarkable capacity for personalization. In a crowded class of forty students, a single teacher can rarely customize every drill to each learner's exact pace. By contrast, AI platforms can diagnose grammar gaps immediately, offer patient round-the-clock practice, and free schools from administrative grading bottlenecks.\n\nDespite these efficiencies, learning is fundamentally a social and emotional endeavor rather than mere data transfer. Human teachers read subtle signs of discouragement, inspire curiosity through lived stories, and guide students through ethical dilemmas and teamwork. Without a caring adult mentor, vulnerable young learners are far more likely to disengage or rely passively on machine-generated shortcuts.\n\nIn conclusion, although AI tools can dramatically amplify personalized practice, they cannot replicate human empathy or moral guidance. The most effective education systems will use AI to handle routine drills so teachers can devote more energy to inspiring and mentoring students."
+    }
+  ]
+}

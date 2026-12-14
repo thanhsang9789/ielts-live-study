@@ -1,0 +1,39 @@
+{
+  "id": "sp-p2-quiet-place",
+  "part": 2,
+  "topic": "Describe a quiet place where you like to spend time",
+  "cycle": "Q3-2026",
+  "category": "Places",
+  "prepSeconds": 60,
+  "talkSeconds": 120,
+  "bullets": [
+    "Where this place is located",
+    "How often you go there",
+    "What you usually do when you are there",
+    "And explain why you enjoy spending time in this place"
+  ],
+  "sampleAnswer": "My favorite quiet sanctuary is a small second-floor library café tucked down a leafy alley not far from my home. Unlike noisy commercial coffee chains, it has warm wooden tables, tall bookshelves, and a gentle acoustic playlist barely above a whisper. I go there every Saturday morning to complete a timed Reading mock test and journal my weekly goals, and I always leave feeling mentally recharged.",
+  "vocab": [
+    "quiet sanctuary",
+    "tucked down a leafy alley",
+    "mentally recharged",
+    "above a whisper"
+  ],
+  "part3FollowUps": [
+    {
+      "id": "p3-q1",
+      "text": "Why is it becoming harder to find quiet spaces in modern cities?",
+      "sampleAnswer": "Continuous construction, dense traffic, and commercial nightlife create constant ambient noise across urban neighborhoods."
+    },
+    {
+      "id": "p3-q2",
+      "text": "Does noise pollution have serious effects on health?",
+      "sampleAnswer": "Research links chronic urban noise to disrupted sleep, elevated stress hormones, and reduced concentration in schoolchildren."
+    },
+    {
+      "id": "p3-q3",
+      "text": "Do people need solitude even if they are extroverts?",
+      "sampleAnswer": "Yes—brief periods of quiet reflection allow anyone to process emotions, think deeply, and avoid mental burnout."
+    }
+  ]
+}

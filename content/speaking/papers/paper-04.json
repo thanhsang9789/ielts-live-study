@@ -1,0 +1,89 @@
+{
+  "id": "sp-paper-04",
+  "title": "Speaking Mock Paper 04 — Morning Routines & Quiet Sanctuaries",
+  "cycle": "Q3-2026",
+  "difficulty": "Band 6.5–8.0",
+  "part1": {
+    "topic": "Morning routines",
+    "questions": [
+      {
+        "id": "p1-q1",
+        "text": "What is your typical morning routine?",
+        "sampleAnswer": "I wake up around 6:30, drink a tall glass of warm water, do ten minutes of stretching, and review twenty flashcards over a cup of black coffee before opening my laptop.",
+        "vocab": [
+          "typical routine",
+          "stretching",
+          "flashcards"
+        ]
+      },
+      {
+        "id": "p1-q2",
+        "text": "Do you think breakfast is the most important meal of the day?",
+        "sampleAnswer": "For me, yes. Whenever I skip breakfast, my concentration drops sharply by mid-morning, so even a quick bowl of oats or banh mi makes a noticeable difference.",
+        "vocab": [
+          "concentration drops",
+          "noticeable difference",
+          "sustained energy"
+        ]
+      },
+      {
+        "id": "p1-q3",
+        "text": "Are you a morning person or a night owl?",
+        "sampleAnswer": "I used to be a night owl in college, but I've gradually shifted to mornings because my mind feels sharper and the house is completely silent before 8 a.m.",
+        "vocab": [
+          "night owl",
+          "gradually shifted",
+          "mind feels sharper"
+        ]
+      },
+      {
+        "id": "p1-q4",
+        "text": "Has your morning routine changed since you were younger?",
+        "sampleAnswer": "Quite a bit. As a teenager I used to hit snooze endlessly and rush out the door, whereas now I build in a calm buffer of thirty minutes.",
+        "vocab": [
+          "hit snooze",
+          "calm buffer",
+          "rush out the door"
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "topic": "Describe a quiet place where you like to spend time",
+    "bullets": [
+      "Where this place is located",
+      "How often you go there",
+      "What you usually do when you are there",
+      "And explain why you enjoy spending time in this place"
+    ],
+    "prepSeconds": 60,
+    "talkSeconds": 120,
+    "sampleAnswer": "My favorite quiet sanctuary is a small second-floor library café tucked down a leafy alley not far from my home. Unlike noisy commercial coffee chains, it has warm wooden tables, tall bookshelves, and a gentle acoustic playlist barely above a whisper. I go there every Saturday morning to complete a timed Reading mock test and journal my weekly goals, and I always leave feeling mentally recharged.",
+    "vocab": [
+      "quiet sanctuary",
+      "tucked down a leafy alley",
+      "mentally recharged",
+      "above a whisper"
+    ]
+  },
+  "part3": {
+    "topic": "A quiet place where you like to spend time",
+    "questions": [
+      {
+        "id": "p3-q1",
+        "text": "Why is it becoming harder to find quiet spaces in modern cities?",
+        "sampleAnswer": "Continuous construction, dense traffic, and commercial nightlife create constant ambient noise across urban neighborhoods."
+      },
+      {
+        "id": "p3-q2",
+        "text": "Does noise pollution have serious effects on health?",
+        "sampleAnswer": "Research links chronic urban noise to disrupted sleep, elevated stress hormones, and reduced concentration in schoolchildren."
+      },
+      {
+        "id": "p3-q3",
+        "text": "Do people need solitude even if they are extroverts?",
+        "sampleAnswer": "Yes—brief periods of quiet reflection allow anyone to process emotions, think deeply, and avoid mental burnout."
+      }
+    ]
+  }
+}

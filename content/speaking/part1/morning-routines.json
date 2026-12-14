@@ -1,0 +1,59 @@
+{
+  "id": "sp-p1-morning-routines",
+  "part": 1,
+  "topic": "Morning routines",
+  "cycle": "Q3-2026",
+  "category": "Daily Life",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What is your typical morning routine?",
+      "sampleAnswer": "I wake up around 6:30, drink a tall glass of warm water, do ten minutes of stretching, and review twenty flashcards over a cup of black coffee before opening my laptop.",
+      "vocab": [
+        "typical routine",
+        "stretching",
+        "flashcards"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Do you think breakfast is the most important meal of the day?",
+      "sampleAnswer": "For me, yes. Whenever I skip breakfast, my concentration drops sharply by mid-morning, so even a quick bowl of oats or banh mi makes a noticeable difference.",
+      "vocab": [
+        "concentration drops",
+        "noticeable difference",
+        "sustained energy"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Are you a morning person or a night owl?",
+      "sampleAnswer": "I used to be a night owl in college, but I've gradually shifted to mornings because my mind feels sharper and the house is completely silent before 8 a.m.",
+      "vocab": [
+        "night owl",
+        "gradually shifted",
+        "mind feels sharper"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Has your morning routine changed since you were younger?",
+      "sampleAnswer": "Quite a bit. As a teenager I used to hit snooze endlessly and rush out the door, whereas now I build in a calm buffer of thirty minutes.",
+      "vocab": [
+        "hit snooze",
+        "calm buffer",
+        "rush out the door"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "What would you like to change about your mornings?",
+      "sampleAnswer": "I'd love to fit in a brisk 20-minute outdoor jog three times a week instead of going straight to my desk.",
+      "vocab": [
+        "brisk jog",
+        "fit in",
+        "kickstart the day"
+      ]
+    }
+  ]
+}

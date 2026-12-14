@@ -1,0 +1,39 @@
+{
+  "id": "sp-p2-important-decision",
+  "part": 2,
+  "topic": "Describe an important decision you made recently",
+  "cycle": "Q2-2026",
+  "category": "Personal",
+  "prepSeconds": 60,
+  "talkSeconds": 120,
+  "bullets": [
+    "What the decision was",
+    "When you had to make it",
+    "Who you consulted before deciding",
+    "And explain why you are glad you made this decision"
+  ],
+  "sampleAnswer": "A pivotal decision I made recently was committing to a structured 12-week IELTS study schedule instead of studying sporadically whenever I felt inspired. After talking with a friend who had already achieved Band 8.0, I realized that tracking daily Listening dictation, Writing outlines, and timed Speaking recordings would bring far steadier gains. Although it meant cutting back on late-night gaming, my confidence across all four skills has skyrocketed.",
+  "vocab": [
+    "pivotal decision",
+    "sporadically",
+    "cutting back on",
+    "skyrocketed"
+  ],
+  "part3FollowUps": [
+    {
+      "id": "p3-q1",
+      "text": "Why do some people find it so difficult to make major decisions?",
+      "sampleAnswer": "Information overload and fear of regret often lead to analysis paralysis, especially when a choice affects finances or career."
+    },
+    {
+      "id": "p3-q2",
+      "text": "Should young adults make career decisions independently or follow their parents' advice?",
+      "sampleAnswer": "Listening carefully to parents' lived wisdom is respectful, but young adults ultimately need ownership over their own long-term path."
+    },
+    {
+      "id": "p3-q3",
+      "text": "How can people improve their decision-making skills?",
+      "sampleAnswer": "Listing pros and cons, setting clear deadlines, and running small low-risk experiments before committing fully."
+    }
+  ]
+}

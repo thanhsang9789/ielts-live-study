@@ -1,0 +1,37 @@
+{
+  "id": "sp-p3-skill-learned",
+  "part": 3,
+  "topic": "A practical skill you learned outside school",
+  "linkedPart2Id": "sp-p2-skill-learned",
+  "cycle": "Q2-2026",
+  "category": "Skills",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which practical life skills should schools teach more of?",
+      "sampleAnswer": "Personal finance, critical media literacy, basic cooking, and digital communication would prepare teenagers far better for adulthood.",
+      "vocab": [
+        "touch-typing",
+        "train of thought"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Why do adults sometimes struggle to pick up new skills compared to children?",
+      "sampleAnswer": "Adults face tighter schedules and stronger fear of making mistakes, even though they actually have better metacognitive strategies.",
+      "vocab": [
+        "touch-typing",
+        "train of thought"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Will AI make certain human skills obsolete?",
+      "sampleAnswer": "Routine clerical skills will shrink, while critical judgment, creative synthesis, and empathetic communication will become even more valuable.",
+      "vocab": [
+        "touch-typing",
+        "train of thought"
+      ]
+    }
+  ]
+}

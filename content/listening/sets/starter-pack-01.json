@@ -1,0 +1,625 @@
+{
+  "id": "ls-starter-pack-01",
+  "title": "Listening Starter Test 01 (4 Sections)",
+  "set": "Starter Pack 01",
+  "category": "Starter Tests",
+  "durationMinutes": 40,
+  "totalQuestions": 40,
+  "questionTypes": [
+    "Form Completion",
+    "Multiple Choice",
+    "Note Completion",
+    "Matching Decisions",
+    "Lecture Note Completion"
+  ],
+  "sections": [
+    {
+      "id": "ls-starter1-s1",
+      "number": 1,
+      "title": "Section 1 — University Accommodation Enquiry",
+      "durationMinutes": 10,
+      "questionRange": "1–10",
+      "audio": "./assets/audio/listening/s1-accommodation.mp3",
+      "accent": "British English",
+      "questionTypes": [
+        "Form Completion"
+      ],
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Good morning, Westbridge University Accommodation Office. How can I help you today?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-GB-RyanNeural",
+          "text": "Hi! I'm an incoming postgraduate student and I'd like to apply for a room in the campus residence for the autumn term."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Certainly. Let me take down a few details. Could I have your full name, please?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-GB-RyanNeural",
+          "text": "Yes, it's Daniel Harrison. That's H-A-R-R-I-S-O-N."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Thank you, Daniel. And which department will you be studying in?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-GB-RyanNeural",
+          "text": "I'm joining the Faculty of Architecture for a one-year master's degree."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Lovely. We have two halls available for postgraduates: Willow Court and Maple House. Willow Court offers en-suite studios at 185 pounds per week, whereas Maple House has shared kitchens at 140 pounds per week."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-GB-RyanNeural",
+          "text": "I enjoy cooking with other students, so Maple House sounds much better for my budget."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Great choice. Maple House is only a five-minute walk from the main library and includes high-speed fiber internet and secure bicycle storage."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-GB-RyanNeural",
+          "text": "Fantastic! Do I need to pay a refundable deposit right away?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Yes, a deposit of 300 pounds is required by the 18th of August. Your move-in date will be Saturday the 12th of September, and keys can be collected from the North Gate security desk before 6 p.m."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-GB-RyanNeural",
+          "text": "Got it. One last thing: I have a mild allergy to feathers, so could I request synthetic bedding?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "en-GB-SoniaNeural",
+          "text": "No problem at all. I've noted synthetic bedding on your form and I'll email your confirmation reference, WB409, within the hour."
+        }
+      ],
+      "questionGroups": [
+        {
+          "type": "completion",
+          "instruction": "Questions 1–10: Complete the accommodation application form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "template": "\n<div style=\"line-height:2.2;\">\n  <p><strong>Applicant Surname:</strong> Daniel {{1}}</p>\n  <p><strong>Faculty:</strong> {{2}}</p>\n  <p><strong>Selected Residence:</strong> {{3}} House (shared kitchen)</p>\n  <p><strong>Weekly Rent:</strong> £{{4}}</p>\n  <p><strong>Distance to Main Library:</strong> {{5}} minutes on foot</p>\n  <p><strong>Facilities Included:</strong> Fiber internet and secure {{6}} storage</p>\n  <p><strong>Refundable Deposit:</strong> £{{7}} (due by 18th August)</p>\n  <p><strong>Move-in Date:</strong> Saturday 12th {{8}}</p>\n  <p><strong>Special Request:</strong> {{9}} bedding (allergy to feathers)</p>\n  <p><strong>Booking Reference:</strong> {{10}}</p>\n</div>\n",
+          "items": [
+            {
+              "number": 1,
+              "answer": [
+                "Harrison"
+              ],
+              "explanation": "Daniel spells his surname: H-A-R-R-I-S-O-N."
+            },
+            {
+              "number": 2,
+              "answer": [
+                "Architecture"
+              ],
+              "explanation": "He is joining the Faculty of Architecture."
+            },
+            {
+              "number": 3,
+              "answer": [
+                "Maple"
+              ],
+              "explanation": "He chooses Maple House because he enjoys cooking with others."
+            },
+            {
+              "number": 4,
+              "answer": [
+                "140"
+              ],
+              "explanation": "Maple House costs 140 pounds per week."
+            },
+            {
+              "number": 5,
+              "answer": [
+                "5",
+                "five"
+              ],
+              "explanation": "Maple House is a five-minute walk from the main library."
+            },
+            {
+              "number": 6,
+              "answer": [
+                "bicycle",
+                "bike"
+              ],
+              "explanation": "Includes high-speed fiber internet and secure bicycle storage."
+            },
+            {
+              "number": 7,
+              "answer": [
+                "300"
+              ],
+              "explanation": "A refundable deposit of 300 pounds is required."
+            },
+            {
+              "number": 8,
+              "answer": [
+                "September"
+              ],
+              "explanation": "Move-in date is Saturday the 12th of September."
+            },
+            {
+              "number": 9,
+              "answer": [
+                "synthetic"
+              ],
+              "explanation": "He requests synthetic bedding due to a feather allergy."
+            },
+            {
+              "number": 10,
+              "answer": [
+                "WB409"
+              ],
+              "explanation": "The receptionist confirms his booking reference is WB409."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ls-starter1-s2",
+      "number": 2,
+      "title": "Section 2 — Harbor Heritage Park Orientation",
+      "durationMinutes": 10,
+      "questionRange": "11–20",
+      "audio": "./assets/audio/listening/s2-heritage-park.mp3",
+      "accent": "Australian English",
+      "questionTypes": [
+        "Multiple Choice",
+        "Note Completion"
+      ],
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "Welcome everyone to Harbor Heritage Park! Before you head off to explore the waterfront, I'd like to share a quick orientation so you get the most out of your visit today."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "The park originally opened in 1924 as a timber shipping yard before community volunteers transformed it into a coastal nature reserve in 1998."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "Right behind our visitor center is the Lighthouse Gallery, which displays historic maritime maps and opens daily from nine thirty until five."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "If you follow the wooden boardwalk east along the bay, you'll reach the Pelican Pier. Please note that feeding the seabirds is strictly prohibited to protect their natural diet."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "Families with young children should definitely check out the Tide Pool Discovery Zone near the southern headland, where marine biologists run free thirty-minute workshops at eleven and two."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "For lunch, our Harbor Café serves seasonal organic dishes, or you're welcome to use the shaded picnic lawns beside the botanical conservatory."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "en-AU-NatashaNeural",
+          "text": "Finally, our electric shuttle bus loops around all five park stops every twenty minutes, and tickets are completely free if you show your entrance wristband."
+        }
+      ],
+      "questionGroups": [
+        {
+          "type": "mcq",
+          "instruction": "Questions 11–15: Choose the correct letter, A, B, or C.",
+          "items": [
+            {
+              "number": 11,
+              "prompt": "What was Harbor Heritage Park originally used as in 1924?",
+              "options": [
+                "A. A fishing village",
+                "B. A timber shipping yard",
+                "C. A botanical garden"
+              ],
+              "answer": "B",
+              "explanation": "The guide states it originally opened in 1924 as a timber shipping yard."
+            },
+            {
+              "number": 12,
+              "prompt": "What is displayed inside the Lighthouse Gallery?",
+              "options": [
+                "A. Historic maritime maps",
+                "B. Live sea creatures",
+                "C. Modern wooden sculptures"
+              ],
+              "answer": "A",
+              "explanation": "The Lighthouse Gallery displays historic maritime maps."
+            },
+            {
+              "number": 13,
+              "prompt": "What rule applies at Pelican Pier?",
+              "options": [
+                "A. Photography is forbidden",
+                "B. Children must wear lifejackets",
+                "C. Visitors must not feed the seabirds"
+              ],
+              "answer": "C",
+              "explanation": "Feeding the seabirds is strictly prohibited to protect their natural diet."
+            },
+            {
+              "number": 14,
+              "prompt": "Who leads the workshops at the Tide Pool Discovery Zone?",
+              "options": [
+                "A. Park volunteers",
+                "B. Marine biologists",
+                "C. Local fishermen"
+              ],
+              "answer": "B",
+              "explanation": "Marine biologists run free 30-minute workshops at 11 and 2."
+            },
+            {
+              "number": 15,
+              "prompt": "How can visitors ride the electric shuttle bus for free?",
+              "options": [
+                "A. By booking online a day ahead",
+                "B. By buying lunch at Harbor Café",
+                "C. By showing their entrance wristband"
+              ],
+              "answer": "C",
+              "explanation": "Tickets are completely free if you show your entrance wristband."
+            }
+          ]
+        },
+        {
+          "type": "completion",
+          "instruction": "Questions 16–20: Complete the park visitor notes. Write ONE WORD AND/OR A NUMBER.",
+          "template": "\n<ul style=\"line-height:2.1;padding-left:18px;\">\n  <li>Volunteers converted the site into a coastal nature reserve in {{16}}.</li>\n  <li>The Lighthouse Gallery closes every day at {{17}} p.m.</li>\n  <li>Discovery Zone workshops last {{18}} minutes.</li>\n  <li>Shaded picnic lawns are located next to the botanical {{19}}.</li>\n  <li>The electric shuttle stops every {{20}} minutes.</li>\n</ul>\n",
+          "items": [
+            {
+              "number": 16,
+              "answer": [
+                "1998"
+              ],
+              "explanation": "Transformed into a nature reserve in 1998."
+            },
+            {
+              "number": 17,
+              "answer": [
+                "5",
+                "five"
+              ],
+              "explanation": "Opens daily from 9:30 until 5."
+            },
+            {
+              "number": 18,
+              "answer": [
+                "30",
+                "thirty"
+              ],
+              "explanation": "Free thirty-minute workshops."
+            },
+            {
+              "number": 19,
+              "answer": [
+                "conservatory"
+              ],
+              "explanation": "Shaded picnic lawns beside the botanical conservatory."
+            },
+            {
+              "number": 20,
+              "answer": [
+                "20",
+                "twenty"
+              ],
+              "explanation": "Shuttle loops around all five stops every twenty minutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ls-starter1-s3",
+      "number": 3,
+      "title": "Section 3 — Urban Beekeeping Research Seminar",
+      "durationMinutes": 10,
+      "questionRange": "21–30",
+      "audio": "./assets/audio/listening/s3-urban-bees.mp3",
+      "accent": "British & Australian English",
+      "questionTypes": [
+        "Multiple Choice",
+        "Matching Decisions",
+        "Note Completion"
+      ],
+      "transcript": [
+        {
+          "speaker": "Maya",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Hey Liam, have you finished analyzing the survey data for our urban beekeeping seminar presentation?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "en-AU-WilliamNeural",
+          "text": "Almost, Maya! I was genuinely surprised by the rooftop hive statistics. Everyone assumes countryside meadows have higher pollination diversity, yet city gardens actually bloom across a longer season."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Right, because municipal parks and balcony pots contain ornamental flowers from spring well into late autumn. Did Professor Clark approve our focus on solitary native bees too?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "en-AU-WilliamNeural",
+          "text": "Yes, she warned us not to focus exclusively on honeybees. Overcrowding too many commercial honeybee hives on city rooftops can actually create competition for nectar with wild bumblebees."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "en-GB-SoniaNeural",
+          "text": "That's a brilliant critical angle for our discussion section. For the methodology slide, should we include the interviews with all forty residents or just summarize the three main barriers they mentioned?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "en-AU-WilliamNeural",
+          "text": "Let's summarize the three main barriers—fear of stings, lack of balcony space, and uncertainty about pesticide-free soil—and put the full questionnaire in our appendix."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Smart idea. I'll design a clear comparison chart tonight, and let's rehearse our timing tomorrow afternoon so we stay strictly under twelve minutes."
+        }
+      ],
+      "questionGroups": [
+        {
+          "type": "mcq",
+          "instruction": "Questions 21–24: Choose the correct letter, A, B, or C.",
+          "items": [
+            {
+              "number": 21,
+              "prompt": "What surprised Liam about the rooftop hive statistics?",
+              "options": [
+                "A. Urban bees produce less honey.",
+                "B. City gardens bloom over a longer season than expected.",
+                "C. Countryside farms use fewer flowers."
+              ],
+              "answer": "B",
+              "explanation": "Liam says city gardens actually bloom across a longer season."
+            },
+            {
+              "number": 22,
+              "prompt": "What warning did Professor Clark give the students?",
+              "options": [
+                "A. Too many honeybee hives can compete with wild bumblebees.",
+                "B. Rooftop hives violate safety laws.",
+                "C. Their survey sample was too small."
+              ],
+              "answer": "A",
+              "explanation": "Overcrowding commercial honeybee hives can create nectar competition with wild bumblebees."
+            },
+            {
+              "number": 23,
+              "prompt": "Where do Maya and Liam decide to put the full resident questionnaire?",
+              "options": [
+                "A. On the opening slide",
+                "B. On a printed handout",
+                "C. In the appendix"
+              ],
+              "answer": "C",
+              "explanation": "Liam suggests putting the full questionnaire in the appendix."
+            },
+            {
+              "number": 24,
+              "prompt": "What is the maximum time limit for their seminar presentation?",
+              "options": [
+                "A. 10 minutes",
+                "B. 12 minutes",
+                "C. 15 minutes"
+              ],
+              "answer": "B",
+              "explanation": "Maya wants to rehearse so they stay strictly under twelve minutes."
+            }
+          ]
+        },
+        {
+          "type": "matching",
+          "instruction": "Questions 25–27: Who is responsible for each preparation task? Choose A (Maya), B (Liam), or C (Both).",
+          "options": [
+            "A. Maya",
+            "B. Liam",
+            "C. Both Maya and Liam"
+          ],
+          "items": [
+            {
+              "number": 25,
+              "prompt": "Analyzing the survey statistics",
+              "answer": "B",
+              "explanation": "Liam says he has almost finished analyzing the survey data."
+            },
+            {
+              "number": 26,
+              "prompt": "Designing the comparison chart",
+              "answer": "A",
+              "explanation": "Maya says 'I'll design a clear comparison chart tonight'."
+            },
+            {
+              "number": 27,
+              "prompt": "Rehearsing presentation timing tomorrow afternoon",
+              "answer": "C",
+              "explanation": "Maya says 'let's rehearse our timing tomorrow afternoon'."
+            }
+          ]
+        },
+        {
+          "type": "completion",
+          "instruction": "Questions 28–30: Complete the list of resident barriers. Write ONE WORD ONLY.",
+          "template": "\n<ol style=\"line-height:2.1;padding-left:20px;\">\n  <li>Fear of bee {{28}}</li>\n  <li>Limited {{29}} space</li>\n  <li>Uncertainty about pesticide-free {{30}}</li>\n</ol>\n",
+          "items": [
+            {
+              "number": 28,
+              "answer": [
+                "stings"
+              ],
+              "explanation": "Barrier 1: fear of stings."
+            },
+            {
+              "number": 29,
+              "answer": [
+                "balcony"
+              ],
+              "explanation": "Barrier 2: lack of balcony space."
+            },
+            {
+              "number": 30,
+              "answer": [
+                "soil"
+              ],
+              "explanation": "Barrier 3: uncertainty about pesticide-free soil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ls-starter1-s4",
+      "number": 4,
+      "title": "Section 4 — Deep-Sea Bioluminescence Lecture",
+      "durationMinutes": 10,
+      "questionRange": "31–40",
+      "audio": "./assets/audio/listening/s4-bioluminescence.mp3",
+      "accent": "British English",
+      "questionTypes": [
+        "Lecture Note Completion"
+      ],
+      "transcript": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "In today's marine biology lecture, we examine one of nature's most dazzling chemical phenomena: deep-sea bioluminescence, the production of visible light by living organisms."
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "Below a depth of two hundred meters—the so-called twilight zone—sunlight fades rapidly. Remarkably, recent deep-ocean surveys estimate that more than seventy-five percent of animals living in open midwater can generate their own light."
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "The underlying chemistry relies on two core molecules: a light-emitting compound called luciferin and a catalyst enzyme known as luciferase. When luciferin reacts with oxygen, energy is released almost entirely as cold blue-green light, wasting virtually no energy as heat."
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "Why blue-green? Because shorter blue wavelengths travel farther through clear seawater than red or yellow light, making blue signals visible to neighbors—and predators—across tens of meters."
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "Deep-sea creatures deploy this living glow for three primary survival strategies. First, defense: certain deep-water squid eject a luminous cloud to startle attackers and slip away in the dark."
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "Second, camouflage, specifically counter-illumination: hatchetfish carry light organs along their undersides that match the faint sunlight filtering down from above, erasing their silhouette from predators gazing upward."
+        },
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "text": "Third, predation: the iconic anglerfish dangles a glowing lure powered by symbiotic bacteria to attract curious prey straight toward its jaws. Beyond ocean ecology, scientists now harness bioluminescent proteins as harmless markers in medical imaging to track cancer cells and detect bacterial contamination in food."
+        }
+      ],
+      "questionGroups": [
+        {
+          "type": "completion",
+          "instruction": "Questions 31–40: Complete the lecture notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "template": "\n<div style=\"line-height:2.15;\">\n  <p><strong>Habitat:</strong> Sunlight fades rapidly below {{31}} meters (the twilight zone). Over {{32}}% of open midwater animals generate light.</p>\n  <p><strong>Chemistry:</strong> Uses a light-emitting compound called {{33}} and an enzyme catalyst (luciferase) reacting with {{34}}, producing almost no {{35}}.</p>\n  <p><strong>Color Advantage:</strong> Shorter {{36}} wavelengths travel furthest through clear seawater.</p>\n  <p><strong>Three Survival Functions:</strong></p>\n  <ul style=\"padding-left:20px;\">\n    <li><em>Defense:</em> Deep-water {{37}} release a glowing cloud to startle predators.</li>\n    <li><em>Camouflage:</em> Hatchetfish use underside light organs to erase their {{38}} from below.</li>\n    <li><em>Predation:</em> Anglerfish lures rely on symbiotic {{39}}.</li>\n  </ul>\n  <p><strong>Human Applications:</strong> Used in medical {{40}} to track cancer cells and check food safety.</p>\n</div>\n",
+          "items": [
+            {
+              "number": 31,
+              "answer": [
+                "200",
+                "two hundred"
+              ],
+              "explanation": "Below a depth of two hundred meters."
+            },
+            {
+              "number": 32,
+              "answer": [
+                "75",
+                "seventy-five"
+              ],
+              "explanation": "More than seventy-five percent of open midwater animals."
+            },
+            {
+              "number": 33,
+              "answer": [
+                "luciferin"
+              ],
+              "explanation": "A light-emitting compound called luciferin."
+            },
+            {
+              "number": 34,
+              "answer": [
+                "oxygen"
+              ],
+              "explanation": "When luciferin reacts with oxygen."
+            },
+            {
+              "number": 35,
+              "answer": [
+                "heat"
+              ],
+              "explanation": "Wasting virtually no energy as heat."
+            },
+            {
+              "number": 36,
+              "answer": [
+                "blue"
+              ],
+              "explanation": "Shorter blue wavelengths travel farther through seawater."
+            },
+            {
+              "number": 37,
+              "answer": [
+                "squid"
+              ],
+              "explanation": "Certain deep-water squid eject a luminous cloud."
+            },
+            {
+              "number": 38,
+              "answer": [
+                "silhouette"
+              ],
+              "explanation": "Erasing their silhouette from predators gazing upward."
+            },
+            {
+              "number": 39,
+              "answer": [
+                "bacteria"
+              ],
+              "explanation": "A glowing lure powered by symbiotic bacteria."
+            },
+            {
+              "number": 40,
+              "answer": [
+                "imaging"
+              ],
+              "explanation": "Harmless markers in medical imaging."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

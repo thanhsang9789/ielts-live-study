@@ -1,0 +1,37 @@
+{
+  "id": "sp-p3-quiet-place",
+  "part": 3,
+  "topic": "A quiet place where you like to spend time",
+  "linkedPart2Id": "sp-p2-quiet-place",
+  "cycle": "Q3-2026",
+  "category": "Places",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Why is it becoming harder to find quiet spaces in modern cities?",
+      "sampleAnswer": "Continuous construction, dense traffic, and commercial nightlife create constant ambient noise across urban neighborhoods.",
+      "vocab": [
+        "quiet sanctuary",
+        "tucked down a leafy alley"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Does noise pollution have serious effects on health?",
+      "sampleAnswer": "Research links chronic urban noise to disrupted sleep, elevated stress hormones, and reduced concentration in schoolchildren.",
+      "vocab": [
+        "quiet sanctuary",
+        "tucked down a leafy alley"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Do people need solitude even if they are extroverts?",
+      "sampleAnswer": "Yes—brief periods of quiet reflection allow anyone to process emotions, think deeply, and avoid mental burnout.",
+      "vocab": [
+        "quiet sanctuary",
+        "tucked down a leafy alley"
+      ]
+    }
+  ]
+}

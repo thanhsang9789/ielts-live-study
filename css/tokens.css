@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Hai Quach IELTS — Design Tokens (Light & Dark Themes, Skill Accents, 3D Tactile Surfaces)
+   Inspired by ielmate.com's clean warm-canvas tactile UI
+   ========================================================================== */
+
+:root {
+  /* Fonts */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Surfaces (Light Mode - Warm Off-White Canvas) */
+  --bg-canvas: #f5f5f3;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f2f2ef;
+  --bg-surface-hover: #f9f9f7;
+  --bg-input: #f4f4f1;
+  --bg-sidebar: #ffffff;
+  --bg-vocab-bar: #fef9db;
+  --bg-vocab-border: #f1e3a1;
+
+  /* Typography */
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --text-inverse: #ffffff;
+
+  /* Borders & 3D Lips */
+  --border: #e4e4e0;
+  --border-strong: #d4d4ce;
+  --border-lip: #d6d6d0;
+  --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.04);
+  --shadow-card: 0 2px 6px rgba(24, 24, 27, 0.05);
+  --shadow-float: 0 12px 32px rgba(24, 24, 27, 0.14);
+
+  /* Brand Crimson */
+  --brand: #b92b27;
+  --brand-hover: #a62420;
+  --brand-lip: #841b18;
+  --brand-soft: #fdecec;
+  --brand-soft-text: #b92b27;
+
+  /* Skill-Coded Accents */
+  --reading: #c42b1c;
+  --reading-lip: #8f1d13;
+  --reading-soft: #fef2f2;
+  --reading-tint: #fee2e2;
+
+  --listening: #2563eb;
+  --listening-lip: #1d4ed8;
+  --listening-soft: #eff6ff;
+  --listening-tint: #dbeafe;
+
+  --writing: #d97706;
+  --writing-lip: #b45309;
+  --writing-soft: #fffbeb;
+  --writing-tint: #fef3c7;
+
+  --speaking: #15803d;
+  --speaking-lip: #166534;
+  --speaking-soft: #f0fdf4;
+  --speaking-tint: #dcfce7;
+
+  /* Semantic Colors */
+  --success: #16a34a;
+  --success-lip: #15803d;
+  --success-soft: #dcfce7;
+  --warning: #d97706;
+  --warning-lip: #b45309;
+  --warning-soft: #fef3c7;
+  --danger: #dc2626;
+  --danger-lip: #991b1b;
+  --danger-soft: #fee2e2;
+  --amber-cta: #eab308;
+  --amber-cta-lip: #b45309;
+
+  /* Active Skill Dynamic Accent (updated by JS on skill switch) */
+  --skill-accent: var(--speaking);
+  --skill-accent-lip: var(--speaking-lip);
+  --skill-accent-soft: var(--speaking-soft);
+  --skill-accent-tint: var(--speaking-tint);
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  --sidebar-width: 242px;
+  --topbar-height: 76px;
+  --vocab-bar-height: 60px;
+
+  /* Exam Runner Dark Mode (Speaking) */
+  --runner-dark-bg: #1e2024;
+  --runner-dark-surface: #272a30;
+  --runner-dark-border: #363a42;
+}
+
+/* Dark Theme Overrides */
+html[data-theme="dark"] {
+  --bg-canvas: #121316;
+  --bg-surface: #1b1d22;
+  --bg-surface-muted: #24272e;
+  --bg-surface-hover: #282c34;
+  --bg-input: #22252c;
+  --bg-sidebar: #16181c;
+  --bg-vocab-bar: #2b2718;
+  --bg-vocab-border: #52451f;
+
+  --text-primary: #f4f4f5;
+  --text-secondary: #c4c4cc;
+  --text-muted: #a1a1aa;
+  --text-inverse: #ffffff;
+
+  --border: #2c303a;
+  --border-strong: #3a3f4b;
+  --border-lip: #0c0d10;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 3px 10px rgba(0, 0, 0, 0.35);
+  --shadow-float: 0 16px 40px rgba(0, 0, 0, 0.55);
+
+  --brand-soft: rgba(185, 43, 39, 0.22);
+  --brand-soft-text: #f87171;
+
+  --reading-soft: rgba(196, 43, 28, 0.16);
+  --reading-tint: rgba(196, 43, 28, 0.28);
+  --listening-soft: rgba(37, 99, 235, 0.16);
+  --listening-tint: rgba(37, 99, 235, 0.28);
+  --writing-soft: rgba(217, 119, 6, 0.16);
+  --writing-tint: rgba(217, 119, 6, 0.28);
+  --speaking-soft: rgba(21, 128, 61, 0.18);
+  --speaking-tint: rgba(21, 128, 61, 0.3);
+
+  --success-soft: rgba(22, 163, 74, 0.2);
+  --warning-soft: rgba(217, 119, 6, 0.2);
+  --danger-soft: rgba(220, 38, 38, 0.2);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--bg-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.material-symbols-rounded {
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  user-select: none;
+  line-height: 1;
+}
+
+.material-symbols-rounded.filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+[hidden] {
+  display: none !important;
+}

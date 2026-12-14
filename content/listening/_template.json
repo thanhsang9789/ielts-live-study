@@ -1,0 +1,32 @@
+{
+  "id": "ls-template-01",
+  "title": "Listening Test Template",
+  "set": "Custom Pack",
+  "category": "Academic",
+  "durationMinutes": 40,
+  "totalQuestions": 10,
+  "questionTypes": [
+    "Form Completion"
+  ],
+  "sections": [
+    {
+      "id": "ls-template-01-s1",
+      "number": 1,
+      "title": "Section 1 Title",
+      "durationMinutes": 10,
+      "questionRange": "1–10",
+      "audio": "./assets/audio/listening/your-file.mp3",
+      "questionTypes": [
+        "Form Completion"
+      ],
+      "transcript": [
+        {
+          "speaker": "Speaker A",
+          "voice": "en-GB-SoniaNeural",
+          "text": "Hello, how can I help you?"
+        }
+      ],
+      "questionGroups": []
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "vc-health-society",
+  "topic": "Health & Society",
+  "topicVi": "Sức khỏe & Xã hội",
+  "level": "Band 7.5+",
+  "words": [
+    {
+      "word": "preventive",
+      "ipa": "/prɪˈven.tɪv/",
+      "pos": "adj.",
+      "meaningVi": "mang tính phòng ngừa",
+      "meaningEn": "designed to keep something undesirable from occurring",
+      "example": "Preventive screenings catch chronic illnesses early."
+    },
+    {
+      "word": "sedentary",
+      "ipa": "/ˈsed.ən.tər.i/",
+      "pos": "adj.",
+      "meaningVi": "ít vận động",
+      "meaningEn": "tending to spend much time seated",
+      "example": "A sedentary office lifestyle increases back pain risks."
+    },
+    {
+      "word": "wellbeing",
+      "ipa": "/ˌwelˈbiː.ɪŋ/",
+      "pos": "n.",
+      "meaningVi": "sức khỏe tinh thần & thể chất",
+      "meaningEn": "state of being comfortable, healthy, and happy",
+      "example": "Access to green parks directly boosts mental wellbeing."
+    },
+    {
+      "word": "longevity",
+      "ipa": "/lɒnˈdʒev.ə.ti/",
+      "pos": "n.",
+      "meaningVi": "tuổi thọ",
+      "meaningEn": "long existence or service",
+      "example": "Balanced diets and community ties contribute to longevity."
+    },
+    {
+      "word": "isolation",
+      "ipa": "/ˌaɪ.səˈleɪ.ʃən/",
+      "pos": "n.",
+      "meaningVi": "sự cô lập, cô đơn",
+      "meaningEn": "state of being separated from others",
+      "example": "Public libraries help combat social isolation among seniors."
+    },
+    {
+      "word": "civic pride",
+      "ipa": "/ˈsɪv.ɪk praɪd/",
+      "pos": "n.",
+      "meaningVi": "niềm tự hào cộng đồng",
+      "meaningEn": "pride residents take in their city or neighborhood",
+      "example": "Volunteer cleanups spark genuine civic pride."
+    },
+    {
+      "word": "intergenerational",
+      "ipa": "/ˌɪn.təˌdʒen.əˈreɪ.ʃən.əl/",
+      "pos": "adj.",
+      "meaningVi": "liên thế hệ",
+      "meaningEn": "relating to or involving several generations",
+      "example": "Intergenerational workshops connect teenagers with retired artisans."
+    },
+    {
+      "word": "therapeutic",
+      "ipa": "/ˌθer.əˈpjuː.tɪk/",
+      "pos": "adj.",
+      "meaningVi": "có tác dụng chữa lành, thư giãn",
+      "meaningEn": "having a good effect on the body or mind",
+      "example": "Gardening on weekends can be surprisingly therapeutic."
+    },
+    {
+      "word": "chronic",
+      "ipa": "/ˈkrɒn.ɪk/",
+      "pos": "adj.",
+      "meaningVi": "mạn tính, kéo dài",
+      "meaningEn": "persisting for a long time or constantly recurring",
+      "example": "Chronic urban noise can disrupt deep sleep."
+    },
+    {
+      "word": "empathy",
+      "ipa": "/ˈem.pə.θi/",
+      "pos": "n.",
+      "meaningVi": "sự thấu cảm",
+      "meaningEn": "ability to understand and share the feelings of another",
+      "example": "Great teachers lead with patience and empathy."
+    },
+    {
+      "word": "cardiovascular",
+      "ipa": "/ˌkɑː.di.əʊˈvæs.kjə.lər/",
+      "pos": "adj.",
+      "meaningVi": "thuộc tim mạch",
+      "meaningEn": "relating to the heart and blood vessels",
+      "example": "Brisk morning jogging strengthens cardiovascular health."
+    },
+    {
+      "word": "equitable",
+      "ipa": "/ˈek.wɪ.tə.bəl/",
+      "pos": "adj.",
+      "meaningVi": "công bằng",
+      "meaningEn": "fair and impartial",
+      "example": "Free transit makes urban mobility more equitable."
+    },
+    {
+      "word": "demographics",
+      "ipa": "/ˌdem.əˈɡræf.ɪks/",
+      "pos": "n.",
+      "meaningVi": "nhân khẩu học",
+      "meaningEn": "statistical data relating to population groups",
+      "example": "Aging demographics are reshaping healthcare priorities."
+    },
+    {
+      "word": "solitude",
+      "ipa": "/ˈsɒl.ɪ.tjuːd/",
+      "pos": "n.",
+      "meaningVi": "sự tĩnh lặng một mình",
+      "meaningEn": "peaceful state of being alone",
+      "example": "Brief moments of solitude recharge creative energy."
+    },
+    {
+      "word": "alleviate",
+      "ipa": "/əˈliː.vi.eɪt/",
+      "pos": "v.",
+      "meaningVi": "làm giảm bớt (nỗi đau/vấn đề)",
+      "meaningEn": "make suffering or a problem less severe",
+      "example": "Expanding metro lines helps alleviate rush-hour stress."
+    }
+  ]
+}
