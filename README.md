@@ -1,6 +1,6 @@
 # Hai Quach IELTS
 
-A personal, local-first, zero-build **IELTS 4-Skill Study Platform** inspired by `ielmate.com`, hosted on GitHub Pages.
+A personal, local-first, zero-build **IELTS 4-Skill Study Platform** , hosted on GitHub Pages.
 
 ## Features
 - **Speaking (`?skill=speaking&part=1|2|3` & `?view=paper`)**: Two-pane topic bank, cue cards with 1-min prep / 2-min talk timers & linked Part 3 follow-ups, dark-charcoal exam runner, live mic soundcheck + `MediaRecorder` voice recording/playback/download, examiner TTS voice, and Band 7.5+ sample answers.
